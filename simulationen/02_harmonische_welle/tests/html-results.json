@@ -1,0 +1,267 @@
+[
+  {
+    "name": "Eigenständiger Offline-Start und Startwerte",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vor Ankunft nur erster Zeiger aktiv",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Elf Teilchen im Wellenbild",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Drei einzelne Zeitdiagramme",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Python-Parität: 6435 Punkte; Amplitude, Phase, Frequenz, Geschwindigkeit, Länge, Dauer",
+    "passed": true,
+    "details": "max |Δs|=1.11e-16 cm"
+  },
+  {
+    "name": "Skriptzeitpunkt 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeiger-Ankunft korrekt 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Skriptzeitpunkt 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeiger-Ankunft korrekt 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Skriptzeitpunkt 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeiger-Ankunft korrekt 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Skriptzeitpunkt 3",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeiger-Ankunft korrekt 3",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Periodendauer Eingabe/Regler",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Wellenlängenregler synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Amplitude",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Teilchenabstand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Ungültige Eingabe verworfen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Amplitude Grenzwert",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Amplitude unterer Grenzwert",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Auswahl 7",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelte Auswahl wird getauscht",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Drittes Diagramm abwählbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Teilchen 4 anklickbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeit per Diagramm anklickbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeitsprung",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Progressive Kurven enden an aktueller Zeit",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeitregler synchronisiert Eingabe",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Anfang behält Parameter",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Tempo per direkter Eingabe",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Tatsächliche Animation und Pause",
+    "passed": true,
+    "details": "(4.401200000000012, {'t': 0.338399999999976, 'last': 12372.9}, {'t': 4.401200000000012, 'last': 14404.300000000017})"
+  },
+  {
+    "name": "Pause hält die Zeit",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Endbegrenzung",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Neustart am Ende",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vollständiger Reset",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1920×1080 DPR 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1920×1080 DPR 1.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1920×1080 DPR 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1920×1080 DPR 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1366×768 DPR 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1366×768 DPR 1.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1366×768 DPR 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1366×768 DPR 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1000×660 DPR 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1000×660 DPR 1.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1000×660 DPR 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 1000×660 DPR 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 390×844 DPR 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 390×844 DPR 1.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 390×844 DPR 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Layout 390×844 DPR 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Keine JavaScript-/Konsolenfehler",
+    "passed": true,
+    "details": "[[], []]"
+  },
+  {
+    "name": "Keine Netzwerkzugriffe",
+    "passed": true,
+    "details": "{'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/02-html/simulation.html'}"
+  }
+]

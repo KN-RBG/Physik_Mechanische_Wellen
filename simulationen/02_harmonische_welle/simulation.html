@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>02 – Zeitliche und räumliche Darstellung harmonischer Wellen | Physik Kursstufe</title>
+<style>
+:root{font:15px/1.35 Arial,"DejaVu Sans",sans-serif;color:#253946;background:#f5f7fa;--ink:#253946;--navy:#193c58;--blue:#1759a7;--green:#16805d;--red:#b6383d;--muted:#536477;--grid:#dce4ec;--border:#d4dfe8}*{box-sizing:border-box}body{margin:0}header{background:#193c58;color:white;padding:.55rem clamp(.8rem,2.7vw,2rem) .6rem}header a{color:#c5eafa;font-size:.81rem}h1{font-size:clamp(1.25rem,2vw,1.8rem);line-height:1.16;margin:.18rem 0 0;font-weight:650}header small{font-size:.77rem}main{max-width:1800px;margin:.6rem auto;padding:0 .85rem}
+button,select,input{font:inherit;color:inherit}button{border:1px solid #afc2d0;background:#eef5fa;border-radius:5px;padding:.4rem .42rem;cursor:pointer;line-height:1.2}button:hover{background:#dcebf4}button.primary{color:white;background:var(--blue);border-color:var(--blue)}button.primary:hover{background:#124a8b}button:focus-visible,input:focus-visible,select:focus-visible,svg:focus-visible{outline:2px solid var(--blue);outline-offset:2px}input[type=range]{accent-color:var(--blue);width:100%;margin:0;min-width:0}input[type=text],select{border:1px solid #afc2d0;border-radius:4px;padding:.17rem .3rem;background:white;text-align:right;width:100%;min-width:0;font-variant-numeric:tabular-nums}select{text-align:left}
+i{font-style:italic;font-weight:normal}sub,sup{font-size:.72em;line-height:0}sub{vertical-align:-.28em}sup{vertical-align:.48em}h2{font-size:1.02rem;line-height:1.25;margin:0;color:var(--navy);font-weight:bold}.layout{display:grid;grid-template-columns:minmax(275px,24fr) minmax(0,76fr);gap:.55rem;align-items:stretch}.side,.right{min-width:0;display:flex;flex-direction:column;gap:.45rem}.panel{background:white;border:1px solid var(--border);border-radius:8px;min-width:0;padding:.48rem .6rem;display:flex;flex-direction:column;gap:.2rem}.row{display:grid;grid-template-columns:5.7rem minmax(0,1fr) 4.7rem;align-items:center;gap:.35rem;margin:.11rem 0}.pickrow{display:grid;grid-template-columns:5.7rem 1fr;gap:.35rem;align-items:center}.buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.3rem;margin-top:.14rem}.buttons.four{grid-template-columns:repeat(4,minmax(0,1fr))}.hint{font-size:.79rem;color:var(--muted);margin:0;line-height:1.3}.read{font-weight:normal;font-variant-numeric:tabular-nums;line-height:1.38}.green{color:var(--green)}.formula{font-size:.9rem;line-height:1.4;color:var(--muted)}.plot{display:block;width:100%;min-height:0;flex:1;cursor:crosshair;touch-action:manipulation}.chartPanel{min-height:0;overflow:hidden}.waveLegend{font-size:.79rem;display:flex;justify-content:space-between;gap:.3rem;flex-wrap:wrap;color:var(--muted)}.waveLegend b{display:inline-block;width:1.3em;border-top:2px dashed #c38724;margin-right:.25em;vertical-align:middle}.timeGrid{min-height:0;flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(126px,22%);grid-template-rows:repeat(3,minmax(0,1fr));gap:.2rem .55rem}.phPlot{width:100%;height:100%;display:block;min-height:0}.timeGrid .plot{height:100%}svg text{user-select:none;pointer-events:none;font-family:Arial,"DejaVu Sans",sans-serif}footer{margin-top:.4rem;background:#e6eef4;color:var(--muted);padding:.31rem .55rem;font-size:.79rem}
+@media(min-width:881px){.layout{height:calc(100vh - 151px);min-height:530px}.right{display:grid;grid-template-rows:minmax(0,1fr) minmax(0,1.62fr);min-height:0;height:100%}.side{min-height:0}.wave{height:0}.timeGrid{height:0}}
+@media(min-width:881px) and (max-height:850px){:root{font-size:14px}header{padding:.35rem 1rem}main{margin:.4rem auto}.layout{height:calc(100vh - 123px);min-height:505px;gap:.42rem}.side,.right{gap:.36rem}.panel{padding:.3rem .5rem;gap:.12rem}.row{margin:.035rem 0}button{padding:.24rem .36rem}.side select,.side input[type=text]{padding:.09rem .27rem}footer{margin-top:.3rem}}
+@media(min-width:881px) and (max-height:740px){:root{font-size:13px}header{padding:.3rem 1rem}main{margin:.35rem auto}.layout{height:calc(100vh - 108px);min-height:500px;grid-template-columns:minmax(255px,25fr) minmax(0,75fr)}.panel{padding:.24rem .43rem;gap:.08rem}.row{margin:0}button{padding:.17rem .3rem}.side select,.side input[type=text]{padding:.04rem .25rem}.side .hint{font-size:.74rem}.read{line-height:1.32}.buttons{margin-top:.11rem}}
+@media(max-width:880px){.layout{grid-template-columns:1fr;height:auto;min-height:0}.right{display:flex}.wave{height:245px;flex:none}.timeGrid{grid-template-rows:repeat(3,145px)}.row{grid-template-columns:6rem minmax(0,1fr) 5rem}}
+@media(max-width:460px){main{padding:0 .45rem}.panel{padding:.45rem}.wave{height:220px}.timeGrid{grid-template-columns:minmax(0,1fr) 100px;grid-template-rows:repeat(3,135px);gap:.2rem .1rem}.row{grid-template-columns:5.7rem minmax(0,1fr) 4.5rem}.buttons button{font-size:.88rem}}
+</style></head>
+<body><header><a href="https://kn-rbg.github.io/Physik_Simulationen/" rel="noopener">← Physik-Simulationen</a><h1>02 – Zeitliche und räumliche Darstellung harmonischer Wellen</h1><small>Mechanische Wellen · Kursstufe JG1/JG2 · Wellenbild, Zeitdiagramme und Zeiger</small></header>
+<main><div class="layout"><aside class="side" aria-label="Versuchssteuerung">
+<section class="panel"><h2>Versuchsparameter</h2><div id="parameters"></div><output class="read green" id="derived"></output><p class="hint">Elf Teilchen; Teilchen 1 befindet sich im Ursprung.</p></section>
+<section class="panel"><h2>Teilchen (Nummer)</h2><div id="picks"></div><p class="hint">Teilchen auch im Wellenbild anklicken.</p></section>
+<section class="panel"><h2>Zeitsteuerung</h2><div id="playback"></div><div class="buttons"><button id="play" class="primary">Start</button><button id="rewind">Anfang</button><button id="reset">Startwerte</button></div><p class="hint">Zeitpunkte aus dem Skript</p><div class="buttons four"><button data-u=".5"><i>T</i>/2</button><button data-u=".75">3<i>T</i>/4</button><button data-u="1"><i>T</i></button><button data-u="1.5">3<i>T</i>/2</button></div><output class="read green" id="status"></output><p class="hint">Zeitdiagramme für einen Zeitsprung anklicken.</p></section>
+<section class="panel"><h2>Wellengleichung</h2><div class="formula"><i>s</i>(<i>x</i>, <i>t</i>) = <i>ŝ</i> · sin[2π(<i>t</i>/<i>T</i> − <i>x</i>/<i>λ</i>)]<br>für <i>t</i> ≥ <i>t</i><sub><i>x</i></sub> = <i>x</i>/<i>c</i>; vorher <i>s</i> = 0.</div><p class="hint">Die Zeiger rotieren erst nach Ankunft der Welle gegen den Uhrzeigersinn. Die vertikale Projektion entspricht der Auslenkung.</p></section>
+</aside><div class="right" aria-label="Wellenbild und Zeitdiagramme">
+<section class="panel chartPanel"><h2>Momentaufnahme: <i>s</i>(<i>x</i>)</h2><svg id="wave" class="plot wave" role="img" aria-label="Räumliches Wellenbild mit elf Teilchen, Wellenfront, anklickbare Teilchen"></svg><div class="waveLegend"><span><b></b> Wellenfront <i>x</i><sub>F</sub> = <i>ct</i></span><span>Farben ordnen Teilchen, Zeitverläufe und Zeiger einander zu.</span></div></section>
+<section class="panel chartPanel"><h2>Zeitliche Verläufe: <i>s</i>(<i>t</i>) und Zeigerdiagramme</h2><div class="timeGrid" id="timeGrid"></div></section>
+</div></div><footer>Ideal harmonische Querwelle mit positivem Sinusstart am Erreger. Vor Ankunft der Welle bleiben die Teilchen in Ruhelage. Keine Dämpfung oder Reflexion.</footer></main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),BLUE="#1759a7",RED="#b6383d",GREEN="#16805d",NAVY="#193c58",INK="#253946",MUTED="#536477",GRID="#dce4ec",BORDER="#d4dfe8",COLORS=[BLUE,RED,GREEN],ORANGE="#c38724";
+const DEFAULT=Object.freeze({A:1,T:2,lam:8,dx:1,N:11}),LIMITS={A:[.2,3,.1],T:[.5,5,.1],lam:[2,20,.5],dx:[.5,2,.1],speed:[.1,2,.1]};
+const clamp=(v,l,h)=>Math.max(l,Math.min(h,v)),mi=s=>'<tspan font-style="italic">'+s+'</tspan>';
+function fmt(v,n=2){if(Math.abs(v)<.5*10**(-n))v=0;return v.toFixed(n).replace(".",",").replace("-","−")}
+function parse(s){let q=String(s).trim().replace(",",".").replace("−","-");if(!q||!/^[-+]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][-+]?\d+)?$/.test(q))throw Error("Ungültige Zahl");let x=Number(q);if(!Number.isFinite(x))throw Error("Ungültige Zahl");return x}
+function info(p){const c=p.lam/p.T,f=1/p.T,length=(p.N-1)*p.dx;return {c,f,length,duration:Math.max(3*p.T,length/c+2*p.T)}}
+function phase(p,x,t){return 2*Math.PI*(t/p.T-x/p.lam)}
+function arrival(p,x){return x/info(p).c}
+function state(p,x,t){return t>=arrival(p,x)-1e-12?p.A*Math.sin(phase(p,x,t)):0}
+function phasor(p,x,t){if(t<arrival(p,x)-1e-12)return null;let a=phase(p,x,t);return [Math.cos(a),Math.sin(a)]}
+let p={...DEFAULT},t=0,speed=1,selected=[1,3,9],running=false,last=0,raf=0;const geos={};
+function row(k,lab,aria){return '<div class="row"><label for="'+k+'-field">'+lab+'</label><input id="'+k+'-range" type="range" aria-label="'+aria+' Schieberegler"><input id="'+k+'-field" type="text" inputmode="decimal" aria-label="'+aria+' als Zahl"></div>'}
+$("parameters").innerHTML=[["A","<i>ŝ</i> / cm","Amplitude"],["T","<i>T</i> / s","Periodendauer"],["lam","<i>λ</i> / cm","Wellenlänge"],["dx","<i>Δx</i> / cm","Teilchenabstand"]].map(x=>row(...x)).join("");
+$("playback").innerHTML=row("t","<i>t</i> / s","Zeit")+row("speed","Tempo / ×","Wiedergabetempo");
+$("picks").innerHTML=selected.map((n,i)=>'<div class="pickrow" style="color:'+COLORS[i]+'"><label for="pick'+i+'">'+(i+1)+'. Zeiger</label><select id="pick'+i+'" aria-label="Teilchen für Zeiger '+(i+1)+'"><option value="">–</option>'+Array.from({length:11},(_,j)=>'<option>'+String(j+1)+'</option>').join("")+'</select></div>').join("");
+$("timeGrid").innerHTML=selected.map((n,i)=>'<svg id="time'+i+'" class="plot" role="img" aria-label="Zeitdiagramm '+(i+1)+', anklicken für Zeitsprung"></svg><svg id="phasor'+i+'" class="phPlot" role="img" aria-label="Zeigerdiagramm '+(i+1)+'"></svg>').join("");
+const keys=["A","T","lam","dx","t","speed"];
+function sync(){
+ const q=info(p);
+ for(const k of keys){let range=$(k+"-range"),field=$(k+"-field"),limits=k==="t"?[0,q.duration,.01]:LIMITS[k],val=k==="t"?t:k==="speed"?speed:p[k];range.min=limits[0];range.max=limits[1];range.step=limits[2];range.value=val;if(document.activeElement!==field)field.value=fmt(val)}
+ selected.forEach((n,i)=>{$("pick"+i).value=n===null?"":String(n)});
+ $("derived").innerHTML="<i>f</i> = "+fmt(q.f)+" Hz &nbsp;&nbsp; <i>c</i> = <i>λf</i> = "+fmt(q.c)+" cm/s";
+ $("status").innerHTML="<i>t</i> = "+fmt(t)+" s &nbsp; <i>x</i><sub>F</sub> = "+fmt(q.c*t)+" cm<br>Wellenfront: "+(q.c*t<=q.length?"im Bild":"außerhalb des Bildes");$("play").textContent=running?"Pause":"Start";
+}
+function pause(){running=false;if(raf)cancelAnimationFrame(raf);raf=0}
+function advance(now){if(running){t=Math.min(info(p).duration,t+Math.max(0,now-last)/1000*speed);if(t>=info(p).duration)pause()}last=now}
+let lastDraw=0;
+function frame(now){raf=0;if(!running)return;advance(now);if(!running||now-lastDraw>=30){lastDraw=now;sync();render()}if(running)raf=requestAnimationFrame(frame)}
+function seek(value){pause();t=clamp(value,0,info(p).duration);sync();render()}
+function setValue(k,v){
+ if(k==="t"){seek(v);return}
+ let [lo,hi,step]=LIMITS[k];v=Number(clamp(lo+Math.round((v-lo)/step)*step,lo,hi).toFixed(3));
+ if(k==="speed"){advance(performance.now());speed=v}
+ else if(p[k]!==v){pause();p={...p,[k]:v};t=Math.min(t,info(p).duration)}
+ sync();render();
+}
+for(const k of keys){const r=$(k+"-range"),f=$(k+"-field");r.addEventListener("input",()=>setValue(k,Number(r.value)));const commit=()=>{try{setValue(k,parse(f.value))}catch(e){}f.value=fmt(k==="t"?t:k==="speed"?speed:p[k]);sync()};f.addEventListener("change",commit);f.addEventListener("keydown",ev=>{if(ev.key==="Enter"){ev.preventDefault();commit();f.blur()}})}
+function pick(i,n){const j=selected.indexOf(n);if(n!==null&&j!==-1&&j!==i)selected[j]=selected[i];selected[i]=n;sync();render()}
+selected.forEach((n,i)=>$("pick"+i).addEventListener("change",e=>pick(i,e.target.value?Number(e.target.value):null)));
+$("play").addEventListener("click",()=>{if(running){advance(performance.now());pause();sync();render()}else{if(t>=info(p).duration-1e-8)t=0;running=true;last=performance.now();sync();render();raf=requestAnimationFrame(frame)}});
+$("rewind").addEventListener("click",()=>seek(0));$("reset").addEventListener("click",()=>{pause();p={...DEFAULT};speed=1;t=0;selected=[1,3,9];document.activeElement?.blur();sync();render()});
+document.querySelectorAll("[data-u]").forEach(b=>b.addEventListener("click",()=>seek(Number(b.dataset.u)*p.T)));
+const line=(x,y,x2,y2,c=GRID,w=1,dash="")=>'<line x1="'+x+'" y1="'+y+'" x2="'+x2+'" y2="'+y2+'" stroke="'+c+'" stroke-width="'+w+'" '+(dash?'stroke-dasharray="'+dash+'"':'')+'/>';
+const circle=(x,y,r,c,stroke="none",w=1)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="'+stroke+'" stroke-width="'+w+'"/>';
+const txt=(x,y,s,c=INK,size=12,anchor="middle",extra="")=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+size+'" text-anchor="'+anchor+'" '+extra+'>'+s+'</text>';
+const path=(d,c,w=1.6,dash="")=>'<path d="'+d+'" stroke="'+c+'" fill="none" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round" '+(dash?'stroke-dasharray="'+dash+'"':'')+'/>';
+function poly(points){return points.map((a,i)=>(i?"L":"M")+a[0].toFixed(2)+" "+a[1].toFixed(2)).join(" ")}
+function arrow(x,y,x2,y2,c,w=2){const angle=Math.atan2(y2-y,x2-x),l=7;return line(x,y,x2,y2,c,w)+'<path d="M'+x2+' '+y2+' L'+(x2-l*Math.cos(angle-.46))+' '+(y2-l*Math.sin(angle-.46))+' L'+(x2-l*Math.cos(angle+.46))+' '+(y2-l*Math.sin(angle+.46))+' Z" fill="'+c+'"/>'}
+function size(svg){let r=svg.getBoundingClientRect(),w=Math.max(50,Math.round(r.width)),h=Math.max(50,Math.round(r.height));svg.setAttribute("viewBox","0 0 "+w+" "+h);return [w,h]}
+function ticks(max,count=6){let raw=max/count,pow=10**Math.floor(Math.log10(raw)),n=raw/pow,step=(n<=1?1:n<=2?2:n<=2.5?2.5:n<=5?5:10)*pow;let out=[];for(let i=0;i*step<=max+1e-8;i++)out.push(i*step);return out}
+function grid(svg,id,minX,maxX,minY,maxY,showX,xLabel,wave=false){
+ let [w,h]=size(svg),small=w<350,fs=small?10:12,l=small?42:53,r=11,top=wave?18:8,b=showX?33:10,gw=Math.max(10,w-l-r),gh=Math.max(10,h-top-b),X=x=>l+(x-minX)/(maxX-minX)*gw,Y=y=>top+(maxY-y)/(maxY-minY)*gh;
+ geos[id]={w,h,l,r,top,b,gw,gh,minX,maxX,minY,maxY,X,Y};
+ let html='<rect x="'+l+'" y="'+top+'" width="'+gw+'" height="'+gh+'" fill="#fff" stroke="'+BORDER+'"/>';
+ for(const y of [-p.A,0,p.A]){html+=line(l,Y(y),l+gw,Y(y),y===0?MUTED:GRID,y===0?1:.8)+txt(l-7,Y(y)+4,fmt(y,1),INK,fs,"end")}
+ for(const x of ticks(wave?info(p).length:maxX,small?4:6)){html+=line(X(x),top,X(x),top+gh,GRID,.8);if(showX)html+=txt(X(x),top+gh+13,fmt(x,1),INK,fs)}
+ html+=txt(12,top+gh/2,mi("s")+" / cm",INK,fs,"middle",'transform="rotate(-90 12 '+(top+gh/2)+')"');
+ if(showX)html+=txt(l+gw/2,h-2,xLabel,INK,fs);
+ return {html,X,Y,w,h,top,l,gw,gh,fs};
+}
+function drawWave(){
+ const svg=$("wave"),q=info(p),xF=q.c*t,g=grid(svg,"wave",-.4*p.dx,q.length+.4*p.dx,-1.3*p.A,1.5*p.A,true,mi("x")+" / cm",true),{X,Y}=g;
+ let h=g.html;const count=Math.max(501,Math.ceil(100*q.length/p.lam));let xs=Array.from({length:count},(_,j)=>q.length*j/(count-1));if(xF>0&&xF<q.length)xs.push(xF);xs.sort((a,b)=>a-b);
+ h+=path(poly(xs.map(x=>[X(x),Y(state(p,x,t))])),NAVY,2);
+ if(xF<=q.length)h+=line(X(xF),g.top,X(xF),g.top+g.gh,ORANGE,1.5,"5 4");
+ for(let j=0;j<p.N;j++){let x=j*p.dx,y=state(p,x,t),n=j+1,i=selected.indexOf(n),col=i<0?MUTED:COLORS[i];h+=line(X(x),Y(0),X(x),Y(y),col,.9)+circle(X(x),Y(y),i<0?3.2:5,col)+txt(X(x),Y(1.28*p.A)+3,n,col,g.fs)}
+ svg.innerHTML=h;
+}
+function drawTime(i){
+ let svg=$("time"+i),q=info(p),g=grid(svg,"time"+i,0,q.duration,-1.25*p.A,1.25*p.A,i===2,mi("t")+" / s"),{X,Y}=g,n=selected[i],col=COLORS[i],h=g.html;
+ if(n!==null){let x=(n-1)*p.dx,ta=arrival(p,x),count=Math.max(2,Math.floor(120*t/p.T)+1),tt=Array.from({length:count},(_,j)=>t*j/(count-1));if(ta>0&&ta<t)tt.push(ta);tt.sort((a,b)=>a-b);
+ if(ta>0)h+=line(X(ta),g.top,X(ta),g.top+g.gh,col,.9,"2 4");
+ h+=path(poly(tt.map(u=>[X(u),Y(state(p,x,u))])),col,1.8)+circle(X(t),Y(state(p,x,t)),3.6,col)}
+ h+=line(X(t),g.top,X(t),g.top+g.gh,MUTED,1,"4 3");
+ svg.innerHTML=h;
+}
+function drawPhasor(i){
+ const svg=$("phasor"+i),[w,h]=size(svg),n=selected[i],col=COLORS[i],small=w<130,fs=small?10:12,CX=w/2,CY=h/2+9,R=Math.max(10,Math.min((h-24)/2-5,w/2-9,65));let s="";
+ if(n===null)s+=txt(CX,13,"Kein Teilchen",MUTED,fs);
+ else{let x=(n-1)*p.dx;s+=txt(CX,12,"Teilchen "+n,col,fs);s+=txt(CX,24,mi("x")+" = "+fmt(x,1)+" cm",col,fs-1)}
+ const r=Math.max(10,Math.min(R,(h-34)/2-4)),cy=Math.max(29+r,CY);
+ s+=circle(CX,cy,r,"none",BORDER,1.3)+line(CX-r-3,cy,CX+r+3,cy,GRID)+line(CX,cy-r-3,CX,cy+r+3,GRID);
+ let q=n===null?null:phasor(p,(n-1)*p.dx,t);
+ if(!q){s+=txt(CX,cy-1,n===null?"nicht":"noch in",MUTED,fs);s+=txt(CX,cy+fs,n===null?"ausgewählt":"Ruhe",MUTED,fs)}
+ else{let [u,v]=q,ex=CX+r*u,ey=cy-r*v;s+=line(ex,ey,CX,ey,col,1,"4 3")+line(CX,cy,CX,ey,col,2.6)+circle(CX,ey,2.6,col)+arrow(CX,cy,ex,ey,col,2);
+ let a=.35,b=1.03,ax=CX+r*Math.cos(a),ay=cy-r*Math.sin(a),bx=CX+r*Math.cos(b),by=cy-r*Math.sin(b);
+ s+=path("M"+ax+" "+ay+" A"+r+" "+r+" 0 0 0 "+bx+" "+by,MUTED,1)+arrow(bx+4*Math.sin(b),by+4*Math.cos(b),bx,by,MUTED,.8)}
+ svg.innerHTML=s;
+}
+function render(){drawWave();for(let i=0;i<3;i++){drawTime(i);drawPhasor(i)}}
+function coordinate(ev,svg,g){let rect=svg.getBoundingClientRect();return (ev.clientX-rect.left)*g.w/rect.width}
+$("wave").addEventListener("click",ev=>{let g=geos.wave,x=coordinate(ev,$("wave"),g);if(x<g.l||x>g.l+g.gw)return;let n=Math.round((g.minX+(x-g.l)/g.gw*(g.maxX-g.minX))/p.dx)+1;if(n<1||n>p.N||selected.includes(n))return;let i=selected.indexOf(null);pick(i===-1?0:i,n)});
+for(let i=0;i<3;i++)$("time"+i).addEventListener("click",ev=>{let g=geos["time"+i],x=coordinate(ev,$("time"+i),g);if(x>=g.l&&x<=g.l+g.gw)seek((x-g.l)/g.gw*info(p).duration)});
+new ResizeObserver(()=>render()).observe(document.querySelector(".right"));
+window.MW02={model:{info,phase,arrival,state,phasor},snapshot:()=>({p:{...p},t,speed,selected:[...selected],running}),clock:()=>({t,last}),geometry:id=>geos[id]};
+sync();render();
+</script></body></html>

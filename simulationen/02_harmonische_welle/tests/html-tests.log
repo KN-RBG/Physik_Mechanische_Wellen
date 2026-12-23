@@ -1,0 +1,54 @@
+OK Eigenständiger Offline-Start und Startwerte 
+OK Vor Ankunft nur erster Zeiger aktiv 
+OK Elf Teilchen im Wellenbild 
+OK Drei einzelne Zeitdiagramme 
+OK Python-Parität: 6435 Punkte; Amplitude, Phase, Frequenz, Geschwindigkeit, Länge, Dauer max |Δs|=1.11e-16 cm
+OK Skriptzeitpunkt 1 
+OK Zeiger-Ankunft korrekt 1 
+OK Skriptzeitpunkt 1.5 
+OK Zeiger-Ankunft korrekt 1.5 
+OK Skriptzeitpunkt 2 
+OK Zeiger-Ankunft korrekt 2 
+OK Skriptzeitpunkt 3 
+OK Zeiger-Ankunft korrekt 3 
+OK Periodendauer Eingabe/Regler 
+OK Wellenlängenregler synchron 
+OK Amplitude 
+OK Teilchenabstand 
+OK Ungültige Eingabe verworfen 
+OK Amplitude Grenzwert 
+OK Amplitude unterer Grenzwert 
+OK Auswahl 7 
+OK Doppelte Auswahl wird getauscht 
+OK Drittes Diagramm abwählbar 
+OK Teilchen 4 anklickbar 
+OK Zeit per Diagramm anklickbar 
+OK Zeitsprung 
+OK Progressive Kurven enden an aktueller Zeit 
+OK Zeitregler synchronisiert Eingabe 
+OK Anfang behält Parameter 
+OK Tempo per direkter Eingabe 
+OK Tatsächliche Animation und Pause (4.401200000000012, {'t': 0.338399999999976, 'last': 12372.9}, {'t': 4.401200000000012, 'last': 14404.300000000017})
+OK Pause hält die Zeit 
+OK Endbegrenzung 
+OK Neustart am Ende 
+OK Vollständiger Reset 
+OK Layout 1920×1080 DPR 1 
+OK Layout 1920×1080 DPR 1.25 
+OK Layout 1920×1080 DPR 1.5 
+OK Layout 1920×1080 DPR 2 
+OK Layout 1366×768 DPR 1 
+OK Layout 1366×768 DPR 1.25 
+OK Layout 1366×768 DPR 1.5 
+OK Layout 1366×768 DPR 2 
+OK Layout 1000×660 DPR 1 
+OK Layout 1000×660 DPR 1.25 
+OK Layout 1000×660 DPR 1.5 
+OK Layout 1000×660 DPR 2 
+OK Layout 390×844 DPR 1 
+OK Layout 390×844 DPR 1.25 
+OK Layout 390×844 DPR 1.5 
+OK Layout 390×844 DPR 2 
+OK Keine JavaScript-/Konsolenfehler [[], []]
+OK Keine Netzwerkzugriffe {'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/02-html/simulation.html'}
+FINAL 53 / 53

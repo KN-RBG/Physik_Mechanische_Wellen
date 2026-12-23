@@ -1,10 +1,14 @@
 # 02 – Zeitliche und räumliche Darstellung harmonischer Wellen
 
-**Entwicklungsstand:** Python getestet; persönliche Prüfung und Freigabe ausstehend. Noch keine HTML-Version und keine offizielle Veröffentlichung.
+**Entwicklungsstand:** Python persönlich freigegeben; HTML-Testversion eigenständig getestet und zur persönlichen Prüfung bereit. Keine offizielle Veröffentlichungsfreigabe.
 
 Grundlage: Unterrichtsskript *Mechanische Wellen*, § 5.3 (PDF-Seiten 11–29), insbesondere Arbeitsblätter zur Zeigerdarstellung und Anwendungsaufgabe (PDF-Seiten 12–17).
 
-## Start
+## HTML-Testversion
+
+[simulation.html](simulation.html) herunterladen und direkt per Doppelklick im Browser öffnen. HTML, CSS, SVG und JavaScript befinden sich in einer Datei; keine externe Bibliothek oder Internetverbindung erforderlich. Die Darstellung ist für PC optimiert, bei schmalen Fenstern wird sie untereinander angeordnet. Bedienung und Modell entsprechen dem Python-Prototyp; Details und Ergebnisse siehe [HTML_TESTBERICHT.md](HTML_TESTBERICHT.md).
+
+## Python-Start
 
 Python 3 mit NumPy, Matplotlib, Pillow und Tkinter (unter Linux ggf. separat zu installieren):
 
@@ -31,7 +35,7 @@ Nach rechts laufende ideal harmonische Transversalwelle mit positivem Sinusstart
 
 ## Prüfung
 
-Siehe [TESTBERICHT.md](TESTBERICHT.md) und [tests](tests/).
+Siehe [TESTBERICHT.md](TESTBERICHT.md), [HTML_TESTBERICHT.md](HTML_TESTBERICHT.md) und [tests](tests/).
 
 ```bash
 python harmonische_wellen.py --test
