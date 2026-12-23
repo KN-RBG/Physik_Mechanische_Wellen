@@ -11,6 +11,6 @@ test_sonic_front_touch (__main__.ModelTests.test_sonic_front_touch) ... ok
 test_stationary (__main__.ModelTests.test_stationary) ... ok
 
 ----------------------------------------------------------------------
-Ran 11 tests in 0.054s
+Ran 11 tests in 0.138s
 
 OK

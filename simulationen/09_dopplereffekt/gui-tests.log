@@ -38,9 +38,22 @@ OK Vollständiger Reset
 OK Tempo und Start/Pause fortschreitend 
 OK Pause hält Zeit 
 OK Anfang setzt Zeit zurück 
+OK Koordinatendialog übernimmt vier Werte 
+OK Koinzidenz im Koordinatendialog abgelehnt 
+OK Mausziehen Quelle tatsächlich verschiebt Anfangspunkt (np.float64(-5.0), np.float64(1.2))
+OK Mausziehen Empfänger tatsächlich verschiebt Anfangspunkt (np.float64(1.0), np.float64(2.1))
+OK Vorbeiflug-Vorwahl und längeres Zeitfenster 
+OK Off-axis tatsächliche Ankunft und retardiertes Licht/Sendsignal 
+SCREEN MW09_2D_Vorbeiflug_Annaeherung_1366x768.png 1326 722
+OK Off-axis Passage ohne Stopp und tiefere momentane Frequenz 
+SCREEN MW09_2D_Vorbeiflug_Entfernung_1366x768.png 1326 722
+SCREEN MW09_2D_Kompakt_1000x690.png 1000 690
+OK Längeres Zeitfenster einstellbar 
+OK Mach-Quellenposition bleibt versetzt 
+OK Reset stellt auch Positionen und Zeitfenster wieder her 
 SCREEN MW09_Kompakt_1000x690.png 1000 690
 OK Alle Hauptbedienelemente in 1000×690 sichtbar 
 SCREEN MW09_Breit_1920x1080.png 1880 1020
 OK Alle Hauptbedienelemente in 1880×1020 sichtbar 
 OK Keine Tk-Callback-Ausnahme []
-FINAL 35 / 35
+FINAL 45 / 45

@@ -160,6 +160,56 @@
     "details": ""
   },
   {
+    "name": "Koordinatendialog übernimmt vier Werte",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Koinzidenz im Koordinatendialog abgelehnt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Mausziehen Quelle tatsächlich verschiebt Anfangspunkt",
+    "passed": true,
+    "details": "(np.float64(-5.0), np.float64(1.2))"
+  },
+  {
+    "name": "Mausziehen Empfänger tatsächlich verschiebt Anfangspunkt",
+    "passed": true,
+    "details": "(np.float64(1.0), np.float64(2.1))"
+  },
+  {
+    "name": "Vorbeiflug-Vorwahl und längeres Zeitfenster",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Off-axis tatsächliche Ankunft und retardiertes Licht/Sendsignal",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Off-axis Passage ohne Stopp und tiefere momentane Frequenz",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Längeres Zeitfenster einstellbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Mach-Quellenposition bleibt versetzt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Reset stellt auch Positionen und Zeitfenster wieder her",
+    "passed": true,
+    "details": ""
+  },
+  {
     "name": "Alle Hauptbedienelemente in 1000×690 sichtbar",
     "passed": true,
     "details": ""

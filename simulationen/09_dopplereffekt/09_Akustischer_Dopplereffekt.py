@@ -157,7 +157,7 @@ class Clock:
         self.advance();self.speed=n
 
 # UI quantities in SI. Physical duration is 80 ms, slowed to 10 ms / real second.
-D0=10.;TMAX=.080
+D0=10.;TMAX=.080;POSMAX=20.;MIN_GAP=.1
 MODES=('Bewegte Quelle','Bewegter Empfänger','Beide bewegt','Schallmauer / Mach-Kegel')
 LIMITS={'c':(300.,370.,1.),'f':(100.,1000.,10.),'vQ':(-250.,250.,5.),'vB':(-250.,250.,5.),'Ma':(.8,2.,.05)}
 @dataclass(frozen=True)
@@ -169,10 +169,20 @@ class Params:
     Ma:float=1.4
     mode:int=0
     direction:int=1
+    xQ:float=0.
+    yQ:float=0.
+    xB:float=10.
+    yB:float=0.
+    duration:float=.080
     def __post_init__(self):
         for k,(lo,hi,_) in LIMITS.items():
             n=getattr(self,k)
             if not math.isfinite(n) or not lo<=n<=hi:raise ValueError(f"{k}: zulässig {fmt(lo)} bis {fmt(hi)}.")
+        for k in ('xQ','yQ','xB','yB'):
+            n=getattr(self,k)
+            if not math.isfinite(n) or abs(n)>POSMAX:raise ValueError("Positionen müssen zwischen −20 und 20 m liegen.")
+        if math.hypot(self.xB-self.xQ,self.yB-self.yQ)<MIN_GAP:raise ValueError("Quelle und Empfänger müssen mindestens 0,1 m auseinanderliegen.")
+        if self.duration not in (.080,.160,.320):raise ValueError("Ungültiges Zeitfenster.")
         if self.mode not in range(4) or self.direction not in (-1,1):raise ValueError("Ungültiger Modus oder Richtung.")
     @property
     def qv(self):return self.direction*self.Ma*self.c if self.mode==3 else self.vQ if self.mode in (0,2) else 0.
@@ -180,9 +190,11 @@ class Params:
     def bv(self):return self.vB if self.mode in (1,2) else 0.
     @property
     def end(self):
-        # Before the roles swap: the longitudinal propagation direction is +x.
-        if self.mode!=3 and self.qv>self.bv:return min(TMAX,D0/(self.qv-self.bv)*(1-1e-8))
-        return TMAX
+        # Stop just before a true collision, not for off-axis passage.
+        if self.mode!=3 and abs(self.yQ-self.yB)<1e-12 and self.qv!=self.bv:
+            dt=(self.xB-self.xQ)/(self.qv-self.bv)
+            if dt>0:return min(self.duration,dt*(1-1e-8))
+        return self.duration
     @property
     def lambda0(self):return self.c/self.f
     @property
@@ -190,7 +202,10 @@ class Params:
     @property
     def lminus(self):return (self.c+self.qv)/self.f if self.mode!=3 else math.nan
     @property
-    def fB(self):return self.f*(self.c-self.bv)/(self.c-self.qv) if self.mode!=3 else math.nan
+    def fB(self):
+        if self.mode==3 or abs(self.yQ-self.yB)>1e-12:return math.nan
+        n=1 if self.xB>self.xQ else -1
+        return self.f*(self.c-n*self.bv)/(self.c-n*self.qv)
     @property
     def mu(self):return math.asin(1/self.Ma) if self.mode==3 and self.Ma>1 else math.nan
 
@@ -203,15 +218,33 @@ def emission_times(p,t):
 
 def fronts(p,t):
     e=emission_times(p,t)
-    return e,p.qv*e,np.maximum(0.,p.c*(t-e))
+    return e,p.xQ+p.qv*e,np.maximum(0.,p.c*(t-e))
+
+def travel_delay(dx,dy,v,c):
+    """Positive root of |(dx,dy)+(v,0) d| = c d, |v|<c."""
+    b=np.asarray(dx)*v;k=np.asarray(dx)**2+np.asarray(dy)**2;A=c*c-v*v
+    return (b+np.sqrt(b*b+A*k))/A
 
 def arrivals(p,t):
-    """Exact front intersection with receiver x_B = D0 + v_B t, on +x.
-    No reception model when the Mach geometry supplement is selected."""
+    """Actual spherical-front intersections with the moving receiver."""
     if p.mode==3:return np.empty(0)
-    e=emission_times(p,t)
-    arr=(D0+(p.c-p.qv)*e)/(p.c-p.bv)
+    e=emission_times(p,t);dx=p.xB-p.xQ+(p.bv-p.qv)*e;dy=p.yB-p.yQ
+    arr=e+travel_delay(dx,dy,p.bv,p.c)
     return arr[arr<=t+1e-12]
+
+def retarded(p,t):
+    """Continuous retarded emission time and ray direction at observation."""
+    if p.mode==3:return math.nan,math.nan,math.nan
+    dx=p.xB-p.xQ+(p.bv-p.qv)*t;dy=p.yB-p.yQ
+    d=float(travel_delay(dx,dy,p.qv,p.c));e=t-d
+    if e<-1e-12 or d<=1e-14:return math.nan,math.nan,math.nan
+    nx=(dx+p.qv*d)/(p.c*d);ny=dy/(p.c*d)
+    return max(0.,e),nx,ny
+
+def instantaneous(p,t):
+    e,nx,ny=retarded(p,t)
+    if not math.isfinite(nx):return math.nan
+    return p.f*(p.c-nx*p.bv)/(p.c-nx*p.qv)
 
 def measured(p,t):
     a=arrivals(p,t)
@@ -220,8 +253,8 @@ def measured(p,t):
 def cone(p,t):
     """Two finite envelope segments from apex to the oldest front's tangencies."""
     if p.mode!=3 or p.Ma<=1 or t<=0:return None
-    apex=p.qv*t;x=p.direction*p.c*t/p.Ma;y=p.c*t*math.sqrt(1-1/p.Ma**2)
-    return np.array([[[apex,0],[x,y]],[[apex,0],[x,-y]]])
+    apex=p.xQ+p.qv*t;x=p.xQ+p.direction*p.c*t/p.Ma;y=p.c*t*math.sqrt(1-1/p.Ma**2)
+    return np.array([[[apex,p.yQ],[x,p.yQ+y]],[[apex,p.yQ],[x,p.yQ-y]]])
 
 class App:
     def __init__(self,root):
@@ -232,7 +265,7 @@ class App:
         setup_math_typography(root);self.tk,self.ttk=tk,ttk;self.root=root
         self.p=Params();self.clock=Clock();self.updating=False;self.closed=False;self.last_draw=-1.
         self.mode=tk.StringVar(value=MODES[0]);self.direction=tk.StringVar(value='+x');self.showwave=tk.BooleanVar(value=True);self.showlambda=tk.BooleanVar(value=True)
-        self.vars={};self.scales={};self.entries={}
+        self.vars={};self.scales={};self.entries={};self.fieldlabels={};self.drag=None;self.position_dialog=None;self.durationvar=tk.StringVar(value="80 ms")
         self.status=tk.StringVar(value='Quelle bewegt sich auf den Empfänger zu; Wellen breiten sich mit c aus.')
         self.readout=tk.StringVar();self.live=tk.StringVar();self.formula=tk.StringVar();self.remarks=tk.StringVar()
         root.title('09 – Akustischer Dopplereffekt | Mechanische Wellen JG1/JG2')
@@ -250,12 +283,12 @@ class App:
         self.modebox=ttk.Combobox(controls,textvariable=self.mode,values=MODES,state='readonly',width=22);self.modebox.grid(row=0,column=1,columnspan=2,sticky='ew',pady=2);self.modebox.bind('<<ComboboxSelected>>',lambda _:self.change_mode())
         fields=[('c',r'$c$ / m/s'),('f',r'$f_0$ / Hz'),('vQ',r'$v_\mathrm{Q}$ / m/s'),('vB',r'$v_\mathrm{B}$ / m/s'),('Ma',r'$\mathrm{Ma}$')]
         for row,(k,label) in enumerate(fields,1):
-            MathLabel(controls,text=label,style='Card.TLabel').grid(row=row,column=0,sticky='w',padx=(0,5),pady=1)
+            lab= MathLabel(controls,text=label,style='Card.TLabel');lab.grid(row=row,column=0,sticky='w',padx=(0,5),pady=1);self.fieldlabels[k]=lab
             v=tk.StringVar();self.vars[k]=v;lo,hi,_=LIMITS[k]
             sc=ttk.Scale(controls,from_=lo,to=hi,length=100,command=lambda x,k=k:self.slider(k,x));sc.grid(row=row,column=1,sticky='ew',padx=3,pady=2);self.scales[k]=sc
             ent=ttk.Entry(controls,width=9,textvariable=v,justify='right');ent.grid(row=row,column=2,padx=(3,0));self.entries[k]=ent
             ent.bind('<Return>',lambda _e,k=k:self.commit(k));ent.bind('<FocusOut>',lambda _e,k=k:self.commit(k));ent.bind('<Escape>',lambda _e:self.sync())
-        ttk.Label(controls,text='Mach-Richtung',style='Card.TLabel').grid(row=6,column=0,sticky='w')
+        self.dirlabel=ttk.Label(controls,text='Mach-Richtung',style='Card.TLabel');self.dirlabel.grid(row=6,column=0,sticky='w')
         self.dirbox=ttk.Combobox(controls,textvariable=self.direction,values=('+x','−x'),state='readonly',width=7);self.dirbox.grid(row=6,column=1,columnspan=2,sticky='ew',pady=2);self.dirbox.bind('<<ComboboxSelected>>',lambda _:self.change_direction())
         ttk.Label(controls,text='Tempo',style='Card.TLabel').grid(row=7,column=0,sticky='w',pady=1)
         self.speedvar=tk.StringVar();self.speedscale=ttk.Scale(controls,from_=.1,to=2,command=self.change_speed)
@@ -269,18 +302,24 @@ class App:
         self.play=ttk.Button(action,text='Start',command=self.toggle,style='Primary.TButton');self.play.grid(row=0,column=0,sticky='ew',padx=1)
         self.begin=ttk.Button(action,text='Anfang',command=self.rewind);self.begin.grid(row=0,column=1,sticky='ew',padx=1)
         self.reset_button=ttk.Button(action,text='Startwerte',command=self.reset);self.reset_button.grid(row=0,column=2,sticky='ew',padx=1)
-        self.wavecheck=ttk.Checkbutton(controls,text='Kreisfronten',variable=self.showwave,command=self.draw,style='Card.TCheckbutton');self.wavecheck.grid(row=10,column=0,columnspan=2,sticky='w')
-        self.lambdacheck=ttk.Checkbutton(controls,text='Wellenlängen',variable=self.showlambda,command=self.draw,style='Card.TCheckbutton');self.lambdacheck.grid(row=11,column=0,columnspan=2,sticky='w')
+        position=ttk.Frame(controls,style='Card.TFrame');position.grid(row=10,column=0,columnspan=3,sticky='ew',pady=(0,2))
+        position.columnconfigure(0,weight=1);position.columnconfigure(1,weight=1)
+        self.position_button=ttk.Button(position,text='Positionen…',command=self.open_positions);self.position_button.grid(row=0,column=0,sticky='ew',padx=1)
+        self.flyby_button=ttk.Button(position,text='Vorbeiflug',command=self.flyby);self.flyby_button.grid(row=0,column=1,sticky='ew',padx=1)
+        ttk.Label(controls,text='Zeitfenster',style='Card.TLabel').grid(row=11,column=0,sticky='w')
+        self.durationbox=ttk.Combobox(controls,textvariable=self.durationvar,values=('80 ms','160 ms','320 ms'),state='readonly',width=7);self.durationbox.grid(row=11,column=1,columnspan=2,sticky='ew');self.durationbox.bind('<<ComboboxSelected>>',lambda _:self.change('duration',float(self.durationvar.get().split()[0])/1000))
+        self.wavecheck=ttk.Checkbutton(controls,text='Kreisfronten' ,variable=self.showwave,command=self.draw,style='Card.TCheckbutton');self.wavecheck.grid(row=12,column=0,columnspan=2,sticky='w')
+        self.lambdacheck=ttk.Checkbutton(controls,text='Wellenlängen',variable=self.showlambda,command=self.draw,style='Card.TCheckbutton');self.lambdacheck.grid(row=12,column=1,columnspan=2,sticky='e')
         explain=ttk.LabelFrame(left,text='Modell und Vorzeichen',padding=6);explain.grid(row=1,column=0,sticky='nsew');explain.columnconfigure(0,weight=1)
-        MathLabel(explain,text=r'Ruhendes Medium; $+x$ nach rechts.',style='Card.TLabel').grid(row=0,column=0,sticky='w')
-        MathLabel(explain,text=r'$v_\mathrm{Q}>0$: Quelle nach rechts.'+'\n'+r'$v_\mathrm{B}<0$: Empfänger nach links.',style='Small.TLabel',color=MUTED).grid(row=1,column=0,sticky='w')
+        MathLabel(explain,text='Ruhendes Medium, Bewegung horizontal.'+'\nQuelle/Empfänger im Diagramm ziehen.',style='Card.TLabel').grid(row=0,column=0,sticky='w')
+        self.signlabel=MathLabel(explain,text=r'$v_\mathrm{Q}>0$: Quelle nach rechts.'+'\n'+r'$v_\mathrm{B}<0$: Empfänger nach links.',style='Small.TLabel',color=MUTED);self.signlabel.grid(row=1,column=0,sticky='w')
         MathLabel(explain,textvariable=self.formula,style='Card.TLabel',color=NAVY).grid(row=2,column=0,sticky='w',pady=(6,3))
         MathLabel(explain,textvariable=self.remarks,style='Small.TLabel',color=MUTED).grid(row=3,column=0,sticky='w')
         right=ttk.LabelFrame(body,text='Ausbreitung und Ankunft der Wellenmaxima',padding=5);right.grid(row=0,column=1,sticky='nsew');right.columnconfigure(0,weight=1);right.rowconfigure(2,weight=1)
         MathLabel(right,textvariable=self.readout,style='Card.TLabel',anchor='w').grid(row=0,column=0,sticky='ew',padx=3,pady=(0,2))
         MathLabel(right,textvariable=self.live,style='Small.TLabel',color=MUTED,anchor='w').grid(row=1,column=0,sticky='ew',padx=3,pady=(0,2))
         self.fig=Figure(figsize=(5,4),dpi=100,facecolor=WHITE);gs=self.fig.add_gridspec(2,1,left=.155,right=.965,bottom=.12,top=.93,hspace=.47,height_ratios=(2.0,1.0))
-        self.ax_wave=self.fig.add_subplot(gs[0]);self.ax_time=self.fig.add_subplot(gs[1]);self.g=FigureCanvasTkAgg(self.fig,master=right);self.g.get_tk_widget().configure(width=400,height=280);self.g.get_tk_widget().grid(row=2,column=0,sticky='nsew')
+        self.ax_wave=self.fig.add_subplot(gs[0]);self.ax_time=self.fig.add_subplot(gs[1]);self.g=FigureCanvasTkAgg(self.fig,master=right);self.g.get_tk_widget().configure(width=400,height=280);self.g.get_tk_widget().grid(row=2,column=0,sticky='nsew');self.g.mpl_connect('button_press_event',self.drag_start);self.g.mpl_connect('motion_notify_event',self.drag_motion);self.g.mpl_connect('button_release_event',self.drag_end)
         ttk.Label(root,textvariable=self.status,style='Status.TLabel',padding=(9,3),anchor='w').grid(row=2,column=0,sticky='ew')
         self.sync();self.draw();root.protocol('WM_DELETE_WINDOW',self.close);self.after_id=root.after(90,self.tick)
     def style(self):
@@ -295,7 +334,7 @@ class App:
     def sync(self):
         self.updating=True
         try:
-            self.mode.set(MODES[self.p.mode]);self.direction.set('+x' if self.p.direction>0 else '−x')
+            self.mode.set(MODES[self.p.mode]);self.direction.set('+x' if self.p.direction>0 else '−x');self.durationvar.set(str(round(self.p.duration*1000))+' ms')
             effective={'vQ':self.p.qv,'vB':self.p.bv}
             for k,(lo,hi,_) in LIMITS.items():
                 self.entries[k].state(['!disabled']);self.scales[k].state(['!disabled'])
@@ -306,6 +345,11 @@ class App:
                     self.entries[k].state(['disabled']);self.scales[k].state(['disabled'])
             self.speedvar.set(fmt(self.clock.speed));self.speedscale.set(self.clock.speed)
             self.dirbox.configure(state='readonly' if self.p.mode==3 else 'disabled')
+            for w in (self.fieldlabels['Ma'],self.entries['Ma'],self.scales['Ma'],self.dirlabel,self.dirbox):
+                w.grid() if self.p.mode==3 else w.grid_remove()
+            for w in (self.fieldlabels['vB'],self.entries['vB'],self.scales['vB'],self.signlabel):
+                w.grid_remove() if self.p.mode==3 else w.grid()
+
             self.lambdacheck.state(['disabled'] if self.p.mode==3 else ['!disabled'])
             for b,label in zip(self.presets,('Ma = 0,8','Ma = 1','Ma = 1,4') if self.p.mode==3 else ('Annäherung','Ruhe','Entfernung')):b.configure(text=label)
         finally:self.updating=False
@@ -333,10 +377,57 @@ class App:
         self.sync()
     def preset(self,sign):
         if self.p.mode==3:self.change('Ma',{1:.8,0:1.,-1:1.4}[sign]);return
-        if self.p.mode==0:p=replace(self.p,vQ=50.*sign)
-        elif self.p.mode==1:p=replace(self.p,vB=-50.*sign)
-        else:p=replace(self.p,vQ=50.*sign,vB=-50.*sign)
+        direction=1 if self.p.xB>=self.p.xQ else -1
+        if self.p.mode==0:p=replace(self.p,vQ=50.*sign*direction)
+        elif self.p.mode==1:p=replace(self.p,vB=-50.*sign*direction)
+        else:p=replace(self.p,vQ=50.*sign*direction,vB=-50.*sign*direction)
         self.p=p;self.clock.rewind();self.sync();self.update_play();self.draw();self.status.set('Bewegungsrichtung für den Vergleich gewählt.')
+    def positions(self,**kw):
+        try:p=replace(self.p,**kw)
+        except (ValueError,TypeError) as e:self.status.set(str(e));return False
+        self.p=p;self.clock.rewind();self.sync();self.update_play();self.draw()
+        self.status.set('Neue Anfangspositionen; Versuch ab Beginn.');return True
+    def flyby(self):
+        self.positions(mode=0,xQ=-6.,yQ=0.,xB=0.,yB=2.,vQ=100.,duration=.160)
+    def open_positions(self):
+        if self.position_dialog is not None and self.position_dialog.winfo_exists():
+            self.position_dialog.lift();return
+        self.clock.set_running(False);self.update_play()
+        dlg=self.tk.Toplevel(self.root);self.position_dialog=dlg;dlg.title('Anfangspositionen');dlg.transient(self.root);dlg.resizable(False,False)
+        frame=self.ttk.Frame(dlg,padding=10);frame.grid(sticky='nsew');self.posvars={};self.posentries={}
+        for i,k in enumerate(('xQ','yQ','xB','yB')):
+            tag='Q' if k[1]=='Q' else 'B';MathLabel(frame,text='$'+k[0]+r'_\mathrm{'+tag+'}$ / m',style='Card.TLabel').grid(row=i,column=0,sticky='w',padx=(0,8),pady=3)
+            var=self.tk.StringVar(value=entryfmt(getattr(self.p,k)));self.posvars[k]=var
+            e=self.ttk.Entry(frame,textvariable=var,width=12,justify='right');e.grid(row=i,column=1,pady=3);self.posentries[k]=e
+        self.poserror=self.tk.StringVar(value='Bereich: −20 bis 20 m; Mindestabstand 0,1 m.')
+        self.ttk.Label(frame,textvariable=self.poserror,wraplength=280).grid(row=4,column=0,columnspan=2,sticky='w',pady=(7,5))
+        self.pos_apply=self.ttk.Button(frame,text='Übernehmen',command=self.apply_positions,style='Primary.TButton');self.pos_apply.grid(row=5,column=0,sticky='ew',padx=2)
+        self.ttk.Button(frame,text='Abbrechen',command=dlg.destroy).grid(row=5,column=1,sticky='ew',padx=2)
+        dlg.bind('<Return>',lambda _:self.apply_positions());self.posentries['xQ'].focus_set()
+    def apply_positions(self):
+        try:values={k:parse_entry(v.get()) for k,v in self.posvars.items()}
+        except (ValueError,OverflowError):self.poserror.set('Bitte gültige Zahlen eingeben.');return
+        if self.positions(**values):self.position_dialog.destroy();self.position_dialog=None
+        else:self.poserror.set(self.status.get())
+    def drag_start(self,event):
+        if event.inaxes!=self.ax_wave or event.button!=1 or event.xdata is None:return
+        p=self.p;t=min(p.end,self.clock.t*.01)
+        pts=[('Q',p.xQ+p.qv*t,p.yQ)]
+        if p.mode!=3:pts.append(('B',p.xB+p.bv*t,p.yB))
+        key,x,y=min(pts,key=lambda a:np.linalg.norm(self.ax_wave.transData.transform(a[1:])-[event.x,event.y]))
+        if np.linalg.norm(self.ax_wave.transData.transform((x,y))-[event.x,event.y])>18:return
+        self.clock.set_running(False);self.update_play();self.drag=(key,x-event.xdata,y-event.ydata)
+        self.drag_artist,=self.ax_wave.plot([x],[y],'o',ms=10,mfc='none',mec=RED if key=='Q' else GREEN,mew=2,zorder=20)
+        self.g.draw_idle()
+    def drag_motion(self,event):
+        if self.drag is None or event.inaxes!=self.ax_wave or event.xdata is None:return
+        key,dx,dy=self.drag;self.drag_artist.set_data([min(POSMAX,max(-POSMAX,event.xdata+dx))],[min(POSMAX,max(-POSMAX,event.ydata+dy))]);self.g.draw_idle()
+    def drag_end(self,event):
+        if self.drag is None:return
+        key,dx,dy=self.drag;self.drag=None
+        if event.inaxes!=self.ax_wave or event.xdata is None:self.draw();return
+        x=round(min(POSMAX,max(-POSMAX,event.xdata+dx)),2);y=round(min(POSMAX,max(-POSMAX,event.ydata+dy)),2)
+        if not self.positions(**{'x'+key:x,'y'+key:y}):self.draw()
     def update_play(self):self.play.configure(text='Pause' if self.clock.running else 'Start')
     def toggle(self):
         if not self.clock.running and self.clock.t*.01>=self.p.end-1e-11:self.clock.rewind()
@@ -351,40 +442,53 @@ class App:
     def draw(self,render=True):
         if self.closed:return
         from matplotlib.collections import LineCollection
-        p=self.p;t=min(p.end,self.clock.t*.01);e,x,r=fronts(p,t);sx=p.qv*t;bx=D0+p.bv*t
+        p=self.p;t=min(p.end,self.clock.t*.01);e,x,r=fronts(p,t);sx=p.xQ+p.qv*t;bx=p.xB+p.bv*t;sy=p.yQ;by=p.yB
         ax=self.ax_wave;ax.clear();self.axes(ax,r'$x$ / m',r'$y$ / m');ax.set_title('Wellenfronten (Schnitt durch ruhende Luft)',fontsize=12,color=NAVY,loc='left')
         if p.mode==3:
             # Show the apex and the full support of the emitted wavefronts.
-            left=min(sx,float(np.min(x-r)) if len(x) else 0.)-max(3,3*p.lambda0);right=max(sx,float(np.max(x+r)) if len(x) else 0.)+max(3,3*p.lambda0)
+            left=min(sx,float(np.min(x-r)) if len(x) else p.xQ)-max(3,3*p.lambda0);right=max(sx,float(np.max(x+r)) if len(x) else p.xQ)+max(3,3*p.lambda0)
         else:
-            pad=max(2.5,4*max(p.lplus,p.lminus));left=min(sx,bx)-pad;right=max(sx,bx)+pad
+            pad=max(2.5,4*max(p.lplus,p.lminus))
+            ext=[p.xQ,p.xB,p.xQ+p.qv*p.end,p.xB+p.bv*p.end]
+            if abs(sy-by)>1e-12 and max(ext)-min(ext)<40:left=min(ext)-pad;right=max(ext)+pad
+            else:left=min(sx,bx)-pad;right=max(sx,bx)+pad
         span=max(right-left,1.);half=max(2.,span*.22)
-        if p.mode==3 and p.Ma>1 and t>0:half=max(half,1.10*abs(cone(p,t)[0,1,1]))
-        ax.set_xlim(left,right);ax.set_ylim(-half,half);ax.set_aspect('equal',adjustable='box')
-        ax.axhline(0,color=MUTED,lw=.8,ls=':')
+        if p.mode==3 and p.Ma>1 and t>0:half=max(half,1.10*abs(cone(p,t)[0,1,1]-sy))
+        ymin,ymax=(sy-half,sy+half) if p.mode==3 else (min(sy,by)-half,max(sy,by)+half)
+        ax.set_xlim(left,right);ax.set_ylim(ymin,ymax);ax.set_aspect('equal',adjustable='box')
+        ax.axhline(sy,color=MUTED,lw=.8,ls=':')
+        if p.mode!=3 and by!=sy:ax.axhline(by,color=GREEN,lw=.6,ls=':',alpha=.5)
         if self.showwave.get():
             theta=np.linspace(0,2*PI,160)
-            seg=[np.column_stack((xx+rr*np.cos(theta),rr*np.sin(theta))) for xx,rr in zip(x,r) if rr>1e-12]
+            seg=[np.column_stack((xx+rr*np.cos(theta),sy+rr*np.sin(theta))) for xx,rr in zip(x,r) if rr>1e-12]
             if seg:ax.add_collection(LineCollection(seg,colors='#8eb0cf',linewidths=.85,alpha=.85,label='Wellenfronten'))
-            if len(x):ax.scatter(x,r*0,color='#9fb5c8',s=8,alpha=.55,zorder=3)
-        ax.plot([sx],[0],'o',color=RED,ms=8,label='Quelle',zorder=6)
-        ax.annotate('Quelle',(sx,0),xytext=(0,11),textcoords='offset points',ha='center',color=RED,fontsize=10)
+            if len(x):ax.scatter(x,r*0+sy,color='#9fb5c8',s=8,alpha=.55,zorder=3)
+        ax.plot([sx],[sy],'o',color=RED,ms=8,label='Quelle',zorder=6)
+        if p.mode!=3 and abs(sy-by)>1e-12:
+            ax.annotate('Quelle',(sx,sy),xytext=((-9 if sx<=bx else 9),-12 if by>sy else 8),textcoords='offset points',ha='right' if sx<=bx else 'left',color=RED,fontsize=10)
+        else:ax.annotate('Quelle',(sx,sy),xytext=(0,11),textcoords='offset points',ha='center',color=RED,fontsize=10)
         if p.mode!=3:
-            ax.plot([bx],[0],'o',color=GREEN,ms=8,label='Empfänger',zorder=6)
-            ax.annotate('Empfänger',(bx,0),xytext=(0,-19),textcoords='offset points',ha='center',color=GREEN,fontsize=10)
+            ax.plot([bx],[by],'o',color=GREEN,ms=8,label='Empfänger',zorder=6)
+            if abs(sy-by)>1e-12:ax.annotate('Empfänger',(bx,by),xytext=((9 if bx>=sx else -9),8 if by>sy else -12),textcoords='offset points',ha='left' if bx>=sx else 'right',color=GREEN,fontsize=10)
+            else:ax.annotate('Empfänger',(bx,by),xytext=(0,-19),textcoords='offset points',ha='center',color=GREEN,fontsize=10)
             # Wavefront spacing along both x-directions, measured directly on adjacent emitted circles.
             if self.showlambda.get() and self.showwave.get() and len(e)>=2:
                 for sig,dy,col,lab in [(1,.34*half,BLUE,r'$\lambda_+$'),(-1,-.34*half,PURPLE,r'$\lambda_-$')]:
                     xx1=x[-2]+sig*r[-2];xx2=x[-1]+sig*r[-1]
                     if left<=xx1<=right and left<=xx2<=right:
-                        ax.plot([xx1,xx1],[0,dy],color=col,lw=.7,ls=':');ax.plot([xx2,xx2],[0,dy],color=col,lw=.7,ls=':');ax.annotate('',(xx2,dy),(xx1,dy),arrowprops=dict(arrowstyle='<->',color=col,lw=1.3))
-                        ax.annotate(lab,((xx1+xx2)/2,dy),xytext=(0,6 if sig>0 else -13),textcoords='offset points',ha='center',fontsize=10,color=col)
-            if p.bv!=0:ax.annotate('',(bx+math.copysign(span*.06,p.bv),-.62*half),(bx,-.62*half),arrowprops=dict(arrowstyle='->',color=GREEN,lw=1.5))
+                        ax.plot([xx1,xx1],[sy,sy+dy],color=col,lw=.7,ls=':');ax.plot([xx2,xx2],[sy,sy+dy],color=col,lw=.7,ls=':');ax.annotate('',(xx2,sy+dy),(xx1,sy+dy),arrowprops=dict(arrowstyle='<->',color=col,lw=1.3))
+                        ax.annotate(lab,((xx1+xx2)/2,sy+dy),xytext=(0,6 if sig>0 else -13),textcoords='offset points',ha='center',fontsize=10,color=col)
+            er,nx,ny=retarded(p,t)
+            if math.isfinite(er):
+                ex=p.xQ+p.qv*er
+                ax.plot([ex,bx],[sy,by],color=GREEN,lw=.9,ls='--',alpha=.8,label='Ausbreitungsrichtung (retardiert)')
+                ax.plot([ex],[sy],marker='o',ms=4,mfc='white',mec=GREEN)
+            if p.bv!=0:ax.annotate('',(bx+math.copysign(span*.06,p.bv),by-.62*half),(bx,by-.62*half),arrowprops=dict(arrowstyle='->',color=GREEN,lw=1.5))
         elif p.Ma==1:
-            ax.annotate('Fronten treffen an der Quelle',xy=(sx,0),xytext=(0,-27),textcoords='offset points',ha='center',color=BLUE,fontsize=9)
+            ax.annotate('Fronten treffen an der Quelle',xy=(sx,sy),xytext=(0,-27),textcoords='offset points',ha='center',color=BLUE,fontsize=9)
         elif p.Ma>1 and t>0:
-            co=cone(p,t);ax.add_collection(LineCollection(co,colors=BLUE,linewidths=2,linestyles='--',label='Mach-Kegel'));base=PI if p.direction>0 else 0.;theta=np.linspace(base,base-p.direction*p.mu,30);rad=span*.085;ax.plot(sx+rad*np.cos(theta),rad*np.sin(theta),color=BLUE,lw=1.5);mid=base-p.direction*p.mu/2;ax.text(sx+1.25*rad*math.cos(mid),1.25*rad*math.sin(mid),r'$\mu$',color=BLUE,fontsize=10,ha='center',va='center')
-        if p.qv!=0:ax.annotate('',(sx+math.copysign(span*.06,p.qv),.60*half),(sx,.60*half),arrowprops=dict(arrowstyle='->',color=RED,lw=1.5))
+            co=cone(p,t);ax.add_collection(LineCollection(co,colors=BLUE,linewidths=2,linestyles='--',label='Mach-Kegel'));base=PI if p.direction>0 else 0.;theta=np.linspace(base,base-p.direction*p.mu,30);rad=span*.085;ax.plot(sx+rad*np.cos(theta),sy+rad*np.sin(theta),color=BLUE,lw=1.5);mid=base-p.direction*p.mu/2;ax.text(sx+1.25*rad*math.cos(mid),sy+1.25*rad*math.sin(mid),r'$\mu$',color=BLUE,fontsize=10,ha='center',va='center')
+        if p.qv!=0:ax.annotate('',(sx+math.copysign(span*.06,p.qv),sy+.60*half),(sx,sy+.60*half),arrowprops=dict(arrowstyle='->',color=RED,lw=1.5))
         # Timeline: events, not a sampled waveform. No future event lines.
         at=self.ax_time;at.clear();self.axes(at,r'$t$ / ms','');at.set_title('Emittierte und empfangene Maxima' if p.mode!=3 else 'Emittierte Maxima (rein geometrischer Modus)',fontsize=12,color=NAVY,loc='left')
         a=arrivals(p,t);at.set_xlim(0,p.end*1000);at.set_ylim(-.48,1.48)
@@ -400,11 +504,11 @@ class App:
         at.axvline(t*1000,color=BLUE,lw=1.4,ls='--')
         # Separate exact model value from the count-based measurement.
         if p.mode!=3:
-            fm=measured(p,t);fstr=mathnum(fm,2)+' Hz' if math.isfinite(fm) else '— (ab zwei Ankünften)'
-            self.readout.set(r'$f_\mathrm{B}$ = '+mathnum(p.fB,2)+r' Hz (berechnet)   |   $f_\mathrm{B}$ = '+fstr+' (gemessen)'+'\n'+r'$\lambda_+$ = '+mathnum(p.lplus,3)+r' m ($+x$)   |   $\lambda_-$ = '+mathnum(p.lminus,3)+r' m ($-x$)')
-            self.live.set(r'$t$ = '+mathnum(t*1000,2)+' ms  |  Emissionen: '+str(len(e))+'  |  Ankünfte: '+str(len(a))+'  |  Abstand: '+mathnum(max(0,bx-sx),2)+' m')
-            self.formula.set(r'$\lambda_\pm=(c\mp v_\mathrm{Q})/f_0$'+'\n'+r'$f_\mathrm{B}=f_0\,(c-v_\mathrm{B})/(c-v_\mathrm{Q})$')
-            self.remarks.set('Empfänger rechts von Quelle; Unterschall.\nVersuch endet vor einer Begegnung.\nTempo 1: 10 ms pro Sekunde. Kein Audio.')
+            fm=measured(p,t);fi=instantaneous(p,t);fstr=mathnum(fm,2)+' Hz' if math.isfinite(fm) else '— (ab zwei Ankünften)';istr=mathnum(fi,2)+' Hz' if math.isfinite(fi) else '— (vor Signalankunft)'
+            self.readout.set(r'$f_\mathrm{B}$ = '+istr+r' (momentan)   |   $f_\mathrm{B}$ = '+fstr+' (gemessen)'+'\n'+r'$\lambda_+$ = '+mathnum(p.lplus,3)+r' m ($+x$)   |   $\lambda_-$ = '+mathnum(p.lminus,3)+r' m ($-x$)')
+            self.live.set(r'$t$ = '+mathnum(t*1000,2)+' ms  |  Emissionen: '+str(len(e))+'  |  Ankünfte: '+str(len(a))+'  |  Abstand: '+mathnum(math.hypot(bx-sx,by-sy),2)+' m')
+            self.formula.set(r'$\lambda_\pm=(c\mp v_\mathrm{Q})/f_0$'+'\n'+r'$f_\mathrm{B}=f_0\,(c-n_xv_\mathrm{B})/(c-n_xv_\mathrm{Q})$')
+            self.remarks.set('$n_x$: gestrichelte Richtung vom\nEmissionsort zum Empfänger.\nStopp vor Begegnung. Tempo 1: 10 ms/s.')
         else:
             mus=mathnum(p.mu*180/PI,2)+'°' if math.isfinite(p.mu) else '—'
             self.readout.set(r'$\mathrm{Ma}$ = '+mathnum(p.Ma,2)+r'   |   $|v_\mathrm{Q}|$ = '+mathnum(abs(p.qv),1)+r' m/s   |   $\mu$ = '+mus)
@@ -419,7 +523,7 @@ class App:
         if self.clock.running:
             if self.clock.t*.01>=self.p.end:
                 self.clock.t=self.p.end/.01;self.clock.running=False;self.update_play()
-                self.status.set('Versuch endet vor Begegnung der beiden Körper.' if self.p.end<TMAX-1e-10 else 'Zeitfenster beendet; Anfang oder Start für Wiederholung.')
+                self.status.set('Versuch endet vor Begegnung der beiden Körper.' if self.p.end<self.p.duration-1e-10 else 'Zeitfenster beendet; Anfang oder Start für Wiederholung.')
             self.draw(render=False);self.g.draw()
         self.after_id=self.root.after(120,self.tick)
     def close(self):

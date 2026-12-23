@@ -61,10 +61,35 @@ a.reset_button.invoke();flush(root);check('Vollständiger Reset',a.p==m.Params()
 a.speedscale.set(.5);flush(root);a.play.invoke();loop(root,.55);a.play.invoke();flush(root);check('Tempo und Start/Pause fortschreitend',a.clock.speed==.5 and a.clock.t>0 and not a.clock.running)
 t=a.clock.t;loop(root,.2);check('Pause hält Zeit',a.clock.t==t)
 a.begin.invoke();flush(root);check('Anfang setzt Zeit zurück',a.clock.t==0)
+# True interaction: invoke coordinate dialogue and type in values, then use Matplotlib pointer events for drag.
+a.position_button.invoke();flush(root)
+for key,v in [('xQ','−6'),('yQ','0'),('xB','2'),('yB','3,5')]:
+ e=a.posentries[key];e.delete(0,'end');e.insert(0,v)
+a.pos_apply.invoke();flush(root);check('Koordinatendialog übernimmt vier Werte',a.p.xQ==-6 and a.p.yQ==0 and a.p.xB==2 and a.p.yB==3.5 and a.clock.t==0)
+a.position_button.invoke();flush(root)
+for key,v in [('xB','−6'),('yB','0')]:a.posentries[key].delete(0,'end');a.posentries[key].insert(0,v)
+a.pos_apply.invoke();flush(root);check('Koinzidenz im Koordinatendialog abgelehnt',a.position_dialog.winfo_exists() and 'mindestens' in a.poserror.get() and a.p.xB==2)
+a.position_dialog.destroy();a.position_dialog=None;flush(root)
+from matplotlib.backend_bases import MouseEvent
+def drag(a,old,new):
+ x,y=a.ax_wave.transData.transform(old);xx,yy=a.ax_wave.transData.transform(new)
+ for kind,coords in [('button_press_event',(x,y)),('motion_notify_event',(xx,yy)),('button_release_event',(xx,yy))]:
+  ev=MouseEvent(kind,a.g,*coords,button=1);ev._process();flush(a.root)
+drag(a,(-6,0),(-5,1.2));check('Mausziehen Quelle tatsächlich verschiebt Anfangspunkt',abs(a.p.xQ+5)<.15 and abs(a.p.yQ-1.2)<.15,(a.p.xQ,a.p.yQ))
+drag(a,(2,3.5),(1,2.1));check('Mausziehen Empfänger tatsächlich verschiebt Anfangspunkt',abs(a.p.xB-1)<.15 and abs(a.p.yB-2.1)<.15,(a.p.xB,a.p.yB))
+a.flyby_button.invoke();flush(root);check('Vorbeiflug-Vorwahl und längeres Zeitfenster',a.p==m.Params(xQ=-6,yQ=0,xB=0,yB=2,vQ=100,duration=.160) and a.durationvar.get()=='160 ms' and a.p.end==.160)
+at(a,.045);check('Off-axis tatsächliche Ankunft und retardiertes Licht/Sendsignal',len(m.arrivals(a.p,.045))>1 and math.isfinite(m.instantaneous(a.p,.045)) and any(l.get_label()=='Ausbreitungsrichtung (retardiert)' for l in a.ax_wave.lines))
+shot(root,'MW09_2D_Vorbeiflug_Annaeherung_1366x768.png')
+at(a,.10);check('Off-axis Passage ohne Stopp und tiefere momentane Frequenz',a.p.xQ+a.p.qv*.10>a.p.xB and m.instantaneous(a.p,.10)<a.p.f and a.p.end==.160)
+shot(root,'MW09_2D_Vorbeiflug_Entfernung_1366x768.png')
+root.geometry('1000x690+10+10');flush(root);shot(root,'MW09_2D_Kompakt_1000x690.png');root.geometry('1326x722+10+10');flush(root)
+a.durationbox.set('320 ms');a.durationbox.event_generate('<<ComboboxSelected>>');flush(root);check('Längeres Zeitfenster einstellbar',a.p.duration==.320)
+mode(a,3);at(a,.04);check('Mach-Quellenposition bleibt versetzt',a.p.xQ==-6 and np.allclose(m.cone(a.p,.04)[0,0],[a.p.xQ+a.p.qv*.04,a.p.yQ]))
+a.reset_button.invoke();flush(root);check('Reset stellt auch Positionen und Zeitfenster wieder her',a.p==m.Params() and a.durationvar.get()=='80 ms')
 # Separate wide, compact geometry, verify controls visible and charts actually rendered.
 for w,h,nm in [(1000,690,'MW09_Kompakt_1000x690.png'),(1880,1020,'MW09_Breit_1920x1080.png')]:
  a.reset_button.invoke();root.geometry(f'{w}x{h}+10+10');flush(root);at(a,.055);shot(root,nm)
- widgets=[a.play,a.begin,a.reset_button,a.modebox,a.dirbox,a.wavecheck,a.lambdacheck,a.g.get_tk_widget(),*a.entries.values(),*a.presets]
+ widgets=[a.play,a.begin,a.reset_button,a.modebox,a.wavecheck,a.lambdacheck,a.position_button,a.flyby_button,a.durationbox,a.g.get_tk_widget(),*[v for k,v in a.entries.items() if k!='Ma'],*a.presets]
  ok=all(z.winfo_ismapped() and z.winfo_rootx()-root.winfo_rootx()+z.winfo_width()<=root.winfo_width() and z.winfo_rooty()-root.winfo_rooty()+z.winfo_height()<=root.winfo_height() for z in widgets)
  check(f'Alle Hauptbedienelemente in {w}×{h} sichtbar',ok)
 check('Keine Tk-Callback-Ausnahme',not errors,errors)

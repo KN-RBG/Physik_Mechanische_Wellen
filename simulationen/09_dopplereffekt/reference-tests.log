@@ -1,1 +1,1 @@
-FINAL 775 / 775 cases, 15989 front arrivals; max absolute time error 4.16334e-17 s
+FINAL 1275 / 1275 cases, 40448 front arrivals; max absolute time error 3.33067e-16 s; 2649 instantaneous finite-difference checks, max 1.32713e-06 Hz; retarded time error 2.77556e-16 s
