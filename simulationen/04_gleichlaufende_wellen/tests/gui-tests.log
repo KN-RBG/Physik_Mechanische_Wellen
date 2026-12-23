@@ -1,0 +1,53 @@
+Importiere GUI
+Importiert
+OK TkAgg geöffnet 
+OK Pause hält Zeit 
+OK Einrasten 0.25 → 0.25 0.25
+OK Textfeld synchron 
+OK Einrasten 0.47 → 0.5 0.5
+OK Textfeld synchron 
+OK Einrasten 0.53 → 0.5 0.5
+OK Textfeld synchron 
+OK Einrasten 0.97 → 1 1.0
+OK Textfeld synchron 
+OK Einrasten 1.03 → 1 1.0
+OK Textfeld synchron 
+OK Einrasten 1.27 → 1.27 1.27
+OK Textfeld synchron 
+OK Einrasten 1.5 → 1.5 1.5
+OK Textfeld synchron 
+OK Einrasten 2.47 → 2.5 2.5
+OK Textfeld synchron 
+OK Einrasten 2.97 → 3 3.0
+OK Textfeld synchron 
+OK Einrasten 3 → 3 3.0
+OK Textfeld synchron 
+OK Zahlenfeld 6,25 6.25
+OK Zahlenfeld 0,47 0.47
+OK Zahlenfeld 1,25 1.25
+OK Zahlenfeld 0,75 0.75
+OK Zahlenfeld 0,72 0.72
+OK Zahlenfeld 0,83 0.83
+OK Zahlenfeld 0,80 0.8
+OK Ungültig rejected abc 
+OK Ungültig rejected NaN 
+OK Ungültig rejected -1 
+OK Ungültig rejected 4 
+OK Ungültig rejected  
+OK Interferenzhülle 0 1.9999999841141654
+OK Interferenzhülle 0.25 1.414213524601144
+OK Interferenzhülle 0.5 3.670674875166924e-15
+OK Interferenzhülle 0.75 1.4142133972758595
+OK Interferenzhülle 1 1.9999999841141654
+OK Interferenzhülle 1.5 3.920475055707584e-15
+OK Interferenzhülle 2 1.9999999841141654
+OK Interferenzhülle 2.5 3.9968028886505635e-15
+OK Interferenzhülle 3 1.9999999841141654
+OK Zeiger CCW 
+OK Projektionssumme stimmt mit Hörpunkt 
+OK Vor zweitem Sender nur erster Zeiger 
+OK Sichtbarkeit separat 
+OK Kompakt und Standard: Zahleneingaben im Canvas 
+OK Alle sieben Zahlenfelder vorhanden 
+OK Audio-Auslöschung am Hörpunkt 
+FINAL 50 / 50

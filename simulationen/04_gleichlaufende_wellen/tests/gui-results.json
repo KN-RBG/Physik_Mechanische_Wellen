@@ -1,0 +1,252 @@
+[
+  {
+    "name": "TkAgg geöffnet",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Pause hält Zeit",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einrasten 0.25 → 0.25",
+    "passed": true,
+    "details": "0.25"
+  },
+  {
+    "name": "Textfeld synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einrasten 0.47 → 0.5",
+    "passed": true,
+    "details": "0.5"
+  },
+  {
+    "name": "Textfeld synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einrasten 0.53 → 0.5",
+    "passed": true,
+    "details": "0.5"
+  },
+  {
+    "name": "Textfeld synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einrasten 0.97 → 1",
+    "passed": true,
+    "details": "1.0"
+  },
+  {
+    "name": "Textfeld synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einrasten 1.03 → 1",
+    "passed": true,
+    "details": "1.0"
+  },
+  {
+    "name": "Textfeld synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einrasten 1.27 → 1.27",
+    "passed": true,
+    "details": "1.27"
+  },
+  {
+    "name": "Textfeld synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einrasten 1.5 → 1.5",
+    "passed": true,
+    "details": "1.5"
+  },
+  {
+    "name": "Textfeld synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einrasten 2.47 → 2.5",
+    "passed": true,
+    "details": "2.5"
+  },
+  {
+    "name": "Textfeld synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einrasten 2.97 → 3",
+    "passed": true,
+    "details": "3.0"
+  },
+  {
+    "name": "Textfeld synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einrasten 3 → 3",
+    "passed": true,
+    "details": "3.0"
+  },
+  {
+    "name": "Textfeld synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zahlenfeld 6,25",
+    "passed": true,
+    "details": "6.25"
+  },
+  {
+    "name": "Zahlenfeld 0,47",
+    "passed": true,
+    "details": "0.47"
+  },
+  {
+    "name": "Zahlenfeld 1,25",
+    "passed": true,
+    "details": "1.25"
+  },
+  {
+    "name": "Zahlenfeld 0,75",
+    "passed": true,
+    "details": "0.75"
+  },
+  {
+    "name": "Zahlenfeld 0,72",
+    "passed": true,
+    "details": "0.72"
+  },
+  {
+    "name": "Zahlenfeld 0,83",
+    "passed": true,
+    "details": "0.83"
+  },
+  {
+    "name": "Zahlenfeld 0,80",
+    "passed": true,
+    "details": "0.8"
+  },
+  {
+    "name": "Ungültig rejected abc",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Ungültig rejected NaN",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Ungültig rejected -1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Ungültig rejected 4",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Ungültig rejected ",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Interferenzhülle 0",
+    "passed": true,
+    "details": "1.9999999841141654"
+  },
+  {
+    "name": "Interferenzhülle 0.25",
+    "passed": true,
+    "details": "1.414213524601144"
+  },
+  {
+    "name": "Interferenzhülle 0.5",
+    "passed": true,
+    "details": "3.670674875166924e-15"
+  },
+  {
+    "name": "Interferenzhülle 0.75",
+    "passed": true,
+    "details": "1.4142133972758595"
+  },
+  {
+    "name": "Interferenzhülle 1",
+    "passed": true,
+    "details": "1.9999999841141654"
+  },
+  {
+    "name": "Interferenzhülle 1.5",
+    "passed": true,
+    "details": "3.920475055707584e-15"
+  },
+  {
+    "name": "Interferenzhülle 2",
+    "passed": true,
+    "details": "1.9999999841141654"
+  },
+  {
+    "name": "Interferenzhülle 2.5",
+    "passed": true,
+    "details": "3.9968028886505635e-15"
+  },
+  {
+    "name": "Interferenzhülle 3",
+    "passed": true,
+    "details": "1.9999999841141654"
+  },
+  {
+    "name": "Zeiger CCW",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Projektionssumme stimmt mit Hörpunkt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vor zweitem Sender nur erster Zeiger",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sichtbarkeit separat",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Kompakt und Standard: Zahleneingaben im Canvas",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Alle sieben Zahlenfelder vorhanden",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Audio-Auslöschung am Hörpunkt",
+    "passed": true,
+    "details": ""
+  }
+]
