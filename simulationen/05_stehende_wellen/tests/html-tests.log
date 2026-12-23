@@ -1,0 +1,69 @@
+OK Standalone-Datei offline 
+OK 96 Python-Zustände × 41 Orte: Wellenwerte und Ankunftsmasken (7872) (0, 2.220446049250313e-16)
+OK Python-Zeigerprojektionen und Summenzeiger 2.220446049250313e-16
+OK Python-Knoten/Bauchpositionen 0
+OK Direkte Ortswahl 
+OK 25% richtige Wellenfronten 
+OK 25% Marker erst vollständige Überlagerung 
+OK 50% richtige Wellenfronten 
+OK 50% Marker erst vollständige Überlagerung 
+OK 100% richtige Wellenfronten 
+OK 100% Marker erst vollständige Überlagerung 
+OK Startform 1 
+OK Knotenverschiebung 1 [1, 3, 5, 7, 9, 11, 13, 15]
+OK Startform -1 
+OK Knotenverschiebung -1 [0, 2, 4, 6, 8, 10, 12, 14, 16]
+OK CCW/Projektion 1 
+OK CCW/Projektion -1 
+OK Direkter Zeitwert 
+OK Ortswahl am rechten Ende begrenzt 
+OK Ortswahl am linken Ende begrenzt 
+OK 200% wählbar 
+OK Wiederstart vom Ende/Animation/Pause 2.533599999999999
+OK Änderung und Neustart 
+OK Ungültig L 0 
+OK Ungültig lambda1 -1 
+OK Ungültig f1 NaN 
+OK Ungültig L abc 
+OK Korrektur des Fehlers 
+OK Keine Knoten bei gleicher Richtung 
+OK Keine Knoten bei unterschiedlichen Amplituden 
+OK Keine Knoten bei unterschiedlichen Frequenzen 
+OK Keine Knoten bei unterschiedlichen Wellenlängen 
+OK Kurve ausblendbar zeige1 
+OK Kurve ausblendbar zeige2 
+OK Kurve ausblendbar summe 
+OK Zurück zum Start, Parameter/Checkboxen erhalten 
+OK Zeiger AUS 1366×768 DPR1 {'sw': 1366, 'sh': 768, 'axes': [], 'main': 1005, 'phasor': 0}
+OK Zeiger AN Zyklus 1 1366×768 DPR1 {'sw': 1366, 'sh': 768, 'axes': [], 'main': 685.453125, 'phasor': 311.546875}
+OK Zeiger AUS Zyklus 1 1366×768 DPR1 {'sw': 1366, 'sh': 768, 'axes': [], 'main': 1005, 'phasor': 0}
+OK Zeiger AN Zyklus 2 1366×768 DPR1 {'sw': 1366, 'sh': 768, 'axes': [], 'main': 685.453125, 'phasor': 311.546875}
+OK Zeiger AUS Zyklus 2 1366×768 DPR1 {'sw': 1366, 'sh': 768, 'axes': [], 'main': 1005, 'phasor': 0}
+OK Zeiger AUS 1920×1080 DPR1 {'sw': 1920, 'sh': 1080, 'axes': [], 'main': 1439, 'phasor': 0}
+OK Zeiger AN Zyklus 1 1920×1080 DPR1 {'sw': 1920, 'sh': 1080, 'axes': [], 'main': 984.921875, 'phasor': 446.078125}
+OK Zeiger AUS Zyklus 1 1920×1080 DPR1 {'sw': 1920, 'sh': 1080, 'axes': [], 'main': 1439, 'phasor': 0}
+OK Zeiger AN Zyklus 2 1920×1080 DPR1 {'sw': 1920, 'sh': 1080, 'axes': [], 'main': 984.921875, 'phasor': 446.078125}
+OK Zeiger AUS Zyklus 2 1920×1080 DPR1 {'sw': 1920, 'sh': 1080, 'axes': [], 'main': 1439, 'phasor': 0}
+OK Zeiger AUS 1000×660 DPR1.25 {'sw': 1000, 'sh': 660, 'axes': [], 'main': 673, 'phasor': 0}
+OK Zeiger AN Zyklus 1 1000×660 DPR1.25 {'sw': 1000, 'sh': 660, 'axes': [], 'main': 456.375, 'phasor': 208.625}
+OK Zeiger AUS Zyklus 1 1000×660 DPR1.25 {'sw': 1000, 'sh': 660, 'axes': [], 'main': 673, 'phasor': 0}
+OK Zeiger AN Zyklus 2 1000×660 DPR1.25 {'sw': 1000, 'sh': 660, 'axes': [], 'main': 456.375, 'phasor': 208.625}
+OK Zeiger AUS Zyklus 2 1000×660 DPR1.25 {'sw': 1000, 'sh': 660, 'axes': [], 'main': 673, 'phasor': 0}
+OK Zeiger AUS 1366×768 DPR1.5 {'sw': 1366, 'sh': 768, 'axes': [], 'main': 1005, 'phasor': 0}
+OK Zeiger AN Zyklus 1 1366×768 DPR1.5 {'sw': 1366, 'sh': 768, 'axes': [], 'main': 685.453125, 'phasor': 311.546875}
+OK Zeiger AUS Zyklus 1 1366×768 DPR1.5 {'sw': 1366, 'sh': 768, 'axes': [], 'main': 1005, 'phasor': 0}
+OK Zeiger AN Zyklus 2 1366×768 DPR1.5 {'sw': 1366, 'sh': 768, 'axes': [], 'main': 685.453125, 'phasor': 311.546875}
+OK Zeiger AUS Zyklus 2 1366×768 DPR1.5 {'sw': 1366, 'sh': 768, 'axes': [], 'main': 1005, 'phasor': 0}
+OK Zeiger AUS 1280×720 DPR2 {'sw': 1280, 'sh': 720, 'axes': [], 'main': 919, 'phasor': 0}
+OK Zeiger AN Zyklus 1 1280×720 DPR2 {'sw': 1280, 'sh': 720, 'axes': [], 'main': 626.125, 'phasor': 284.875}
+OK Zeiger AUS Zyklus 1 1280×720 DPR2 {'sw': 1280, 'sh': 720, 'axes': [], 'main': 919, 'phasor': 0}
+OK Zeiger AN Zyklus 2 1280×720 DPR2 {'sw': 1280, 'sh': 720, 'axes': [], 'main': 626.125, 'phasor': 284.875}
+OK Zeiger AUS Zyklus 2 1280×720 DPR2 {'sw': 1280, 'sh': 720, 'axes': [], 'main': 919, 'phasor': 0}
+OK Zeiger AUS 390×844 DPR2 {'sw': 390, 'sh': 1210, 'axes': [], 'main': 360, 'phasor': 0}
+OK Zeiger AN Zyklus 1 390×844 DPR2 {'sw': 390, 'sh': 1478, 'axes': [], 'main': 360, 'phasor': 360}
+OK Zeiger AUS Zyklus 1 390×844 DPR2 {'sw': 390, 'sh': 1210, 'axes': [], 'main': 360, 'phasor': 0}
+OK Zeiger AN Zyklus 2 390×844 DPR2 {'sw': 390, 'sh': 1478, 'axes': [], 'main': 360, 'phasor': 360}
+OK Zeiger AUS Zyklus 2 390×844 DPR2 {'sw': 390, 'sh': 1210, 'axes': [], 'main': 360, 'phasor': 0}
+OK Keine externen Ressourcen []
+OK Keine unbehandelten JS-Fehler []
+FINAL 68 / 68

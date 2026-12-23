@@ -9,3 +9,7 @@ Zusätzlich im scrollbaren linken Bereich:
 - Zeitsteuerung bleibt auch im kompakten Fenster unter dem Diagramm sichtbar; Eingaben im linken Bereich können weiter gescrollt werden.
 
 Python 3 mit NumPy, Matplotlib, Tkinter. Start: `python Ueberlagerung_Wellen.py`. Prüfnachweis: tests/test_gui.py, tests/gui-tests.log, tests/gui-results.json und tatsächliche Tk-Screenshots. Keine offizielle Veröffentlichung; persönliche Prüfung ausstehend.
+
+## HTML-Testversion nach persönlicher Python-Freigabe
+
+[Eigenständig lauffähige HTML-Version](html/simulation.html) · [HTML-Testbericht](html/HTML_TESTBERICHT.md). 68/68 Browserprüfgruppen einschließlich 96 Python-Vergleichszuständen, 7.872 Einzelwellenwerten, Zeigerprojektionen und Knoten-/Bauchpositionen bestanden. Reale Browserbilder mit/ohne Zeiger bei 6 Auflösungs-/DPR-Kombinationen und 25/50/100 %. Diagramme passen sich bei jedem Umschalten neu an die tatsächliche Fläche an; keine abgeschnittenen Achsentexte und auf Unterrichts-PCs kein Scrollen. HTML-/Veröffentlichungsfreigabe noch ausstehend.
