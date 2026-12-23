@@ -1,0 +1,113 @@
+OK Autonomer Start aus lokaler Datei bei Offline-Browser
+OK Startwerte und Anfangsruhe
+OK Deutsche Notation und Indizes
+OK Kurve beginnt bei t=0
+OK Layout 1366×768 DPR 1: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1366×768 DPR 1: Modellhinweise und Messwerte innerhalb der Karten
+OK Layout 1366×768 DPR 1: alles ohne vertikales Scrollen
+OK Layout 1366×768 DPR 1: Achsenskalen, Beschriftungen, Legenden vollständig
+Vergleich 0.02/1.0/1.5/Einzelimpuls abgeschlossen
+Vergleich 0.02/1.0/1.5/Doppelimpuls abgeschlossen
+Vergleich 0.02/1.0/1.5/Harmonisch abgeschlossen
+Vergleich 0.02/1.0/4.0/Einzelimpuls abgeschlossen
+Vergleich 0.02/1.0/4.0/Doppelimpuls abgeschlossen
+Vergleich 0.02/1.0/4.0/Harmonisch abgeschlossen
+Vergleich 0.02/4.0/1.5/Einzelimpuls abgeschlossen
+Vergleich 0.02/4.0/1.5/Doppelimpuls abgeschlossen
+Vergleich 0.02/4.0/1.5/Harmonisch abgeschlossen
+Vergleich 0.02/4.0/4.0/Einzelimpuls abgeschlossen
+Vergleich 0.02/4.0/4.0/Doppelimpuls abgeschlossen
+Vergleich 0.02/4.0/4.0/Harmonisch abgeschlossen
+Vergleich 0.1/1.0/1.5/Einzelimpuls abgeschlossen
+Vergleich 0.1/1.0/1.5/Doppelimpuls abgeschlossen
+Vergleich 0.1/1.0/1.5/Harmonisch abgeschlossen
+Vergleich 0.1/1.0/4.0/Einzelimpuls abgeschlossen
+Vergleich 0.1/1.0/4.0/Doppelimpuls abgeschlossen
+Vergleich 0.1/1.0/4.0/Harmonisch abgeschlossen
+Vergleich 0.1/4.0/1.5/Einzelimpuls abgeschlossen
+Vergleich 0.1/4.0/1.5/Doppelimpuls abgeschlossen
+Vergleich 0.1/4.0/1.5/Harmonisch abgeschlossen
+Vergleich 0.1/4.0/4.0/Einzelimpuls abgeschlossen
+Vergleich 0.1/4.0/4.0/Doppelimpuls abgeschlossen
+Vergleich 0.1/4.0/4.0/Harmonisch abgeschlossen
+Vergleich 0.06/2.0/2.0/Einzelimpuls abgeschlossen
+Vergleich 0.06/2.0/2.0/Doppelimpuls abgeschlossen
+Vergleich 0.06/2.0/2.0/Harmonisch abgeschlossen
+OK Python-Parität: vollständige Felder, Historie, Energie über 27 Fälle
+PARITÄT {"cases": 27, "points": 270, "nodes": 721, "max_u_m": 5.828670879282072e-16, "max_v_m_s": 3.2585045772748344e-14, "max_energy_J_mass1": 1.4210854715202004e-14, "max_history_m": 5.065392549852277e-16}
+OK Transversal-/Longitudinalmodell numerisch identisch
+OK Doppelstörung, Anfangsruhe, Laufzeit und Energiebilanz
+OK Direkte Eingabe amp synchron
+OK Direkte Eingabe c synchron
+OK Direkte Eingabe period synchron
+OK Direkte Eingabe tempo synchron
+OK Ungültige Eingabe abgefangen
+OK Tastatur-Regler amp synchron
+OK Tastatur-Regler c synchron
+OK Tastatur-Regler period synchron
+OK Tastatur-Regler tempo synchron
+OK Rücksetzen aller Einstellungen
+OK Reale Animation und Pause
+OK Zeit bei Pause konstant
+OK Tempo ändert nicht den physikalischen Zustand
+OK Fortsetzen
+OK Zum Anfang behält Tempo und setzt Modell zurück
+OK Doppelstörung gewählt und neu gestartet
+OK Berg und Tal im sichtbaren Bereich
+OK Progressive Zeitdiagramme
+OK Transversale Teilchenkoordinaten
+OK Schnelle ausgeblendet
+OK Schnelle wieder sichtbar
+OK Ruhelagen ausgeblendet
+OK Ruhelagen wieder sichtbar
+OK Longitudinal gewählt und neu gestartet
+OK Harmonische Anregung und Periodenbeschriftung
+OK Longitudinale Teilchenkoordinaten und Schnelle
+OK Versuchsende stoppt automatisch vor Rückkehr einer Randreflexion
+OK Start nach Versuchsende beginnt neu
+OK Vollständiger Startwerte-Reset
+OK Layout 1920×1080 DPR 1: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1920×1080 DPR 1: Modellhinweise und Messwerte innerhalb der Karten
+OK Layout 1920×1080 DPR 1: alles ohne vertikales Scrollen
+OK Layout 1920×1080 DPR 1: Achsenskalen, Beschriftungen, Legenden vollständig
+OK Layout 1920×1080 DPR 1: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1920×1080 DPR 1: Modellhinweise und Messwerte innerhalb der Karten
+OK Layout 1920×1080 DPR 1: alles ohne vertikales Scrollen
+OK Layout 1920×1080 DPR 1: Achsenskalen, Beschriftungen, Legenden vollständig
+OK Interaktion 1920×1080 DPR 1
+OK Layout 1000×660 DPR 1.25: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1000×660 DPR 1.25: Modellhinweise und Messwerte innerhalb der Karten
+OK Layout 1000×660 DPR 1.25: alles ohne vertikales Scrollen
+OK Layout 1000×660 DPR 1.25: Achsenskalen, Beschriftungen, Legenden vollständig
+OK Layout 1000×660 DPR 1.25: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1000×660 DPR 1.25: Modellhinweise und Messwerte innerhalb der Karten
+OK Layout 1000×660 DPR 1.25: alles ohne vertikales Scrollen
+OK Layout 1000×660 DPR 1.25: Achsenskalen, Beschriftungen, Legenden vollständig
+OK Interaktion 1000×660 DPR 1.25
+OK Layout 1366×768 DPR 1.5: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1366×768 DPR 1.5: Modellhinweise und Messwerte innerhalb der Karten
+OK Layout 1366×768 DPR 1.5: alles ohne vertikales Scrollen
+OK Layout 1366×768 DPR 1.5: Achsenskalen, Beschriftungen, Legenden vollständig
+OK Layout 1366×768 DPR 1.5: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1366×768 DPR 1.5: Modellhinweise und Messwerte innerhalb der Karten
+OK Layout 1366×768 DPR 1.5: alles ohne vertikales Scrollen
+OK Layout 1366×768 DPR 1.5: Achsenskalen, Beschriftungen, Legenden vollständig
+OK Interaktion 1366×768 DPR 1.5
+OK Layout 1280×720 DPR 2: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1280×720 DPR 2: Modellhinweise und Messwerte innerhalb der Karten
+OK Layout 1280×720 DPR 2: alles ohne vertikales Scrollen
+OK Layout 1280×720 DPR 2: Achsenskalen, Beschriftungen, Legenden vollständig
+OK Layout 1280×720 DPR 2: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 1280×720 DPR 2: Modellhinweise und Messwerte innerhalb der Karten
+OK Layout 1280×720 DPR 2: alles ohne vertikales Scrollen
+OK Layout 1280×720 DPR 2: Achsenskalen, Beschriftungen, Legenden vollständig
+OK Interaktion 1280×720 DPR 2
+OK Layout 390×844 DPR 2: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 390×844 DPR 2: Modellhinweise und Messwerte innerhalb der Karten
+OK Layout 390×844 DPR 2: Achsenskalen, Beschriftungen, Legenden vollständig
+OK Layout 390×844 DPR 2: kein horizontaler Überlauf, Bedienelemente und SVGs vollständig
+OK Layout 390×844 DPR 2: Modellhinweise und Messwerte innerhalb der Karten
+OK Layout 390×844 DPR 2: Achsenskalen, Beschriftungen, Legenden vollständig
+OK Interaktion 390×844 DPR 2
+OK Keine externen Ressourcen oder JavaScript-Fehler
+RESULT 84/84

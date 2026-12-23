@@ -1,0 +1,74 @@
+OK Eigenständiges Offline-HTML gestartet 
+OK 336 Python-Zustände, 49728 Kurvenwerte samt Frontmasken (0, 2.220446049250313e-16, 49728)
+OK Signalmodus sin 
+OK sin fixed 0: Rand und Zeit {'inc': None, 'virtual': None, 'ref': None, 'sum': None, 'front': 6, 'begin': 10}
+OK sin fixed 0.375: Rand und Zeit {'inc': None, 'virtual': None, 'ref': None, 'sum': None, 'front': 7.5, 'begin': 8.5}
+OK sin fixed 0.5: Rand und Zeit {'inc': -0.0, 'virtual': -0.0, 'ref': 0, 'sum': 0, 'front': 8, 'begin': 8}
+OK sin fixed 0.625: Rand und Zeit {'inc': 0.7071067811865475, 'virtual': 0.7071067811865475, 'ref': -0.7071067811865475, 'sum': 0, 'front': 8.5, 'begin': 7.5}
+OK sin fixed 1: Rand und Zeit {'inc': 1.2246467991473532e-16, 'virtual': 1.2246467991473532e-16, 'ref': -1.2246467991473532e-16, 'sum': 0, 'front': 10, 'begin': 6}
+OK sin fixed 1.5: Rand und Zeit {'inc': -2.4492935982947064e-16, 'virtual': -2.4492935982947064e-16, 'ref': 2.4492935982947064e-16, 'sum': 0, 'front': 12, 'begin': 4}
+OK sin fixed 2: Rand und Zeit {'inc': 3.6739403974420594e-16, 'virtual': 3.6739403974420594e-16, 'ref': -3.6739403974420594e-16, 'sum': 0, 'front': 14, 'begin': 2}
+OK sin free 0: Rand und Zeit {'inc': None, 'virtual': None, 'ref': None, 'sum': None, 'front': 6, 'begin': 10}
+OK sin free 0.375: Rand und Zeit {'inc': None, 'virtual': None, 'ref': None, 'sum': None, 'front': 7.5, 'begin': 8.5}
+OK sin free 0.5: Rand und Zeit {'inc': -0.0, 'virtual': -0.0, 'ref': -0.0, 'sum': -0.0, 'front': 8, 'begin': 8}
+OK sin free 0.625: Rand und Zeit {'inc': 0.7071067811865475, 'virtual': 0.7071067811865475, 'ref': 0.7071067811865475, 'sum': 1.414213562373095, 'front': 8.5, 'begin': 7.5}
+OK sin free 1: Rand und Zeit {'inc': 1.2246467991473532e-16, 'virtual': 1.2246467991473532e-16, 'ref': 1.2246467991473532e-16, 'sum': 2.4492935982947064e-16, 'front': 10, 'begin': 6}
+OK sin free 1.5: Rand und Zeit {'inc': -2.4492935982947064e-16, 'virtual': -2.4492935982947064e-16, 'ref': -2.4492935982947064e-16, 'sum': -4.898587196589413e-16, 'front': 12, 'begin': 4}
+OK sin free 2: Rand und Zeit {'inc': 3.6739403974420594e-16, 'virtual': 3.6739403974420594e-16, 'ref': 3.6739403974420594e-16, 'sum': 7.347880794884119e-16, 'front': 14, 'begin': 2}
+OK Signalmodus single 
+OK single fixed 0: Rand und Zeit {'inc': None, 'virtual': None, 'ref': None, 'sum': None, 'front': 6, 'begin': 10}
+OK single fixed 0.375: Rand und Zeit {'inc': None, 'virtual': None, 'ref': None, 'sum': None, 'front': 7.5, 'begin': 8.5}
+OK single fixed 0.5: Rand und Zeit {'inc': 0, 'virtual': 0, 'ref': -0.0, 'sum': 0, 'front': 8, 'begin': 8}
+OK single fixed 0.625: Rand und Zeit {'inc': 0.14644660940672624, 'virtual': 0.14644660940672624, 'ref': -0.14644660940672624, 'sum': 0, 'front': 8.5, 'begin': 7.5}
+OK single fixed 1: Rand und Zeit {'inc': 1, 'virtual': 1, 'ref': -1, 'sum': 0, 'front': 10, 'begin': 6}
+OK single fixed 1.5: Rand und Zeit {'inc': 1.4997597826618576e-32, 'virtual': 1.4997597826618576e-32, 'ref': -1.4997597826618576e-32, 'sum': 0, 'front': 12, 'begin': 4}
+OK single fixed 2: Rand und Zeit {'inc': 0, 'virtual': 0, 'ref': -0.0, 'sum': 0, 'front': 14, 'begin': 2}
+OK single free 0: Rand und Zeit {'inc': None, 'virtual': None, 'ref': None, 'sum': None, 'front': 6, 'begin': 10}
+OK single free 0.375: Rand und Zeit {'inc': None, 'virtual': None, 'ref': None, 'sum': None, 'front': 7.5, 'begin': 8.5}
+OK single free 0.5: Rand und Zeit {'inc': 0, 'virtual': 0, 'ref': 0, 'sum': 0, 'front': 8, 'begin': 8}
+OK single free 0.625: Rand und Zeit {'inc': 0.14644660940672624, 'virtual': 0.14644660940672624, 'ref': 0.14644660940672624, 'sum': 0.2928932188134525, 'front': 8.5, 'begin': 7.5}
+OK single free 1: Rand und Zeit {'inc': 1, 'virtual': 1, 'ref': 1, 'sum': 2, 'front': 10, 'begin': 6}
+OK single free 1.5: Rand und Zeit {'inc': 1.4997597826618576e-32, 'virtual': 1.4997597826618576e-32, 'ref': 1.4997597826618576e-32, 'sum': 2.999519565323715e-32, 'front': 12, 'begin': 4}
+OK single free 2: Rand und Zeit {'inc': 0, 'virtual': 0, 'ref': 0, 'sum': 0, 'front': 14, 'begin': 2}
+OK Signalmodus double 
+OK double fixed 0: Rand und Zeit {'inc': None, 'virtual': None, 'ref': None, 'sum': None, 'front': 6, 'begin': 10}
+OK double fixed 0.375: Rand und Zeit {'inc': None, 'virtual': None, 'ref': None, 'sum': None, 'front': 7.5, 'begin': 8.5}
+OK double fixed 0.5: Rand und Zeit {'inc': 0, 'virtual': 0, 'ref': -0.0, 'sum': 0, 'front': 8, 'begin': 8}
+OK double fixed 0.625: Rand und Zeit {'inc': 0.6913417161825449, 'virtual': 0.6913417161825449, 'ref': -0.6913417161825449, 'sum': 0, 'front': 8.5, 'begin': 7.5}
+OK double fixed 1: Rand und Zeit {'inc': 0, 'virtual': 0, 'ref': -0.0, 'sum': 0, 'front': 10, 'begin': 6}
+OK double fixed 1.5: Rand und Zeit {'inc': 1.4997597826618576e-32, 'virtual': 1.4997597826618576e-32, 'ref': -1.4997597826618576e-32, 'sum': 0, 'front': 12, 'begin': 4}
+OK double fixed 2: Rand und Zeit {'inc': 0, 'virtual': 0, 'ref': -0.0, 'sum': 0, 'front': 14, 'begin': 2}
+OK double free 0: Rand und Zeit {'inc': None, 'virtual': None, 'ref': None, 'sum': None, 'front': 6, 'begin': 10}
+OK double free 0.375: Rand und Zeit {'inc': None, 'virtual': None, 'ref': None, 'sum': None, 'front': 7.5, 'begin': 8.5}
+OK double free 0.5: Rand und Zeit {'inc': 0, 'virtual': 0, 'ref': 0, 'sum': 0, 'front': 8, 'begin': 8}
+OK double free 0.625: Rand und Zeit {'inc': 0.6913417161825449, 'virtual': 0.6913417161825449, 'ref': 0.6913417161825449, 'sum': 1.3826834323650898, 'front': 8.5, 'begin': 7.5}
+OK double free 1: Rand und Zeit {'inc': 0, 'virtual': 0, 'ref': 0, 'sum': 0, 'front': 10, 'begin': 6}
+OK double free 1.5: Rand und Zeit {'inc': 1.4997597826618576e-32, 'virtual': 1.4997597826618576e-32, 'ref': 1.4997597826618576e-32, 'sum': 2.999519565323715e-32, 'front': 12, 'begin': 4}
+OK double free 2: Rand und Zeit {'inc': 0, 'virtual': 0, 'ref': 0, 'sum': 0, 'front': 14, 'begin': 2}
+OK Freie Direkteingabe time 
+OK Freie Direkteingabe lambda 
+OK Freie Direkteingabe speed 
+OK Ungültig abc 
+OK Ungültig NaN 
+OK Ungültig -1 
+OK Ungültig 10 
+OK Ungültig  
+OK Einzeln ausblendbar incident 
+OK Einzeln ausblendbar virtual 
+OK Einzeln ausblendbar reflected 
+OK Einzeln ausblendbar total 
+OK Negativer Impuls und Beschriftung 
+OK Zur Sinusform zurück 
+OK T/8 vor 
+OK T/8 zurück 
+OK Wiedergabe hält 
+OK Zeit-Reset ohne Parameterverlust 
+OK Layout 1366×768 DPR1 {'sw': 1366, 'sh': 768, 'back': 1100}
+OK Layout 1920×1080 DPR1 {'sw': 1920, 'sh': 1080, 'back': 1100}
+OK Layout 1000×660 DPR1.25 {'sw': 1000, 'sh': 660, 'back': 1375}
+OK Layout 1366×768 DPR1.5 {'sw': 1366, 'sh': 768, 'back': 1650}
+OK Layout 1280×720 DPR2 {'sw': 1280, 'sh': 720, 'back': 2200}
+OK Layout 390×844 DPR2 {'sw': 390, 'sh': 972, 'back': 2200}
+OK Keine externen Ressourcen []
+OK Keine unbehandelten JS-Fehler []
+FINAL 73 / 73

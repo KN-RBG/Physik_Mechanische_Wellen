@@ -1,6 +1,6 @@
 # 01 – Die Welle als wandernde Störung
 
-**Status:** Python-Prototyp entwickelt und getestet; persönliche Freigabe ausstehend. HTML und Veröffentlichung stehen aus.
+**Status:** Python persönlich freigegeben. HTML-Testversion entwickelt und getestet; persönliche Veröffentlichungsfreigabe ausstehend.
 
 ## Unterrichtsbezug
 
@@ -44,3 +44,16 @@ GUI-Prüfung: `python tests/test_gui.py` auf sichtbarem Desktop bzw. `bash tests
 - [Testbericht](Testbericht.md), [PDF](tests/MW01_Testbericht.pdf)
 - [Doppelstörung](tests/MW01_Doppelimpuls_1366x768.png), [Longitudinalwelle](tests/MW01_Longitudinal_1366x768.png)
 - [Kompaktes PC-Fenster](tests/MW01_Transversal_1000x660.png)
+
+
+## HTML-Testversion
+
+Die selbstständige Browser-Datei `simulation.html` lokal öffnen (keine Installation, Netzwerkverbindung oder externe Bibliothek). Dieselbe diskrete Kette mit Velocity-Verlet und Anregungsfunktionen wie im freigegebenen Python-Prototyp. Die grafische Darstellung erfolgt als SVG; die Oberfläche verwendet responsive Karten. Sämtliche Einstellmöglichkeiten, Start-/Pause-/Reset-Verhalten, Teilchengeschwindigkeiten und Diagramme wurden übernommen. Kein Unterschied am physikalischen Modell.
+
+84/84 tatsächliche Offline-Chromium-Prüfgruppen bestanden. Acht finale Screenshots bei sechs Auflösungs-/DPR-Kombinationen visuell geprüft. Vollständiger Python-Vergleich: 27 Parameterfälle, 270 Zustandszeitpunkte, alle 721 Massepunkte pro Zeitpunkt, 194.670 Auslenkungs- und ebenso viele Schnelle-Werte sowie sämtliche bisherigen Historienzustände und Modellenergie. Maximale absolute Abweichungen 5,83 · 10⁻¹⁶ m bzw. 3,26 · 10⁻¹⁴ m/s; Energie 1,42 · 10⁻¹⁴ J bei angenommener Punktmasse 1 kg.
+
+Reproduzierbarer Browser-Test: `python -m pip install playwright numpy matplotlib`, `python -m playwright install chromium`, `python tests/test_html_01.py`; bei vorhandenem Chromium optional Umgebungsvariable CHROMIUM_EXECUTABLE.
+
+- [HTML-Testversion](simulation.html)
+- [HTML-Testbericht](tests/HTML_Testbericht.md) · [PDF](tests/MW01_HTML_Testbericht.pdf) · [Testprotokoll](tests/html-tests.log)
+- [Doppelstörung](tests/MW01_HTML_Doppelimpuls_1366x768.png) · [Longitudinalwelle](tests/MW01_HTML_Longitudinal_1366x768.png) · [Kompaktes PC-Fenster](tests/MW01_HTML_1000x660_DPR1_25.png)

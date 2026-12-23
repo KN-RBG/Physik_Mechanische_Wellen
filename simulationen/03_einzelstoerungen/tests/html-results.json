@@ -1,0 +1,312 @@
+[
+  {
+    "name": "Offline-Start, alle drei Kurven und Messpunkt",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Defaultparameter und Beginn",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Indizes, Kursivgrößen und Einheiten in Ausgabe",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität: 20200 Ort-Zeit-Fälle × 6 Werte",
+    "passed": true,
+    "detail": "max. abs. Auslenkungsfehler 4.441e-16 cm; Schnellenfehler 7.105e-15 cm/s"
+  },
+  {
+    "name": "Lineare Addition von Elongationen und Schnellen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Kompakter Bereich und glatter Rand",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Keine Reflexion / kein Rücklauf nach Ende",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Formkonstanz nach Translation",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe synchron: A1",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe synchron: b1",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe synchron: x1",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe synchron: A2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe synchron: b2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe synchron: x2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe synchron: c",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe synchron: tempo",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Zahleingabe synchron: xp",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchron: A1",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchron: b1",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchron: x1",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchron: A2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchron: b2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchron: x2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchron: c",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchron: tempo",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchron: xp",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Ungültiger Wert abgewiesen: c",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Ungültiger Wert abgewiesen: A1",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Ungültiger Wert abgewiesen: xp",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Ungültiger Wert abgewiesen: b2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Konstruktive Interferenz am Messort",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Messort mit s1/s2/s und v1/v2/v",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Kurve/Punkt unabhängig ausgeblendet: s1",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Kurve/Punkt unabhängig ausgeblendet: s2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Kurve/Punkt unabhängig ausgeblendet: s",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Messpunkt ausblendbar",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Messort ändert Zeit nicht",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Diagrammklick setzt Messort",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Tastatur setzt Messort fein",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Tempoänderung lässt Phase bei Pause unverändert",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Talwahl und Parameterwechsel beginnen bei null",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Destruktive Interferenz bei bewegtem Träger",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Nach Begegnung Einzelprofile unverändert",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Reale Browserwiedergabe und Pause",
+    "passed": true,
+    "detail": "sim=1.7690, browser clicks=1.7691"
+  },
+  {
+    "name": "Pause hält Zeit konstant",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Tempoänderung während Animation erhält Phase und Laufzustand",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Anfang setzt Zeit 0 und stoppt",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Automatisches Ende ohne Reflexion",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Start nach Ende beginnt neu",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Nullamplituden sind wohldefiniert",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Vollständiger Reset",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "1920x1080: Grafikbeschriftungen, Seitenbreite, PC-Bedienelemente",
+    "passed": true,
+    "detail": "{'page': [1920, 1920], 'control': 1060.3125, 'svg': {'w': 1752, 'h': 606, 'overflow': []}}"
+  },
+  {
+    "name": "1920x1080: 6 Randfälle ohne abgeschnittene Beschriftung",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "1366x768: Grafikbeschriftungen, Seitenbreite, PC-Bedienelemente",
+    "passed": true,
+    "detail": "{'page': [1366, 1366], 'control': 756.125, 'svg': {'w': 1322, 'h': 359, 'overflow': []}}"
+  },
+  {
+    "name": "1366x768: 6 Randfälle ohne abgeschnittene Beschriftung",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "1000x645: Grafikbeschriftungen, Seitenbreite, PC-Bedienelemente",
+    "passed": true,
+    "detail": "{'page': [1000, 1000], 'control': 627.078125, 'svg': {'w': 956, 'h': 236, 'overflow': []}}"
+  },
+  {
+    "name": "1000x645: 6 Randfälle ohne abgeschnittene Beschriftung",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "390x844: Grafikbeschriftungen, Seitenbreite, PC-Bedienelemente",
+    "passed": true,
+    "detail": "{'page': [390, 390], 'control': 1102.078125, 'svg': {'w': 354, 'h': 240, 'overflow': []}}"
+  },
+  {
+    "name": "390x844: 6 Randfälle ohne abgeschnittene Beschriftung",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "1000x645 DPR 2: vollständige skalierbare Grafik",
+    "passed": true,
+    "detail": "{'page': [1000, 1000], 'control': 627.5, 'svg': {'w': 956, 'h': 236, 'overflow': []}}"
+  },
+  {
+    "name": "Keine externen Ressourcenabrufe",
+    "passed": true,
+    "detail": "['file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/03/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/03/html/simulation.html']"
+  },
+  {
+    "name": "Keine JS-Fehler, Konsolenwarnungen oder -fehler",
+    "passed": true,
+    "detail": "([], [])"
+  }
+]

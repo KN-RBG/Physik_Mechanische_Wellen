@@ -1,0 +1,252 @@
+[
+  {
+    "name": "Tatsächliche standalone-Datei offline",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "72 Python-Vergleichsfälle, je 37 Orte × 3 Wellen",
+    "passed": true,
+    "details": "5.129230373768223e-14"
+  },
+  {
+    "name": "72 Zeigerpaarvergleiche",
+    "passed": true,
+    "details": "2.1538326677728037e-14"
+  },
+  {
+    "name": "9.216 Audiosamples gegen Python-Callback",
+    "passed": true,
+    "details": "9.159431269001317e-10"
+  },
+  {
+    "name": "Loslassen 0.25 → 0.25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Loslassen 0.47 → 0.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Loslassen 0.53 → 0.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Loslassen 0.97 → 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Loslassen 1.03 → 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Loslassen 1.27 → 1.27",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Loslassen 1.5 → 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Loslassen 2.47 → 2.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Loslassen 2.97 → 3",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Loslassen 3 → 3",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Direkteingabe listener",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Direkteingabe distance",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Direkteingabe amp1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Direkteingabe amp2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Direkteingabe freq1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Direkteingabe freq2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Direkteingabe volume",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Ungültig abc",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Ungültig NaN",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Ungültig ",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Ungültig 4",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Ungültig -1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Tastatur frei ohne Einrasten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Reset alle Parameter",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Kurvenpaar unabhängig ausblendbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Interferenzhülle 0",
+    "passed": true,
+    "details": "2"
+  },
+  {
+    "name": "Interferenzhülle 0.25",
+    "passed": true,
+    "details": "1.4142135623730963"
+  },
+  {
+    "name": "Interferenzhülle 0.5",
+    "passed": true,
+    "details": "3.675011683856866e-15"
+  },
+  {
+    "name": "Interferenzhülle 0.75",
+    "passed": true,
+    "details": "1.4142135623730963"
+  },
+  {
+    "name": "Interferenzhülle 1",
+    "passed": true,
+    "details": "2"
+  },
+  {
+    "name": "Interferenzhülle 1.5",
+    "passed": true,
+    "details": "7.472321372770097e-15"
+  },
+  {
+    "name": "Interferenzhülle 2",
+    "passed": true,
+    "details": "2"
+  },
+  {
+    "name": "Interferenzhülle 2.5",
+    "passed": true,
+    "details": "5.717648576819556e-15"
+  },
+  {
+    "name": "Interferenzhülle 3",
+    "passed": true,
+    "details": "2"
+  },
+  {
+    "name": "Zeiger CCW",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Schwebung Δf=.1 Hz",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Animation startet und pausiert",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "WebAudio aktiviert",
+    "passed": true,
+    "details": "Ton: an (400-Hz-Träger am Hörpunkt)"
+  },
+  {
+    "name": "Layout 1366×768 DPR1",
+    "passed": true,
+    "details": "{'sw': 1366, 'sh': 768, 'back': 1080, 'ph': 420}"
+  },
+  {
+    "name": "Layout 1920×1080 DPR1",
+    "passed": true,
+    "details": "{'sw': 1920, 'sh': 1080, 'back': 1080, 'ph': 420}"
+  },
+  {
+    "name": "Layout 1000×660 DPR1.25",
+    "passed": true,
+    "details": "{'sw': 1000, 'sh': 660, 'back': 1350, 'ph': 525}"
+  },
+  {
+    "name": "Layout 1366×768 DPR1.5",
+    "passed": true,
+    "details": "{'sw': 1366, 'sh': 768, 'back': 1620, 'ph': 630}"
+  },
+  {
+    "name": "Layout 1280×720 DPR2",
+    "passed": true,
+    "details": "{'sw': 1280, 'sh': 720, 'back': 2160, 'ph': 840}"
+  },
+  {
+    "name": "Layout 390×844 DPR2",
+    "passed": true,
+    "details": "{'sw': 390, 'sh': 1276, 'back': 2160, 'ph': 840}"
+  },
+  {
+    "name": "Keine externen Ressourcen",
+    "passed": true,
+    "details": "[]"
+  },
+  {
+    "name": "Keine unbehandelten JS-Fehler",
+    "passed": true,
+    "details": "[]"
+  }
+]

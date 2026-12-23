@@ -1,0 +1,63 @@
+OK Offline-Start, alle drei Kurven und Messpunkt 
+OK Defaultparameter und Beginn 
+OK Indizes, Kursivgrößen und Einheiten in Ausgabe 
+OK Python-Parität: 20200 Ort-Zeit-Fälle × 6 Werte max. abs. Auslenkungsfehler 4.441e-16 cm; Schnellenfehler 7.105e-15 cm/s
+OK Lineare Addition von Elongationen und Schnellen 
+OK Kompakter Bereich und glatter Rand 
+OK Keine Reflexion / kein Rücklauf nach Ende 
+OK Formkonstanz nach Translation 
+OK Zahleingabe synchron: A1 
+OK Zahleingabe synchron: b1 
+OK Zahleingabe synchron: x1 
+OK Zahleingabe synchron: A2 
+OK Zahleingabe synchron: b2 
+OK Zahleingabe synchron: x2 
+OK Zahleingabe synchron: c 
+OK Zahleingabe synchron: tempo 
+OK Zahleingabe synchron: xp 
+OK Regler synchron: A1 
+OK Regler synchron: b1 
+OK Regler synchron: x1 
+OK Regler synchron: A2 
+OK Regler synchron: b2 
+OK Regler synchron: x2 
+OK Regler synchron: c 
+OK Regler synchron: tempo 
+OK Regler synchron: xp 
+OK Ungültiger Wert abgewiesen: c 
+OK Ungültiger Wert abgewiesen: A1 
+OK Ungültiger Wert abgewiesen: xp 
+OK Ungültiger Wert abgewiesen: b2 
+OK Konstruktive Interferenz am Messort 
+OK Messort mit s1/s2/s und v1/v2/v 
+OK Kurve/Punkt unabhängig ausgeblendet: s1 
+OK Kurve/Punkt unabhängig ausgeblendet: s2 
+OK Kurve/Punkt unabhängig ausgeblendet: s 
+OK Messpunkt ausblendbar 
+OK Messort ändert Zeit nicht 
+OK Diagrammklick setzt Messort 
+OK Tastatur setzt Messort fein 
+OK Tempoänderung lässt Phase bei Pause unverändert 
+OK Talwahl und Parameterwechsel beginnen bei null 
+OK Destruktive Interferenz bei bewegtem Träger 
+OK Nach Begegnung Einzelprofile unverändert 
+OK Reale Browserwiedergabe und Pause sim=1.7690, browser clicks=1.7691
+OK Pause hält Zeit konstant 
+OK Tempoänderung während Animation erhält Phase und Laufzustand 
+OK Anfang setzt Zeit 0 und stoppt 
+OK Automatisches Ende ohne Reflexion 
+OK Start nach Ende beginnt neu 
+OK Nullamplituden sind wohldefiniert 
+OK Vollständiger Reset 
+OK 1920x1080: Grafikbeschriftungen, Seitenbreite, PC-Bedienelemente {'page': [1920, 1920], 'control': 1060.3125, 'svg': {'w': 1752, 'h': 606, 'overflow': []}}
+OK 1920x1080: 6 Randfälle ohne abgeschnittene Beschriftung []
+OK 1366x768: Grafikbeschriftungen, Seitenbreite, PC-Bedienelemente {'page': [1366, 1366], 'control': 756.125, 'svg': {'w': 1322, 'h': 359, 'overflow': []}}
+OK 1366x768: 6 Randfälle ohne abgeschnittene Beschriftung []
+OK 1000x645: Grafikbeschriftungen, Seitenbreite, PC-Bedienelemente {'page': [1000, 1000], 'control': 627.078125, 'svg': {'w': 956, 'h': 236, 'overflow': []}}
+OK 1000x645: 6 Randfälle ohne abgeschnittene Beschriftung []
+OK 390x844: Grafikbeschriftungen, Seitenbreite, PC-Bedienelemente {'page': [390, 390], 'control': 1102.078125, 'svg': {'w': 354, 'h': 240, 'overflow': []}}
+OK 390x844: 6 Randfälle ohne abgeschnittene Beschriftung []
+OK 1000x645 DPR 2: vollständige skalierbare Grafik {'page': [1000, 1000], 'control': 627.5, 'svg': {'w': 956, 'h': 236, 'overflow': []}}
+OK Keine externen Ressourcenabrufe ['file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/03/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/03/html/simulation.html']
+OK Keine JS-Fehler, Konsolenwarnungen oder -fehler ([], [])
+FINAL 62 / 62

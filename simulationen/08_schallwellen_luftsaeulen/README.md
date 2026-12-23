@@ -1,6 +1,6 @@
 # 08 – Schallwellen und Eigenschwingungen von Luftsäulen
 
-**Entwicklungsstand:** Python-Prototyp zur persönlichen Prüfung, noch nicht als HTML umgesetzt oder offiziell veröffentlicht.
+**Entwicklungsstand:** Python persönlich freigegeben; HTML-Testfassung entwickelt und geprüft, persönliche HTML-/Veröffentlichungsfreigabe ausstehend.
 
 Bezug: Unterrichtsskript Kapitel 5.8, S. 5-65 und 5-66 (PDF-Seiten 71–72).
 
@@ -10,6 +10,11 @@ Für eine fortschreitende Welle gilt $\xi=\hat\xi\sin(\omega t-kx)$, $v=\partial
 
 Der Skriptbezug $L=0{,}60\,\mathrm{m}$ und Rechenlänge $0{,}63\,\mathrm{m}$ wird durch eine explizit zuschaltbare beispielhafte Endkorrektur von 1,5 cm pro offenem Ende umgesetzt: das geometrische Rohr bleibt 0,60 m lang. Die idealen Druckknoten sind dann an den virtuellen Enden und nicht exakt am realen offenen Rohrende. Die Korrektur ist nicht als allgemeingültiger experimenteller Wert zu verstehen. Ohne Korrektur stimmen beide Längen überein.
 
+- [Eigenständig lauffähige HTML-Testfassung](simulation.html)
+- [HTML-Testbericht](HTML_TESTBERICHT.md)
+- [HTML-Screenshot fortschreitende Welle](tests/HTML_MW08_Welle_1366x768.png)
+- [HTML-Screenshot offene Luftsäule](tests/HTML_MW08_OffenOffen_1366x768.png)
+- [HTML-Screenshot gemischte Enden](tests/HTML_MW08_GeschlossenOffen_1366x768.png)
 - [Python-Prototyp](schallwellen_luftsaeulen.py)
 - [Testbericht](tests/TESTBERICHT.md)
 - [Screenshot fortschreitende Welle](tests/MW08_Welle_1366x768.png)
@@ -17,3 +22,7 @@ Der Skriptbezug $L=0{,}60\,\mathrm{m}$ und Rechenlänge $0{,}63\,\mathrm{m}$ wir
 - [Screenshot gemischte Enden](tests/MW08_GeschlossenOffen_1366x768.png)
 
 Python 3 mit NumPy, Matplotlib, Tkinter und Pillow; keine Netzwerkverbindung erforderlich. Start: Datei ausführen, z. B. `python schallwellen_luftsaeulen.py`. Prüfungen: `python schallwellen_luftsaeulen.py --test`, `python tests/test_reference.py`, `python tests/test_gui.py` (grafische Sitzung).
+
+Die HTML-Datei startet per Doppelklick vollständig offline; keine Bibliotheken oder Internet erforderlich. Die Darstellung verwendet SVG, Knoten und Hüllen sind unabhängig ein- und ausblendbar. Physikalisches Modell und Bedienelemente entsprechen der freigegebenen Python-Version. Persönlicher Windows-Browsertest steht noch aus.
+
+**HTML-Testergebnis:** 69/69 tatsächliche Offline-Browserprüfgruppen bestanden. 5.677 Python-Paritätsfälle mit je 12 skalaren Größen und beiden Knotenmengen; 8 Auflösungs-/DPR-Kombinationen und 96 weitere Layout-Randfälle; 21 Screenshots visuell geprüft.

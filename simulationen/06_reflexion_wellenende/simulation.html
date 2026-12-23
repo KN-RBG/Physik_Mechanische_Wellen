@@ -1,0 +1,69 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>06 – Reflexion von Wellen am festen und losen Ende</title><style>
+:root{font:14px Arial,Helvetica,sans-serif;background:#f1f5f9;color:#203548}*{box-sizing:border-box}body{margin:0}header{background:#173750;color:white;padding:8px 14px}header h1{font-size:clamp(18px,2.1vw,25px);margin:2px 0 3px}header small{font-size:11px;color:#daeaf3}main{padding:7px 12px;max-width:1700px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(210px,24%);gap:7px;align-items:start}.panel{background:white;border:1px solid #cbd9e6;border-radius:8px;padding:8px 10px;min-width:0}h2{font-size:14px;margin:0 0 5px;color:#173750}canvas{display:block;width:100%;height:auto;object-fit:contain;max-height:calc(100vh - 270px);aspect-ratio:1100/460}.legend{display:flex;flex-wrap:wrap;gap:4px 13px;font-size:12px}.legend span{display:flex;align-items:center;gap:5px}.line{width:24px;border-top:3px solid var(--line)}.dashed{border-top-style:dashed}.status{font-size:12px;color:#2c6e56;margin:5px 0}.controls{display:flex;gap:7px;align-items:center;margin:5px 0 8px;flex-wrap:wrap}button{font:inherit;border:1px solid #a8c0d3;background:#e8f1f8;color:#173750;border-radius:5px;padding:5px 13px;cursor:pointer}button.primary{background:#175aa2;color:white;border-color:#175aa2}button:focus-visible,input:focus-visible{outline:2px solid #da982e;outline-offset:1px}.sliders{display:grid;gap:4px}.slider-row{display:grid;grid-template-columns:145px minmax(0,1fr) 70px;gap:6px;align-items:center;font-size:13px}.slider-row input[type=range]{width:100%;min-width:0;accent-color:#175aa2;margin:0}.number{font:inherit;text-align:right;width:70px;min-width:0;padding:4px;border:1px solid #aebecf;border-radius:4px}.settings section{border-bottom:1px solid #d5e0e9;padding:5px 0 9px;margin-bottom:5px}.settings section:last-child{border-bottom:0;margin-bottom:0}.options{display:grid;gap:5px}.option{display:flex;align-items:center;gap:6px;font-size:13px}.option input{accent-color:#175aa2;margin:0}.note{font-size:11px;color:#526a7c;margin:5px 0 0;line-height:1.35}.fullnote{grid-column:1/-1;margin:0 1px}.cyan{color:#2456df}.red{color:#e04444}.green{color:#258d55}@media(max-width:700px){main{grid-template-columns:1fr}canvas{max-height:none}.settings{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fullnote{grid-column:auto}}@media(max-width:450px){main{padding:5px}.settings{grid-template-columns:1fr}.slider-row{grid-template-columns:100px minmax(0,1fr) 62px}.number{width:62px}button{padding:5px 8px}}
+</style></head><body><header><h1>06 – Reflexion von Wellen am festen und losen Ende</h1><small>Kursstufe JG1/JG2 · Einlaufende Welle, virtuelle Fortsetzung, reflektierter Anteil und Überlagerung</small></header><main><section class="panel"><h2>Wellenbild</h2><canvas id="plot" width="1100" height="460" role="img" aria-label="Wellenbild mit Reflexionsende bei x gleich 8 Meter"></canvas><div class="legend"><span><i class="line" style="--line:#2456df"></i>Einlaufende Welle</span><span><i class="line dashed" style="--line:#2456df"></i>Virtuelle Fortsetzung</span><span><i class="line" style="--line:#e04444"></i>Reflektierte Welle</span><span><i class="line" style="--line:#258d55"></i>Überlagerung</span></div><p id="status" class="status"></p><div class="controls"><button id="play" class="primary">Start</button><button id="back">− <i>T</i>/8</button><button id="forward">+ <i>T</i>/8</button><button id="reset">Zurücksetzen</button></div><div class="sliders"><div class="slider-row"><label for="time" id="timeLabel">Zeit <i>t</i>/<i>T</i></label><input id="time" type="range" min="0" max="2" step="any" value="0" aria-label="Zeitregler"><input id="time-field" class="number" inputmode="decimal" aria-label="Zeit direkt eingeben"></div><div class="slider-row"><label for="lambda" id="lambdaLabel">Wellenlänge <i>λ</i> / m</label><input id="lambda" type="range" min="2" max="8" step="any" value="4" aria-label="Längenregler"><input id="lambda-field" class="number" inputmode="decimal" aria-label="Länge direkt eingeben"></div><div class="slider-row"><label for="speed">Tempo / ×</label><input id="speed" type="range" min=".1" max="3" step="any" value="1" aria-label="Temposchieberegler"><input id="speed-field" class="number" inputmode="decimal" aria-label="Tempo direkt eingeben"></div></div></section><aside class="panel settings"><section><h2>Randbedingung</h2><div class="options"><label class="option"><input type="radio" name="end" value="fixed" checked>Festes Ende</label><label class="option"><input type="radio" name="end" value="free">Loses Ende</label></div></section><section><h2 id="signHeading">Wellenform</h2><div class="options"><label class="option"><input type="radio" name="wave" value="sin" checked><span id="positive">Sinus</span></label><label class="option"><input type="radio" name="wave" value="minus"><span id="negative">Minus Sinus</span></label></div></section><section><h2>Signal</h2><div class="options"><label class="option"><input type="radio" name="mode" value="sin" checked>Sinuswelle</label><label class="option"><input type="radio" name="mode" value="single">Einzelimpuls</label><label class="option"><input type="radio" name="mode" value="double">Doppelimpuls</label></div><p class="note">Impulsbreite <i>b</i>, Bezugszeit <i>T</i><sub>ref</sub> = <i>b</i>/<i>c</i> (keine Periode).</p></section><section><h2>Darstellung</h2><div class="options"><label class="option cyan"><input type="checkbox" id="incident" checked>Einlaufende Welle</label><label class="option cyan"><input type="checkbox" id="virtual" checked>Virtuelle Welle</label><label class="option red"><input type="checkbox" id="reflected" checked>Reflektierte Welle</label><label class="option green"><input type="checkbox" id="total" checked>Überlagerung</label></div></section></aside><p class="note fullnote">Idealisierte, verlustfreie Reflexion. Wellenfront erreicht das Ende bei <i>t</i>/<i>T</i> = 0,5 bzw. <i>t</i>/<i>T</i><sub>ref</sub> = 0,5. Die grüne Überlagerung beginnt an der reflektierten Front; die blaue Welle bleibt zur Konstruktion sichtbar. <i>c</i> = 1 m/s.</p></main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),canvas=$("plot"),ctx=canvas.getContext("2d");
+const WALL=8,C=1,W=1100,H=460,colors={incident:"#2456df",virtual:"#2456df",reflected:"#e04444",total:"#258d55"};
+let tau=0,lambda=4,rate=1,playing=false,fixed=true,minus=false,mode="sin",last=null;
+const fmt=(x,n=3)=>Number(x).toFixed(n).replace(".",",");
+function pulse(x,front,b,kind){
+ const bump=u=>u>=0&&u<=1?Math.sin(Math.PI*u)**2:0,
+ u=(front-x)/b;return kind==="single"?bump(u):bump(2.5*u)+bump(2.5*(u-.6));
+}
+function wave(x,front,l=lambda,sign=minus,kind=mode){
+ return kind==="sin"?(sign?1:-1)*Math.sin(2*Math.PI*(x-front)/l):(sign?-1:1)*pulse(x,front,l,kind);
+}
+function state(x,t=tau,l=lambda,end=fixed,sign=minus,kind=mode){
+ const front=WALL+l*(t-.5),hit=front>=WALL,begin=2*WALL-front;
+ const wi=wave(x,front,l,sign,kind),wr=(end?-1:1)*wave(2*WALL-x,front,l,sign,kind);
+ const arrived=hit&&x<=WALL&&x>=begin-1e-10;
+ return {inc:x<=WALL&&x<=front+1e-10?wi:null,virtual:hit&&x>=WALL&&x<=front+1e-10?wi:null,ref:arrived?wr:null,sum:arrived?wi+wr:null,front,begin};
+}
+const X=x=>65+x*(W-100)/16,Y=y=>H/2-y*(H-100)/4.7;
+function curve(x0,x1,fn,visible,color,dashed=false,width=2.8){
+ if(!visible||x1<x0)return;const n=Math.max(2,Math.ceil((x1-x0)*100));ctx.beginPath();
+ for(let i=0;i<=n;i++){const x=x0+(x1-x0)*i/n,y=fn(x);if(i===0)ctx.moveTo(X(x),Y(y));else ctx.lineTo(X(x),Y(y));}
+ ctx.strokeStyle=color;ctx.lineWidth=width;ctx.setLineDash(dashed?[10,7]:[]);ctx.stroke();ctx.setLineDash([]);
+}
+function setup(){const d=window.devicePixelRatio||1;if(canvas.width!==Math.round(W*d)||canvas.height!==Math.round(H*d)){canvas.width=Math.round(W*d);canvas.height=Math.round(H*d)}ctx.setTransform(d,0,0,d,0,0)}
+function draw(){
+ setup();ctx.clearRect(0,0,W,H);ctx.fillStyle="#fff";ctx.fillRect(0,0,W,H);ctx.font="17px Arial";ctx.lineWidth=1;ctx.strokeStyle="#e0e8ee";ctx.fillStyle="#536779";ctx.textAlign="center";
+ for(let x=0;x<=16;x+=2){ctx.beginPath();ctx.moveTo(X(x),38);ctx.lineTo(X(x),H-48);ctx.stroke();ctx.fillText(String(x),X(x),H-29);}
+ for(let y=-2;y<=2;y++){ctx.beginPath();ctx.moveTo(X(0),Y(y));ctx.lineTo(X(16),Y(y));ctx.stroke();ctx.textAlign="right";ctx.fillText(String(y),X(0)-12,Y(y)+6);ctx.textAlign="center";}
+ ctx.strokeStyle="#283846";ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(X(0),Y(0));ctx.lineTo(X(16),Y(0));ctx.stroke();
+ ctx.strokeStyle="#263849";ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(X(WALL),40);ctx.lineTo(X(WALL),H-48);ctx.stroke();
+ ctx.fillStyle="#283846";ctx.textAlign="center";ctx.fillText("Reflexionsende: 𝑥 = 8 m",X(WALL),25);ctx.fillText("Ort 𝑥 / m",W/2,H-7);
+ ctx.save();ctx.translate(18,H/2);ctx.rotate(-Math.PI/2);ctx.fillText("Auslenkung 𝑠 / 𝐴",0,0);ctx.restore();
+ const {front,begin}=state(0),hit=front>=WALL,enabled=id=>$(id).checked;
+ curve(0,Math.min(WALL,front),x=>wave(x,front),enabled("incident"),colors.incident);
+ if(hit){curve(WALL,Math.min(16,front),x=>wave(x,front),enabled("virtual"),colors.virtual,true,2.4);
+ const reflected=x=>(fixed?-1:1)*wave(2*WALL-x,front);
+ curve(Math.max(0,begin),WALL,reflected,enabled("reflected"),colors.reflected);
+ curve(Math.max(0,begin),WALL,x=>wave(x,front)+reflected(x),enabled("total"),colors.total,false,3.6);
+ if(front>WALL&&front<2*WALL&&enabled("reflected")){ctx.strokeStyle="#e0444488";ctx.setLineDash([3,5]);ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(X(begin),38);ctx.lineTo(X(begin),H-48);ctx.stroke();ctx.setLineDash([])}}
+ const stage=hit?"Reflexion und Überlagerung":"Welle läuft zum Ende",harmonic=mode==="sin",name=harmonic?"Sinuswelle":mode==="single"?"Einzelimpuls":"Doppelimpuls";
+ $("status").innerHTML=name+" / "+(harmonic?(minus?"Minus Sinus":"Sinus"):(minus?"negativ":"positiv"))+" · "+(fixed?"festes Ende (Phasensprung π)":"loses Ende (kein Phasensprung)")+" · <i>"+(harmonic?"λ":"b")+"</i> = "+fmt(lambda,1)+" m · <i>t</i> = "+fmt(tau)+" <i>T</i>"+(harmonic?"":"<sub>ref</sub>")+" · "+stage;
+}
+function sync(id,v){$(id).value=String(v);if(document.activeElement!==$(id+"-field"))$(id+"-field").value=fmt(v);}
+function pause(){playing=false;$("play").textContent="Start";last=null;}
+function setTime(v,halt=false){if(halt)pause();tau=Math.max(0,Math.min(2,v));sync("time",tau);draw();}
+function changeValue(id,v){if(id==="time")setTime(v,true);else if(id==="lambda"){lambda=v;sync(id,v);draw()}else{rate=v;sync(id,v)}}
+const steps={time:.0125,lambda:.1,speed:.1};
+for(const id of Object.keys(steps)){
+ const range=$(id),field=$(id+"-field");
+ range.addEventListener("input",()=>{const v=Math.round(Number(range.value)/steps[id])*steps[id];changeValue(id,v);field.value=fmt(v)});
+ range.addEventListener("keydown",ev=>{const direction={ArrowLeft:-1,ArrowDown:-1,ArrowRight:1,ArrowUp:1}[ev.key];if(direction){ev.preventDefault();changeValue(id,Math.max(Number(range.min),Math.min(Number(range.max),Number(range.value)+direction*steps[id])));field.value=fmt(Number(range.value));}});
+ function commit(){const v=Number(field.value.trim().replace(",","."));if(field.value.trim()!==""&&Number.isFinite(v)&&v>=Number(range.min)&&v<=Number(range.max))changeValue(id,v);field.value=fmt(Number(range.value));}
+ field.addEventListener("change",commit);field.addEventListener("keydown",ev=>{if(ev.key==="Enter"){commit();field.blur()}});
+}
+$("play").addEventListener("click",()=>{playing=!playing;$("play").textContent=playing?"Pause":"Start";last=null});
+$("back").addEventListener("click",()=>setTime(tau-1/8,true));$("forward").addEventListener("click",()=>setTime(tau+1/8,true));$("reset").addEventListener("click",()=>setTime(0,true));
+for(const el of document.querySelectorAll('input[name="end"]'))el.addEventListener("change",()=>{if(el.checked){fixed=el.value==="fixed";draw()}});
+for(const el of document.querySelectorAll('input[name="wave"]'))el.addEventListener("change",()=>{if(el.checked){minus=el.value==="minus";draw()}});
+function updateMode(){const h=mode==="sin";$("signHeading").textContent=h?"Wellenform":"Vorzeichen";$("positive").textContent=h?"Sinus":"Positiver Impuls";$("negative").textContent=h?"Minus Sinus":"Negativer Impuls";$("lambdaLabel").innerHTML=h?"Wellenlänge <i>λ</i> / m":"Breite <i>b</i> / m";$("timeLabel").innerHTML=h?"Zeit <i>t</i>/<i>T</i>":"Zeit <i>t</i>/<i>T</i><sub>ref</sub>";$("back").innerHTML="− <i>T</i>"+(h?"":"<sub>ref</sub>")+"/8";$("forward").innerHTML="+ <i>T</i>"+(h?"":"<sub>ref</sub>")+"/8";draw();}
+for(const el of document.querySelectorAll('input[name="mode"]'))el.addEventListener("change",()=>{if(el.checked){mode=el.value;updateMode()}});
+for(const id of ["incident","virtual","reflected","total"])$(id).addEventListener("change",draw);
+function animate(now){if(playing){if(last!==null){setTime(tau+Math.min((now-last)/1000,.1)*rate*C/lambda);if(tau>=2)pause()}last=playing?now:null}requestAnimationFrame(animate)}
+sync("time",tau);sync("lambda",lambda);sync("speed",rate);draw();requestAnimationFrame(animate);
+</script></body></html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MW03 – Überlagerung gegenläufiger Einzelstörungen | Physik Kursstufe</title>
+<style>
+:root{font:15px/1.35 Arial,"DejaVu Sans",sans-serif;color:#253946;background:#f5f7fa;--ink:#253946;--navy:#193c58;--blue:#246da3;--red:#ba3b42;--green:#21815e;--purple:#805ca4;--muted:#536477;--grid:#dce4ec;--border:#d4dfe8}*{box-sizing:border-box}body{margin:0}header{background:#193c58;color:white;padding:.55rem clamp(.8rem,2.7vw,2rem) .6rem;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header a{color:#c5eafa;font-size:.81rem}h1{font-size:clamp(1.3rem,2vw,1.8rem);line-height:1.16;margin:.18rem 0 0;font-weight:650}header small{font-size:.77rem}main{max-width:1800px;margin:.6rem auto;padding:0 .85rem;display:flex;flex-direction:column;gap:.45rem;min-height:calc(100vh - 100px)}button,input{font:inherit;color:inherit}button{border:1px solid #afc2d0;background:#eef5fa;border-radius:5px;padding:.4rem .65rem;cursor:pointer;line-height:1.25}button:hover{background:#dcebf4}button.primary{color:white;background:#1759a7;border-color:#1759a7}button.primary:hover{background:#124a8b}button:focus-visible,input:focus-visible,svg:focus-visible{outline:2px solid #1759a7;outline-offset:2px}input[type=range]{accent-color:#1759a7;width:100%;margin:0;min-width:0}input[type=text]{border:1px solid #afc2d0;border-radius:4px;padding:.23rem .36rem;background:white;text-align:right;width:100%;min-width:0;font-variant-numeric:tabular-nums}input[type=checkbox],input[type=radio]{accent-color:#1759a7}i{font-style:italic;font-weight:normal}sub,sup{font-size:.72em;line-height:0}sub{vertical-align:-.28em}sup{vertical-align:.48em}.panel{background:white;border:1px solid var(--border);border-radius:8px;min-width:0;min-height:0;padding:.48rem .7rem;display:flex;flex-direction:column;gap:.22rem}h2{font-size:1.03rem;line-height:1.25;margin:0;color:var(--navy);font-weight:bold}.chart{flex:1;min-height:300px;height:calc(100vh - 335px)}svg{display:block;width:100%;flex:1;min-height:240px;cursor:crosshair;touch-action:manipulation}svg text{user-select:none;pointer-events:none;font-family:Arial,"DejaVu Sans",sans-serif}.legend{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.35rem 1rem;margin:.2rem 0;font-size:.9rem}.legend span{white-space:nowrap}.swatch{display:inline-block;width:2.1rem;vertical-align:middle;border-top:3px solid;margin-right:.35rem}.blue{color:var(--blue)}.red{color:var(--red)}.green{color:var(--green)}.dashed{border-top-style:dashed}.read{display:flex;align-items:center;gap:.3rem 1.2rem;flex-wrap:wrap;font-variant-numeric:tabular-nums;font-size:.88rem;min-height:1.25em}.read span{white-space:nowrap}.message{font-size:.86rem;color:var(--muted);margin:0;line-height:1.25}.controls{gap:.4rem}.params{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}.group{min-width:0;padding:.25rem .4rem}.group+ .group{border-left:1px solid var(--border)}.group h2{margin-bottom:.24rem}.param{display:grid;grid-template-columns:9rem minmax(0,1fr) 4rem;gap:.22rem .45rem;align-items:center;margin:.15rem 0}.param label{font-size:.86rem;white-space:nowrap}.sign{display:flex;gap:.7rem;align-items:center;flex-wrap:wrap;font-size:.86rem;margin-top:.2rem}.playbar{display:flex;gap:.45rem;align-items:center}.playbar input{flex:1}.playbar output{min-width:7rem;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}.checks{display:flex;align-items:center;flex-wrap:wrap;gap:.3rem 1rem;font-size:.87rem}.checks label{white-space:nowrap}.status{color:var(--red);margin-left:auto;line-height:1.2}.axis-label{font-size:13px}.tick{font-size:12px}
+@media(min-width:881px) and (max-height:850px){:root{font-size:14px}header{padding:.35rem 1rem}main{margin:.4rem auto}.panel{padding:.35rem .65rem;gap:.15rem}.chart{height:calc(100vh - 306px);min-height:260px}.legend{margin:.10rem 0}.read{font-size:.86rem}.controls{gap:.3rem}.param{grid-template-columns:8.5rem minmax(0,1fr) 3.6rem;gap:.2rem .3rem}button{padding:.33rem .45rem}}
+@media(max-width:880px){main{min-height:0}.chart{height:390px;min-height:280px}.params{grid-template-columns:1fr}.group+.group{border-left:none;border-top:1px solid var(--border)}.playbar{flex-wrap:wrap}.playbar input{order:3;flex:1;min-width:180px}.playbar output{order:4}.read{font-size:.87rem}.status{margin-left:0}}
+@media(max-width:440px){main{padding:0 .45rem}.chart{height:330px}.legend{font-size:.76rem;gap:.2rem .45rem}.swatch{width:1rem;margin-right:.2rem}.param{grid-template-columns:8rem minmax(0,1fr) 3.5rem}.read{gap:.15rem .65rem;font-size:.81rem}.playbar button{font-size:.84rem}}
+@media(min-width:881px){main{height:calc(100vh - 92px);min-height:0}.chart{height:auto;min-height:0;flex:1 1 0}.chart svg{height:0;min-height:150px;flex:1 1 0}.controls{flex:none}.chart+ .panel{flex:none}}
+@media(min-width:881px) and (max-height:850px){main{height:calc(100vh - 72px)}}
+</style></head>
+<body>
+<header><div><a href="https://kn-rbg.github.io/Physik_Simulationen/" rel="noopener">← Physik-Simulationen</a><h1>MW03 – Überlagerung gegenläufiger Einzelstörungen</h1></div><small>Kursstufe JG1/JG2</small></header>
+<main>
+<section class="panel chart"><h2>Räumliche Auslenkung der überlagerten Einzelstörungen</h2><div class="legend"><span><b class="swatch blue dashed"></b><i>s</i><sub>1</sub> (nach rechts)</span><span><b class="swatch red dashed"></b><i>s</i><sub>2</sub> (nach links)</span><span><b class="swatch green"></b><i>s</i> = <i>s</i><sub>1</sub> + <i>s</i><sub>2</sub></span></div><svg id="plot" role="img" aria-label="Räumliche Auslenkung zweier gegenläufiger Einzelstörungen und ihrer Summe; Messort per Klick verschiebbar" tabindex="0"></svg></section>
+<section class="panel"><p id="message" class="message" role="status"></p><div id="readS" class="read"></div><div id="readV" class="read"></div></section>
+<section class="panel controls" aria-label="Steuerung"><div class="params" id="params"></div>
+<div class="playbar"><button id="play" class="primary">Start</button><button id="rewind">Anfang</button><button id="reset">Zurücksetzen</button><input id="time" type="range" min="0" max="1" step="any" aria-label="Simulationszeit"><output id="timeRead"><i>t</i> = 0 s</output></div>
+<div class="checks"><label><input id="s1" type="checkbox" checked> Einzelstörung 1</label><label><input id="s2" type="checkbox" checked> Einzelstörung 2</label><label><input id="sum" type="checkbox" checked> Überlagerung</label><label><input id="point" type="checkbox" checked> Beobachtungspunkt</label><span id="status" class="status" role="status"></span></div></section>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),L=20,ink="#253946",blue="#246da3",red="#ba3b42",green="#21815e",purple="#805ca4",grey="#7a8791",grid="#dce4ec",cols={s1:blue,s2:red,s:green},ids={s1:"s1",s2:"s2",s:"sum",point:"point"};
+const specs={A1:{label:"Amplitude <i>ŝ</i><sub>1</sub> / cm",min:0,max:8,step:.1,d:1},b1:{label:"Breite <i>b</i><sub>1</sub> / m",min:.6,max:4,step:.1,d:1},x1:{label:"Startort <i>x</i><sub>1,0</sub> / m",min:2,max:8,step:.1,d:1},A2:{label:"Amplitude <i>ŝ</i><sub>2</sub> / cm",min:0,max:8,step:.1,d:1},b2:{label:"Breite <i>b</i><sub>2</sub> / m",min:.6,max:4,step:.1,d:1},x2:{label:"Startort <i>x</i><sub>2,0</sub> / m",min:12,max:18,step:.1,d:1},c:{label:"Ausbreitung <i>c</i> / (m/s)",min:.5,max:4,step:.1,d:1},tempo:{label:"Tempo ×",min:.1,max:2,step:.1,d:1},xp:{label:"Messort <i>x</i><sub>P</sub> / m",min:0,max:L,step:.1,d:1}};
+const defaults=()=>({A1:4,A2:4,b1:3,b2:3,x1:4,x2:16,c:1,tempo:1,xp:10,sign1:1,sign2:1});
+let p=defaults(),t=0,running=false,last=0,vis={s1:true,s2:true,s:true,point:true},plotGeom;
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const end=q=>Math.max(L-q.x1+q.b1/2,q.x2+q.b2/2)/q.c,crossing=q=>(q.x2-q.x1)/(2*q.c);
+function pulse(u,A,b){if(Math.abs(u)>=b/2)return [0,0];const phi=2*Math.PI*u/b;return [A/2*(1+Math.cos(phi)),-A*Math.PI/b*Math.sin(phi)]}
+function model(q,x,time){const [s1,d1]=pulse(x-q.x1-q.c*time,q.sign1*q.A1,q.b1),[s2,d2]=pulse(x-q.x2+q.c*time,q.sign2*q.A2,q.b2),v1=-q.c*d1,v2=q.c*d2;return {s1,s2,s:s1+s2,v1,v2,v:v1+v2}}
+function encounter(q,time){if(q.A1===0||q.A2===0)return "Nur eine oder keine sichtbare Einzelstörung.";const gap=q.x2-q.x1-2*q.c*time,reach=(q.b1+q.b2)/2;if(gap>=reach)return "Vor der Begegnung: Beide Störungen laufen aufeinander zu.";if(gap<=-reach)return "Nach der Begegnung: Beide Einzelprofile laufen unverändert weiter.";return "Überlagerung: Die Auslenkungen addieren sich an jedem Ort."}
+function raw(x,d=2){if(Math.abs(x)<1e-12)return "0";return x.toFixed(d).replace(/(\.\d*?)0+$/,"$1").replace(/\.$/,"").replace(".",",").replace("-","−")}
+function fmt(x,d=2,svg=false){if(Math.abs(x)<1e-12)return "0";if(Math.abs(x)<10**(-d)||Math.abs(x)>=1e5){const e=Math.floor(Math.log10(Math.abs(x))),m=raw(x/10**e,d);return m+" · 10"+(svg?`<tspan font-size="9" baseline-shift="super">${String(e).replace("-","−")}</tspan>`:`<sup>${String(e).replace("-","−")}</sup>`)}return raw(x,d)}
+function parse(s){const x=s.trim().replace("−","-").replace(",",".");if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?$/.test(x))throw new Error("Ungültig");const v=Number(x);if(!Number.isFinite(v))throw new Error("Ungültig");return v}
+function evenRound(x){const lo=Math.floor(x),f=x-lo;if(f===.5)return lo%2===0?lo:lo+1;return Math.round(x)}
+function snap(k,v){const s=specs[k];return clamp(Number((evenRound((v-s.min)/s.step)*s.step+s.min).toFixed(5)),s.min,s.max)}
+for(const [i,[name,cls,keys]] of [["Einzelstörung 1  →","blue",["A1","b1","x1"]],["Einzelstörung 2  ←","red",["A2","b2","x2"]],["Ausbreitung und Beobachtung","",["c","tempo","xp"]]].entries()){
+let g=document.createElement("section");g.className="group";g.innerHTML=`<h2 class="${cls}">${name}</h2>`;
+for(const k of keys){const s=specs[k];g.insertAdjacentHTML("beforeend",`<div class="param"><label for="${k}-field">${s.label}</label><input id="${k}-range" type="range" min="${s.min}" max="${s.max}" step="${s.step}" aria-label="${s.label.replace(/<[^>]+>/g,"")}"><input id="${k}-field" type="text" inputmode="decimal" aria-label="${s.label.replace(/<[^>]+>/g,"")} als Zahl"></div>`)}
+if(i<2){const k="sign"+(i+1);g.insertAdjacentHTML("beforeend",`<div class="sign"><label><input name="${k}" type="radio" value="1" checked> Berg</label><label><input name="${k}" type="radio" value="-1"> Tal</label></div>`)}
+$("params").append(g)}
+function syncField(k){$(k+"-range").value=String(p[k]);$(k+"-field").value=raw(p[k],specs[k].d)}
+function syncAll(){Object.keys(specs).forEach(syncField);$("time").max=String(end(p));Object.keys(vis).forEach(k=>$(ids[k]).checked=vis[k]);["sign1","sign2"].forEach(k=>document.querySelector(`input[name="${k}"][value="${p[k]}"]`).checked=true)}
+function stop(){running=false;$("play").textContent="Start"}
+function advance(now){if(running){t=Math.min(end(p),t+Math.max(0,now-last)/1000*p.tempo);if(t>=end(p))stop()}last=now}
+function change(k,v){if(p[k]!==v){if(k!=="tempo"&&k!=="xp"){stop();t=0}else if(k==="tempo"&&running)advance(performance.now());p={...p,[k]:v};$("time").max=String(end(p))}if(k in specs)syncField(k);draw()}
+for(const [k,s] of Object.entries(specs)){
+ $(k+"-range").addEventListener("input",e=>{change(k,snap(k,Number(e.target.value)));$("status").textContent=""});
+ const commit=()=>{try{const v=parse($(k+"-field").value);if(v<s.min||v>s.max)throw new Error("Ungültig");change(k,snap(k,v));$("status").textContent=""}catch{syncField(k);$("status").textContent="Ungültiger Wert – vorheriger Wert bleibt."}};
+ $(k+"-field").addEventListener("blur",commit);$(k+"-field").addEventListener("keydown",e=>{if(e.key==="Enter"){commit();e.preventDefault()}});
+}
+["sign1","sign2"].forEach(k=>document.querySelectorAll(`input[name="${k}"]`).forEach(e=>e.addEventListener("change",()=>{change(k,Number(e.value));$("status").textContent=""})));
+$("play").addEventListener("click",()=>{if(running){advance(performance.now());stop();draw();return}if(t>=end(p)-1e-9)t=0;last=performance.now();running=true;$("play").textContent="Pause";draw()});
+$("rewind").addEventListener("click",()=>{stop();t=0;draw()});
+$("reset").addEventListener("click",()=>{stop();p=defaults();t=0;vis={s1:true,s2:true,s:true,point:true};$("status").textContent="";syncAll();draw()});
+$("time").addEventListener("input",e=>{stop();t=clamp(Number(e.target.value),0,end(p));draw()});
+Object.keys(vis).forEach(k=>$(ids[k]).addEventListener("change",()=>{vis[k]=$(ids[k]).checked;draw()}));
+$("plot").addEventListener("click",e=>{if(!plotGeom)return;const {left,w}=plotGeom,r=$("plot").getBoundingClientRect(),x=e.clientX-r.left;if(x>=left&&x<=left+w){change("xp",snap("xp",L*(x-left)/w));$("status").textContent=""}});
+$("plot").addEventListener("keydown",e=>{if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();change("xp",snap("xp",p.xp+(e.key==="ArrowRight"?.1:-.1)))}});
+const mi=v=>`<tspan font-style="italic">${v}</tspan>`,sub=v=>`<tspan font-size="9" baseline-shift="sub">${v}</tspan>`;
+function label(x,y,v,opts="",color=ink){return `<text x="${x}" y="${y}" fill="${color}" font-size="12" ${opts}>${v}</text>`}
+function line(x1,y1,x2,y2,c=grid,w=1,dash=""){return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" ${dash?`stroke-dasharray="${dash}"`:""}/>`}
+function dot(x,y,c,k){return `<circle cx="${x}" cy="${y}" r="4" fill="${c}" data-point="${k}"/>`}
+function ticks(lo,hi,n){const target=(hi-lo)/Math.max(2,n),b=10**Math.floor(Math.log10(target));const step=([1,2,2.5,5,10].find(v=>v*b>=target-1e-12)||10)*b;let a=[];for(let i=Math.ceil(lo/step-1e-9);i<=Math.floor(hi/step+1e-9);i++)a.push(Number((i*step).toPrecision(12)));return a}
+function pathFor(data,key,X,Y){let d="",lastZero=false;for(let i=0;i<data.length;i++){const val=data[i][key],zero=val===0;if(zero&&lastZero&&i<data.length-1&&data[i+1][key]===0)continue;d+=(d?"L":"M")+X(i*L/(data.length-1)).toFixed(2)+","+Y(val).toFixed(2);lastZero=zero}return d}
+function draw(){const svg=$("plot"),r=svg.getBoundingClientRect(),W=Math.max(200,r.width),H=Math.max(180,r.height),left=60,right=20,top=16,bottom=H-35,w=W-left-right,h=bottom-top,A=Math.max(1,p.A1+p.A2)*1.25,X=x=>left+x/L*w,Y=y=>bottom-(y+A)/(2*A)*h;plotGeom={left,w};svg.setAttribute("viewBox",`0 0 ${W} ${H}`);let o="";
+ const step=W<510?4:2;
+ for(let x=0;x<=L;x+=step){const u=X(x);o+=line(u,top,u,bottom)+label(u,bottom+15,fmt(x,2,true),'text-anchor="middle" class="tick"')}
+ for(const y of ticks(-A,A,Math.min(8,Math.floor(h/32)))){const v=Y(y);o+=line(left,v,W-right,v)+label(left-6,v+4,fmt(y,2,true),'text-anchor="end" class="tick"')}
+ o+=line(left,Y(0),W-right,Y(0),grey,.9)+line(left,top,left,bottom,ink)+line(left,bottom,W-right,bottom,ink)+label(left+w/2,H-6,"Ort "+mi("x")+" / m",'text-anchor="middle" class="axis-label"')+label(15,top+h/2,"Auslenkung "+mi("s")+" / cm",`text-anchor="middle" transform="rotate(-90 15 ${top+h/2})" class="axis-label"`);
+ const data=Array.from({length:2401},(_,i)=>model(p,i*L/2400,t));const local=model(p,p.xp,t);
+ for(const k of ["s","s1","s2"]){if(vis[k])o+=`<path data-curve="${k}" d="${pathFor(data,k,X,Y)}" fill="none" stroke="${cols[k]}" stroke-width="${k==="s"?3:1.8}" stroke-linejoin="round" stroke-linecap="round" ${k==="s"?'':`stroke-dasharray="6 4" stroke-dashoffset="${k==="s2"?5:0}"`}/>`}
+ if(vis.point){o+=line(X(p.xp),top,X(p.xp),bottom,purple,1.5,"2 4")+label(X(p.xp),top-4,mi("x")+sub("P"),`text-anchor="${p.xp<.6?"start":p.xp>19.4?"end":"middle"}"`,purple);for(const k of ["s1","s2","s"])if(vis[k])o+=dot(X(p.xp),Y(local[k]),cols[k],k)}
+ svg.innerHTML=o;
+ $("message").textContent=encounter(p,t)+"  |  Keine Reflexion an den Bildrändern.";
+ const read=(k,index)=>"<span><i>"+k+"</i>"+(index?"<sub>"+index+"</sub>":"")+" = "+fmt(local[k+index])+(k==="s"?" cm":" cm/s")+"</span>";
+ if(vis.point){$("readS").innerHTML="<span>Messort <i>x</i><sub>P</sub> = "+fmt(p.xp,1)+" m</span>"+read("s","1")+read("s","2")+read("s","");$("readV").innerHTML="<span>Schnellen am Messort:</span>"+read("v","1")+read("v","2")+read("v","")}else{$("readS").textContent="Beobachtungspunkt ausgeblendet. Durch Klick ins Diagramm lässt sich der Messort verschieben.";$("readV").textContent=""}
+ $("time").value=String(t);$("timeRead").innerHTML="<i>t</i> = "+fmt(t,2)+" s";
+}
+function loop(ms){if(running){advance(ms);draw()}requestAnimationFrame(loop)}
+let pending=false;const ro=new ResizeObserver(()=>{if(!pending){pending=true;requestAnimationFrame(()=>{pending=false;draw()})}});ro.observe($("plot"));
+syncAll();draw();requestAnimationFrame(loop);
+</script>
+</body></html>

@@ -1,0 +1,70 @@
+OK Offline-Start, fünf Grafiken, 183 longitudinale Teilchen 
+OK Defaultparameter und Beginn 
+OK Anfang nur Zeitpunkte statt Zukunftskurven 
+OK Modusabhängige Steuerung 
+OK Dezimalkomma und kursiver Wert 
+OK Python-Parität: 5677 Fälle / 12 skalare Größen und beide Knotenmengen max. absolute Abweichung 3.55e-15
+OK Anfangswelle: Druck/Schnelle gleichphasig 
+OK Direkte Eingabe L 
+OK Direkte Eingabe c 
+OK Direkte Eingabe f 
+OK Direkte Eingabe A 
+OK Direkte Eingabe probe 
+OK Direkte Eingabe speed 
+OK Ungültig verworfen L 
+OK Ungültig verworfen f 
+OK Ungültig verworfen A 
+OK Regler synchronisiert L 
+OK Regler synchronisiert c 
+OK Regler synchronisiert f 
+OK Regler synchronisiert A 
+OK Regler synchronisiert probe 
+OK Regler synchronisiert speed 
+OK Tastaturschritt Frequenz 
+OK Messortänderung bewahrt Zeit und zeigt neue Probe 
+OK Fortschreitender Kurvenaufbau mit Ende am aktuellen Zeitpunkt 
+OK Teilchen bewegen sich ausschließlich längs ohne Kreuzung 
+OK Luftsäulenmodus: Mode statt Frequenz, Zeit null 
+OK Skriptbeispiel ohne Endkorrektur 
+OK Skriptbeispiel mit Endkorrektur und zwei virtuellen Enden 
+OK Mode 2: doppelte Eigenfrequenz 
+OK Nur ganzzahlige Mode 
+OK Mode-Regler 
+OK Randbedingung Rohrform 0 
+OK Rohrende visuell 0 
+OK Randbedingung Rohrform 1 
+OK Rohrende visuell 1 
+OK Randbedingung Rohrform 2 
+OK Rohrende visuell 2 
+OK Randbedingung Rohrform 3 
+OK Rohrende visuell 3 
+OK Knoten unabhängig ausblendbar 
+OK Hüllen unabhängig ausblendbar 
+OK Reset auf alle Startwerte 
+OK Realer Start und Pause 
+OK Pause hält Zeit 
+OK Fortsetzen 
+OK Tempoänderung bewahrt Laufzustand 
+OK Anfang 
+OK Automatisches Ende nach 3 Perioden 
+OK Neustart nach Ende 
+OK Nullamplitude ohne Auslenkung, Druck und Schnelle 
+OK 1920x1080_DPR1 vollständige sichtbare Grafik {'page': [1920, 1920, 1080, 1080], 'body': 1067, 'svgs': [{'w': 1234, 'h': 224, 'overflow': []}, {'w': 602, 'h': 306, 'overflow': []}, {'w': 602, 'h': 306, 'overflow': []}, {'w': 602, 'h': 306, 'overflow': []}, {'w': 602, 'h': 306, 'overflow': []}]}
+OK 1920x1080_DPR1 12 Randparameterfälle ohne Abschneiden []
+OK 1366x768_DPR1 vollständige sichtbare Grafik {'page': [1366, 1366, 768, 768], 'body': 757.734375, 'svgs': [{'w': 932, 'h': 148, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}]}
+OK 1366x768_DPR1 12 Randparameterfälle ohne Abschneiden []
+OK 1366x768_DPR1_25 vollständige sichtbare Grafik {'page': [1366, 1366, 768, 768], 'body': 758.15625, 'svgs': [{'w': 932, 'h': 148, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}]}
+OK 1366x768_DPR1_25 12 Randparameterfälle ohne Abschneiden []
+OK 1366x768_DPR1_5 vollständige sichtbare Grafik {'page': [1366, 1366, 768, 768], 'body': 758.15625, 'svgs': [{'w': 932, 'h': 148, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}]}
+OK 1366x768_DPR1_5 12 Randparameterfälle ohne Abschneiden []
+OK 1366x768_DPR2 vollständige sichtbare Grafik {'page': [1366, 1366, 768, 768], 'body': 758.15625, 'svgs': [{'w': 932, 'h': 148, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}]}
+OK 1366x768_DPR2 12 Randparameterfälle ohne Abschneiden []
+OK 1000x690_DPR1 vollständige sichtbare Grafik {'page': [1000, 1000, 690, 690], 'body': 673.6875, 'svgs': [{'w': 652, 'h': 130, 'overflow': []}, {'w': 314, 'h': 185, 'overflow': []}, {'w': 314, 'h': 185, 'overflow': []}, {'w': 314, 'h': 185, 'overflow': []}, {'w': 314, 'h': 185, 'overflow': []}]}
+OK 1000x690_DPR1 12 Randparameterfälle ohne Abschneiden []
+OK 1000x690_DPR1_25 vollständige sichtbare Grafik {'page': [1000, 1000, 690, 690], 'body': 674.109375, 'svgs': [{'w': 652, 'h': 130, 'overflow': []}, {'w': 314, 'h': 185, 'overflow': []}, {'w': 314, 'h': 185, 'overflow': []}, {'w': 314, 'h': 185, 'overflow': []}, {'w': 314, 'h': 185, 'overflow': []}]}
+OK 1000x690_DPR1_25 12 Randparameterfälle ohne Abschneiden []
+OK 390x844_DPR2 vollständige sichtbare Grafik {'page': [390, 390, 2052, 844], 'body': 2044.15625, 'svgs': [{'w': 360, 'h': 144, 'overflow': []}, {'w': 360, 'h': 201, 'overflow': []}, {'w': 360, 'h': 201, 'overflow': []}, {'w': 360, 'h': 201, 'overflow': []}, {'w': 360, 'h': 201, 'overflow': []}]}
+OK 390x844_DPR2 12 Randparameterfälle ohne Abschneiden []
+OK Keine externen Ressourcenabrufe ['file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/08/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/08/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/08/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/08/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/08/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/08/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/08/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/08/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/08/html/simulation.html']
+OK Keine JS-Fehler, Konsolenwarnungen/-fehler ([], [])
+FINAL 69 / 69

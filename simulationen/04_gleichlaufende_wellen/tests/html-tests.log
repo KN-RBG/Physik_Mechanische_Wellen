@@ -1,0 +1,51 @@
+OK Tatsächliche standalone-Datei offline 
+OK 72 Python-Vergleichsfälle, je 37 Orte × 3 Wellen 5.129230373768223e-14
+OK 72 Zeigerpaarvergleiche 2.1538326677728037e-14
+OK 9.216 Audiosamples gegen Python-Callback 9.159431269001317e-10
+OK Loslassen 0.25 → 0.25 
+OK Loslassen 0.47 → 0.5 
+OK Loslassen 0.53 → 0.5 
+OK Loslassen 0.97 → 1 
+OK Loslassen 1.03 → 1 
+OK Loslassen 1.27 → 1.27 
+OK Loslassen 1.5 → 1.5 
+OK Loslassen 2.47 → 2.5 
+OK Loslassen 2.97 → 3 
+OK Loslassen 3 → 3 
+OK Direkteingabe listener 
+OK Direkteingabe distance 
+OK Direkteingabe amp1 
+OK Direkteingabe amp2 
+OK Direkteingabe freq1 
+OK Direkteingabe freq2 
+OK Direkteingabe volume 
+OK Ungültig abc 
+OK Ungültig NaN 
+OK Ungültig  
+OK Ungültig 4 
+OK Ungültig -1 
+OK Tastatur frei ohne Einrasten 
+OK Reset alle Parameter 
+OK Kurvenpaar unabhängig ausblendbar 
+OK Interferenzhülle 0 2
+OK Interferenzhülle 0.25 1.4142135623730963
+OK Interferenzhülle 0.5 3.675011683856866e-15
+OK Interferenzhülle 0.75 1.4142135623730963
+OK Interferenzhülle 1 2
+OK Interferenzhülle 1.5 7.472321372770097e-15
+OK Interferenzhülle 2 2
+OK Interferenzhülle 2.5 5.717648576819556e-15
+OK Interferenzhülle 3 2
+OK Zeiger CCW 
+OK Schwebung Δf=.1 Hz 
+OK Animation startet und pausiert 
+OK WebAudio aktiviert Ton: an (400-Hz-Träger am Hörpunkt)
+OK Layout 1366×768 DPR1 {'sw': 1366, 'sh': 768, 'back': 1080, 'ph': 420}
+OK Layout 1920×1080 DPR1 {'sw': 1920, 'sh': 1080, 'back': 1080, 'ph': 420}
+OK Layout 1000×660 DPR1.25 {'sw': 1000, 'sh': 660, 'back': 1350, 'ph': 525}
+OK Layout 1366×768 DPR1.5 {'sw': 1366, 'sh': 768, 'back': 1620, 'ph': 630}
+OK Layout 1280×720 DPR2 {'sw': 1280, 'sh': 720, 'back': 2160, 'ph': 840}
+OK Layout 390×844 DPR2 {'sw': 390, 'sh': 1276, 'back': 2160, 'ph': 840}
+OK Keine externen Ressourcen []
+OK Keine unbehandelten JS-Fehler []
+FINAL 50 / 50

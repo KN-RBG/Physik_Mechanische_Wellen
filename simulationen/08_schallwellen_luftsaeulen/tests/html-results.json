@@ -1,0 +1,347 @@
+[
+  {
+    "name": "Offline-Start, fünf Grafiken, 183 longitudinale Teilchen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Defaultparameter und Beginn",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Anfang nur Zeitpunkte statt Zukunftskurven",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Modusabhängige Steuerung",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Dezimalkomma und kursiver Wert",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Python-Parität: 5677 Fälle / 12 skalare Größen und beide Knotenmengen",
+    "passed": true,
+    "detail": "max. absolute Abweichung 3.55e-15"
+  },
+  {
+    "name": "Anfangswelle: Druck/Schnelle gleichphasig",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Direkte Eingabe L",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Direkte Eingabe c",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Direkte Eingabe f",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Direkte Eingabe A",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Direkte Eingabe probe",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Direkte Eingabe speed",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Ungültig verworfen L",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Ungültig verworfen f",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Ungültig verworfen A",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchronisiert L",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchronisiert c",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchronisiert f",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchronisiert A",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchronisiert probe",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Regler synchronisiert speed",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Tastaturschritt Frequenz",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Messortänderung bewahrt Zeit und zeigt neue Probe",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Fortschreitender Kurvenaufbau mit Ende am aktuellen Zeitpunkt",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Teilchen bewegen sich ausschließlich längs ohne Kreuzung",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Luftsäulenmodus: Mode statt Frequenz, Zeit null",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Skriptbeispiel ohne Endkorrektur",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Skriptbeispiel mit Endkorrektur und zwei virtuellen Enden",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Mode 2: doppelte Eigenfrequenz",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Nur ganzzahlige Mode",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Mode-Regler",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Randbedingung Rohrform 0",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Rohrende visuell 0",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Randbedingung Rohrform 1",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Rohrende visuell 1",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Randbedingung Rohrform 2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Rohrende visuell 2",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Randbedingung Rohrform 3",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Rohrende visuell 3",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Knoten unabhängig ausblendbar",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Hüllen unabhängig ausblendbar",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Reset auf alle Startwerte",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Realer Start und Pause",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Pause hält Zeit",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Fortsetzen",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Tempoänderung bewahrt Laufzustand",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Anfang",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Automatisches Ende nach 3 Perioden",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Neustart nach Ende",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "Nullamplitude ohne Auslenkung, Druck und Schnelle",
+    "passed": true,
+    "detail": ""
+  },
+  {
+    "name": "1920x1080_DPR1 vollständige sichtbare Grafik",
+    "passed": true,
+    "detail": "{'page': [1920, 1920, 1080, 1080], 'body': 1067, 'svgs': [{'w': 1234, 'h': 224, 'overflow': []}, {'w': 602, 'h': 306, 'overflow': []}, {'w': 602, 'h': 306, 'overflow': []}, {'w': 602, 'h': 306, 'overflow': []}, {'w': 602, 'h': 306, 'overflow': []}]}"
+  },
+  {
+    "name": "1920x1080_DPR1 12 Randparameterfälle ohne Abschneiden",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "1366x768_DPR1 vollständige sichtbare Grafik",
+    "passed": true,
+    "detail": "{'page': [1366, 1366, 768, 768], 'body': 757.734375, 'svgs': [{'w': 932, 'h': 148, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}]}"
+  },
+  {
+    "name": "1366x768_DPR1 12 Randparameterfälle ohne Abschneiden",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "1366x768_DPR1_25 vollständige sichtbare Grafik",
+    "passed": true,
+    "detail": "{'page': [1366, 1366, 768, 768], 'body': 758.15625, 'svgs': [{'w': 932, 'h': 148, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}]}"
+  },
+  {
+    "name": "1366x768_DPR1_25 12 Randparameterfälle ohne Abschneiden",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "1366x768_DPR1_5 vollständige sichtbare Grafik",
+    "passed": true,
+    "detail": "{'page': [1366, 1366, 768, 768], 'body': 758.15625, 'svgs': [{'w': 932, 'h': 148, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}]}"
+  },
+  {
+    "name": "1366x768_DPR1_5 12 Randparameterfälle ohne Abschneiden",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "1366x768_DPR2 vollständige sichtbare Grafik",
+    "passed": true,
+    "detail": "{'page': [1366, 1366, 768, 768], 'body': 758.15625, 'svgs': [{'w': 932, 'h': 148, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}, {'w': 454, 'h': 210, 'overflow': []}]}"
+  },
+  {
+    "name": "1366x768_DPR2 12 Randparameterfälle ohne Abschneiden",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "1000x690_DPR1 vollständige sichtbare Grafik",
+    "passed": true,
+    "detail": "{'page': [1000, 1000, 690, 690], 'body': 673.6875, 'svgs': [{'w': 652, 'h': 130, 'overflow': []}, {'w': 314, 'h': 185, 'overflow': []}, {'w': 314, 'h': 185, 'overflow': []}, {'w': 314, 'h': 185, 'overflow': []}, {'w': 314, 'h': 185, 'overflow': []}]}"
+  },
+  {
+    "name": "1000x690_DPR1 12 Randparameterfälle ohne Abschneiden",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "1000x690_DPR1_25 vollständige sichtbare Grafik",
+    "passed": true,
+    "detail": "{'page': [1000, 1000, 690, 690], 'body': 674.109375, 'svgs': [{'w': 652, 'h': 130, 'overflow': []}, {'w': 314, 'h': 185, 'overflow': []}, {'w': 314, 'h': 185, 'overflow': []}, {'w': 314, 'h': 185, 'overflow': []}, {'w': 314, 'h': 185, 'overflow': []}]}"
+  },
+  {
+    "name": "1000x690_DPR1_25 12 Randparameterfälle ohne Abschneiden",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "390x844_DPR2 vollständige sichtbare Grafik",
+    "passed": true,
+    "detail": "{'page': [390, 390, 2052, 844], 'body': 2044.15625, 'svgs': [{'w': 360, 'h': 144, 'overflow': []}, {'w': 360, 'h': 201, 'overflow': []}, {'w': 360, 'h': 201, 'overflow': []}, {'w': 360, 'h': 201, 'overflow': []}, {'w': 360, 'h': 201, 'overflow': []}]}"
+  },
+  {
+    "name": "390x844_DPR2 12 Randparameterfälle ohne Abschneiden",
+    "passed": true,
+    "detail": "[]"
+  },
+  {
+    "name": "Keine externen Ressourcenabrufe",
+    "passed": true,
+    "detail": "['file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/08/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/08/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/08/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/08/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/08/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/08/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/08/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/08/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/08/html/simulation.html']"
+  },
+  {
+    "name": "Keine JS-Fehler, Konsolenwarnungen/-fehler",
+    "passed": true,
+    "detail": "([], [])"
+  }
+]
