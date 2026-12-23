@@ -1,0 +1,433 @@
+{
+  "passed": 83,
+  "total": 83,
+  "parameter_cases": 1205,
+  "numeric_states": 6025,
+  "arrival_comparisons": 100378,
+  "max_errors": {
+    "arrival_s": 0.0,
+    "retarded_s": 0.0,
+    "instantaneous_Hz": 0.0,
+    "front_m": 0.0,
+    "cone_m": 0.0
+  },
+  "sha256_html": "15586ce43de77f2761156ccc8dcb5aefcf3e5261c11b5c8c8f1415531a0dea1f",
+  "sha256_python": "359ceb660f2d8d48b5baac4f9b3a1c875c84455f67145529a577b729b2d5df1e",
+  "results": [
+    {
+      "name": "Freigegebene Python-Quelle bytegleich",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Offline-Start, zwei SVGs und Startobjekte",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Defaultparameter, Zeitfenster und Checkboxen",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Keine vorweggenommene Ankunft",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Python-Parität end",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Python-Parität fronts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Python-Parität arrivals",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Python-Parität retarded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Python-Parität freq",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Python-Parität measured",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Python-Parität cone",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Python-Parität lambda",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unabhängige kollineare Quellfrequenz rechts/links",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unabhängiger Empfänger-Fall",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unabhängige stationäre 3–4–5-Laufzeit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unabhängiger Mach-Kegel, sin μ und Tangentialorthogonalität",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Zahleingabe c",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Zahleingabe f",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Zahleingabe vQ",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Zahleingabe speed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Regler synchron c",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Regler synchron f",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Regler synchron vQ",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Regler synchron speed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Ungültig abgefangen c",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Ungültig abgefangen f",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Ungültig abgefangen vQ",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Ungültig abgefangen speed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Quelle Annäherung, tatsächliche Fronten und Messung",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Quelle Entfernung",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Ruhe gewählt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Empfänger-Modus, nur Empfängergeschwindigkeit aktiv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Empfänger bewegt, Wellenlängen unverändert",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Beide bewegt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Kollisionsgrenze",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Echter automatischer Stopp vor Begegnung",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Mach-Modus getrennt, kein Empfänger/keine Empfangsformel",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Ma 0,8 unterhalb Schallgeschwindigkeit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Ma 1 Frontenberührung",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Ma 1,4 Mach-Kegel und Winkel",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Mach-Richtung umgekehrt, abgeleitete Geschwindigkeit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Kreisfronten ausblendbar",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Wellenlängen ausblendbar",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Positionsdialog geöffnet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Vier Positionen tatsächlich übernommen",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Identische Positionen zurückgewiesen",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Echter Pointer-Drag Quelle",
+      "passed": true,
+      "detail": "{'c': 340, 'f': 440, 'vQ': 50, 'vB': -50, 'Ma': 1.4, 'mode': 0, 'direction': 1, 'xQ': -5, 'yQ': 1.2, 'xB': 2, 'yB': 3.5, 'duration': 0.08, 'speed': 1}"
+    },
+    {
+      "name": "Echter Pointer-Drag Empfänger",
+      "passed": true,
+      "detail": "{'c': 340, 'f': 440, 'vQ': 50, 'vB': -50, 'Ma': 1.4, 'mode': 0, 'direction': 1, 'xQ': -5, 'yQ': 1.2, 'xB': 1, 'yB': 2.1, 'duration': 0.08, 'speed': 1}"
+    },
+    {
+      "name": "Vorbeiflug-Vorwahl und 160 ms",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Vorbeiflug nähert sich, retardierte Richtung gezeichnet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Vorbeiflug nach Passage ohne Stopp, Empfangsfrequenz niedriger",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "320 ms auswählbar und neuer Versuch",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Mach-Quellenposition bleibt versetzt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Vollständiger Reset",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Reale Wiedergabe",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Tempoänderung ohne Reset",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Pause hält Zeit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Anfang behält Parameter",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1366×768, DPR 1.25: echter Pointer-Drag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1366×768, DPR 1.25: echter Pointer-Drag Empfänger",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1366×768, DPR 1.25: zwei gültige SVGs, 24 Redraws stabil",
+      "passed": true,
+      "detail": "{'scroll': 1366, 'w': 1366, 'h': 768, 'height': 768, 'svgs': [[932.140625, 354.65625, 414.390625, 1346.53125, 932.140625, 354.65625], [932.140625, 186.125, 414.390625, 1346.53125, 932.140625, 186.125]]}"
+    },
+    {
+      "name": "1366×768, DPR 1.5: echter Pointer-Drag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1366×768, DPR 1.5: echter Pointer-Drag Empfänger",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1366×768, DPR 1.5: zwei gültige SVGs, 24 Redraws stabil",
+      "passed": true,
+      "detail": "{'scroll': 1366, 'w': 1366, 'h': 768, 'height': 768, 'svgs': [[932.140625, 354.65625, 414.390625, 1346.53125, 932.140625, 354.65625], [932.140625, 186.125, 414.390625, 1346.53125, 932.140625, 186.125]]}"
+    },
+    {
+      "name": "1366×768, DPR 2: echter Pointer-Drag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1366×768, DPR 2: echter Pointer-Drag Empfänger",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1366×768, DPR 2: zwei gültige SVGs, 24 Redraws stabil",
+      "passed": true,
+      "detail": "{'scroll': 1366, 'w': 1366, 'h': 768, 'height': 768, 'svgs': [[932.140625, 354.65625, 414.390625, 1346.53125, 932.140625, 354.65625], [932.140625, 186.125, 414.390625, 1346.53125, 932.140625, 186.125]]}"
+    },
+    {
+      "name": "1000×690, DPR 1.25: echter Pointer-Drag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1000×690, DPR 1.25: echter Pointer-Drag Empfänger",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1000×690, DPR 1.25: zwei gültige SVGs, 24 Redraws stabil",
+      "passed": true,
+      "detail": "{'scroll': 1000, 'w': 1000, 'h': 690, 'height': 690, 'svgs': [[646.734375, 307.0625, 334.78125, 981.515625, 646.734375, 307.0625], [646.734375, 161.46875, 334.78125, 981.515625, 646.734375, 161.46875]]}"
+    },
+    {
+      "name": "1920×1080, DPR 1.5: echter Pointer-Drag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1920×1080, DPR 1.5: echter Pointer-Drag Empfänger",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "1920×1080, DPR 1.5: zwei gültige SVGs, 24 Redraws stabil",
+      "passed": true,
+      "detail": "{'scroll': 1920, 'w': 1920, 'h': 1080, 'height': 1080, 'svgs': [[1233.703125, 534.328125, 604.296875, 1838, 1233.703125, 534.328125], [1233.703125, 280.625, 604.296875, 1838, 1233.703125, 280.625]]}"
+    },
+    {
+      "name": "390×844, DPR 2: echter Pointer-Drag",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "390×844, DPR 2: echter Pointer-Drag Empfänger",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "390×844, DPR 2: zwei gültige SVGs, 24 Redraws stabil",
+      "passed": true,
+      "detail": "{'scroll': 390, 'w': 390, 'h': 844, 'height': 1426, 'svgs': [[360.125, 245.453125, 14.9375, 375.0625, 360.125, 245.453125], [360.125, 219.875, 14.9375, 375.0625, 360.125, 219.875]]}"
+    },
+    {
+      "name": "Live-Resize 1000×690: SVG neu gezeichnet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Live-Resize 1920×1080: SVG neu gezeichnet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Live-Resize 1366×768: SVG neu gezeichnet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Keine externen Ressourcen im Offlinebetrieb",
+      "passed": true,
+      "detail": "['file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/09/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/09/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/09/html/simulation.html']"
+    },
+    {
+      "name": "Keine ungültigen SVG-Koordinaten",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Keine JavaScript-Fehler",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Keine Konsolenwarnung",
+      "passed": true,
+      "detail": "[]"
+    }
+  ]
+}

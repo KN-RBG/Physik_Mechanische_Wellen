@@ -1,0 +1,85 @@
+OK Freigegebene Python-Quelle bytegleich 
+OK Offline-Start, zwei SVGs und Startobjekte 
+OK Defaultparameter, Zeitfenster und Checkboxen 
+OK Keine vorweggenommene Ankunft 
+OK Python-Parität end 
+OK Python-Parität fronts 
+OK Python-Parität arrivals 
+OK Python-Parität retarded 
+OK Python-Parität freq 
+OK Python-Parität measured 
+OK Python-Parität cone 
+OK Python-Parität lambda 
+NUMERIC 1205 parameter cases, 6025 states, 100378 arrival comparisons; max arrival 0 s, retarded 0 s, freq 0 Hz, fronts 0 m, cone 0 m
+OK Unabhängige kollineare Quellfrequenz rechts/links 
+OK Unabhängiger Empfänger-Fall 
+OK Unabhängige stationäre 3–4–5-Laufzeit 
+OK Unabhängiger Mach-Kegel, sin μ und Tangentialorthogonalität 
+OK Zahleingabe c 
+OK Zahleingabe f 
+OK Zahleingabe vQ 
+OK Zahleingabe speed 
+OK Regler synchron c 
+OK Regler synchron f 
+OK Regler synchron vQ 
+OK Regler synchron speed 
+OK Ungültig abgefangen c 
+OK Ungültig abgefangen f 
+OK Ungültig abgefangen vQ 
+OK Ungültig abgefangen speed 
+OK Quelle Annäherung, tatsächliche Fronten und Messung 
+OK Quelle Entfernung 
+OK Ruhe gewählt 
+OK Empfänger-Modus, nur Empfängergeschwindigkeit aktiv 
+OK Empfänger bewegt, Wellenlängen unverändert 
+OK Beide bewegt 
+OK Kollisionsgrenze 
+OK Echter automatischer Stopp vor Begegnung 
+OK Mach-Modus getrennt, kein Empfänger/keine Empfangsformel 
+OK Ma 0,8 unterhalb Schallgeschwindigkeit 
+OK Ma 1 Frontenberührung 
+OK Ma 1,4 Mach-Kegel und Winkel 
+OK Mach-Richtung umgekehrt, abgeleitete Geschwindigkeit 
+OK Kreisfronten ausblendbar 
+OK Wellenlängen ausblendbar 
+OK Positionsdialog geöffnet 
+OK Vier Positionen tatsächlich übernommen 
+OK Identische Positionen zurückgewiesen 
+OK Echter Pointer-Drag Quelle {'c': 340, 'f': 440, 'vQ': 50, 'vB': -50, 'Ma': 1.4, 'mode': 0, 'direction': 1, 'xQ': -5, 'yQ': 1.2, 'xB': 2, 'yB': 3.5, 'duration': 0.08, 'speed': 1}
+OK Echter Pointer-Drag Empfänger {'c': 340, 'f': 440, 'vQ': 50, 'vB': -50, 'Ma': 1.4, 'mode': 0, 'direction': 1, 'xQ': -5, 'yQ': 1.2, 'xB': 1, 'yB': 2.1, 'duration': 0.08, 'speed': 1}
+OK Vorbeiflug-Vorwahl und 160 ms 
+OK Vorbeiflug nähert sich, retardierte Richtung gezeichnet 
+OK Vorbeiflug nach Passage ohne Stopp, Empfangsfrequenz niedriger 
+OK 320 ms auswählbar und neuer Versuch 
+OK Mach-Quellenposition bleibt versetzt 
+OK Vollständiger Reset 
+OK Reale Wiedergabe 
+OK Tempoänderung ohne Reset 
+OK Pause hält Zeit 
+OK Anfang behält Parameter 
+OK 1366×768, DPR 1.25: echter Pointer-Drag 
+OK 1366×768, DPR 1.25: echter Pointer-Drag Empfänger 
+OK 1366×768, DPR 1.25: zwei gültige SVGs, 24 Redraws stabil {'scroll': 1366, 'w': 1366, 'h': 768, 'height': 768, 'svgs': [[932.140625, 354.65625, 414.390625, 1346.53125, 932.140625, 354.65625], [932.140625, 186.125, 414.390625, 1346.53125, 932.140625, 186.125]]}
+OK 1366×768, DPR 1.5: echter Pointer-Drag 
+OK 1366×768, DPR 1.5: echter Pointer-Drag Empfänger 
+OK 1366×768, DPR 1.5: zwei gültige SVGs, 24 Redraws stabil {'scroll': 1366, 'w': 1366, 'h': 768, 'height': 768, 'svgs': [[932.140625, 354.65625, 414.390625, 1346.53125, 932.140625, 354.65625], [932.140625, 186.125, 414.390625, 1346.53125, 932.140625, 186.125]]}
+OK 1366×768, DPR 2: echter Pointer-Drag 
+OK 1366×768, DPR 2: echter Pointer-Drag Empfänger 
+OK 1366×768, DPR 2: zwei gültige SVGs, 24 Redraws stabil {'scroll': 1366, 'w': 1366, 'h': 768, 'height': 768, 'svgs': [[932.140625, 354.65625, 414.390625, 1346.53125, 932.140625, 354.65625], [932.140625, 186.125, 414.390625, 1346.53125, 932.140625, 186.125]]}
+OK 1000×690, DPR 1.25: echter Pointer-Drag 
+OK 1000×690, DPR 1.25: echter Pointer-Drag Empfänger 
+OK 1000×690, DPR 1.25: zwei gültige SVGs, 24 Redraws stabil {'scroll': 1000, 'w': 1000, 'h': 690, 'height': 690, 'svgs': [[646.734375, 307.0625, 334.78125, 981.515625, 646.734375, 307.0625], [646.734375, 161.46875, 334.78125, 981.515625, 646.734375, 161.46875]]}
+OK 1920×1080, DPR 1.5: echter Pointer-Drag 
+OK 1920×1080, DPR 1.5: echter Pointer-Drag Empfänger 
+OK 1920×1080, DPR 1.5: zwei gültige SVGs, 24 Redraws stabil {'scroll': 1920, 'w': 1920, 'h': 1080, 'height': 1080, 'svgs': [[1233.703125, 534.328125, 604.296875, 1838, 1233.703125, 534.328125], [1233.703125, 280.625, 604.296875, 1838, 1233.703125, 280.625]]}
+OK 390×844, DPR 2: echter Pointer-Drag 
+OK 390×844, DPR 2: echter Pointer-Drag Empfänger 
+OK 390×844, DPR 2: zwei gültige SVGs, 24 Redraws stabil {'scroll': 390, 'w': 390, 'h': 844, 'height': 1426, 'svgs': [[360.125, 245.453125, 14.9375, 375.0625, 360.125, 245.453125], [360.125, 219.875, 14.9375, 375.0625, 360.125, 219.875]]}
+OK Live-Resize 1000×690: SVG neu gezeichnet 
+OK Live-Resize 1920×1080: SVG neu gezeichnet 
+OK Live-Resize 1366×768: SVG neu gezeichnet 
+OK Keine externen Ressourcen im Offlinebetrieb ['file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/09/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/09/html/simulation.html', 'file:///workspace/scratch/e706dc0bfea3/kapitel-wellen/09/html/simulation.html']
+OK Keine ungültigen SVG-Koordinaten 
+OK Keine JavaScript-Fehler []
+OK Keine Konsolenwarnung []
+FINAL 83 / 83
