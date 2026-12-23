@@ -1,0 +1,187 @@
+[
+  {
+    "name": "Tk GUI gestartet",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeitfortschritt 25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vollständigkeitsbedingung 25",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeitfortschritt 50",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vollständigkeitsbedingung 50",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeitfortschritt 100",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vollständigkeitsbedingung 100",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Startform 1 Knoten bei t=12.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Startform 1 Bauchhülle 2 bei t=12.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Startform 1 Knoten bei t=12.7",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Startform 1 Bauchhülle 2 bei t=12.7",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Startform 1 Knoten bei t=13",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Startform 1 Bauchhülle 2 bei t=13",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Startform 1 Knoten bei t=14.1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Startform 1 Bauchhülle 2 bei t=14.1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Knoten verschoben durch Startform",
+    "passed": true,
+    "details": "[ 1.  3.  5.  7.  9. 11. 13. 15.]"
+  },
+  {
+    "name": "Startform -1 Knoten bei t=12.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Startform -1 Bauchhülle 2 bei t=12.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Startform -1 Knoten bei t=12.7",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Startform -1 Bauchhülle 2 bei t=12.7",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Startform -1 Knoten bei t=13",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Startform -1 Bauchhülle 2 bei t=13",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Startform -1 Knoten bei t=14.1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Startform -1 Bauchhülle 2 bei t=14.1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Knoten verschoben durch Startform",
+    "passed": true,
+    "details": "[ 0.  2.  4.  6.  8. 10. 12. 14. 16.]"
+  },
+  {
+    "name": "Ort direkt eingebbar",
+    "passed": true,
+    "details": "5.5"
+  },
+  {
+    "name": "CCW 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vertikale Projektion 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "CCW -1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vertikale Projektion -1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Keine Knoten für Nicht-Eigenfall (2, 4, 0.32, -1)",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Keine Knoten für Nicht-Eigenfall (1, 5, 0.32, -1)",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Keine Knoten für Nicht-Eigenfall (1, 4, 0.33, -1)",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Keine Knoten für Nicht-Eigenfall (1, 4, 0.32, 1)",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Wiedergabe-Schalter im kompakten Fenster",
+    "passed": true,
+    "details": "28"
+  },
+  {
+    "name": "Rücksetzen Zeit",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Keine Tk-Callbackfehler",
+    "passed": true,
+    "details": "[]"
+  }
+]

@@ -1,0 +1,16 @@
+test_asymmetric (__main__.ModelTests.test_asymmetric) ... ok
+test_compact_smooth (__main__.ModelTests.test_compact_smooth) ... ok
+test_constructive (__main__.ModelTests.test_constructive) ... ok
+test_destructive (__main__.ModelTests.test_destructive) ... ok
+test_initial (__main__.ModelTests.test_initial) ... ok
+test_limits (__main__.ModelTests.test_limits) ... ok
+test_no_reflection (__main__.ModelTests.test_no_reflection) ... ok
+test_superposition (__main__.ModelTests.test_superposition) ... ok
+test_translation (__main__.ModelTests.test_translation) ... ok
+test_velocity_derivative (__main__.ModelTests.test_velocity_derivative) ... ok
+test_zero_and_enounter (__main__.ModelTests.test_zero_and_enounter) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.038s
+
+OK

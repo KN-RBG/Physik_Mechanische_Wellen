@@ -1,0 +1,3 @@
+# MW06 – Prüfbericht
+
+107/107 numerische und tatsächliche GUI-Prüfgruppen bestanden. Sinuswelle, Einzel- und Doppelimpuls an beiden Endarten, fünf Zeiten vor/beim/nach Auftreffen; Vorzeichen im reflektierten Anteil, feste Randbedingung s=0 und freie Randbedingung s=2·s_ein am Ende (räumliche Ableitung null aus Spiegelung), Stetigkeit am Übergang von Blau zu Grün, kompakte Stütze, Signalvorzeichen, direkte Zahlenfelder und ungültige Zahlen, virtuelle Welle ausblendbar, ±T/8 und Reset. Linux-Tk-Anzeige; tatsächliche Screenshots bei 1280×720 und 1000×660. Windows-Praxistest offen. Kein Eingriff in produktive Dateien.

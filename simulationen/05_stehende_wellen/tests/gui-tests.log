@@ -1,0 +1,40 @@
+/workspace/scratch/e706dc0bfea3/kapitel-wellen/05/Ueberlagerung_Wellen.py:631: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  if not show_phasor:self.fig.tight_layout()
+OK Tk GUI gestartet 
+OK Zeitfortschritt 25 
+OK Vollständigkeitsbedingung 25 
+OK Zeitfortschritt 50 
+OK Vollständigkeitsbedingung 50 
+OK Zeitfortschritt 100 
+OK Vollständigkeitsbedingung 100 
+OK Startform 1 Knoten bei t=12.5 
+OK Startform 1 Bauchhülle 2 bei t=12.5 
+OK Startform 1 Knoten bei t=12.7 
+OK Startform 1 Bauchhülle 2 bei t=12.7 
+OK Startform 1 Knoten bei t=13 
+OK Startform 1 Bauchhülle 2 bei t=13 
+OK Startform 1 Knoten bei t=14.1 
+OK Startform 1 Bauchhülle 2 bei t=14.1 
+OK Knoten verschoben durch Startform [ 1.  3.  5.  7.  9. 11. 13. 15.]
+OK Startform -1 Knoten bei t=12.5 
+OK Startform -1 Bauchhülle 2 bei t=12.5 
+OK Startform -1 Knoten bei t=12.7 
+OK Startform -1 Bauchhülle 2 bei t=12.7 
+OK Startform -1 Knoten bei t=13 
+OK Startform -1 Bauchhülle 2 bei t=13 
+OK Startform -1 Knoten bei t=14.1 
+OK Startform -1 Bauchhülle 2 bei t=14.1 
+OK Knoten verschoben durch Startform [ 0.  2.  4.  6.  8. 10. 12. 14. 16.]
+OK Ort direkt eingebbar 5.5
+OK CCW 1 
+OK Vertikale Projektion 1 
+OK CCW -1 
+OK Vertikale Projektion -1 
+OK Keine Knoten für Nicht-Eigenfall (2, 4, 0.32, -1) 
+OK Keine Knoten für Nicht-Eigenfall (1, 5, 0.32, -1) 
+OK Keine Knoten für Nicht-Eigenfall (1, 4, 0.33, -1) 
+OK Keine Knoten für Nicht-Eigenfall (1, 4, 0.32, 1) 
+OK Wiedergabe-Schalter im kompakten Fenster 28
+OK Rücksetzen Zeit 
+OK Keine Tk-Callbackfehler []
+FINAL 37 / 37

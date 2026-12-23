@@ -1,0 +1,50 @@
+OK Start und Defaultwerte
+OK MathText-Labels und gemeinsame UI-Schrift
+OK Initiale Kurven
+OK Diagramm vollständig im Fenster: MW03_Start_1320x716.png
+OK Zahleingabe synchron: A1
+OK Zahleingabe synchron: b1
+OK Zahleingabe synchron: x1
+OK Zahleingabe synchron: A2
+OK Zahleingabe synchron: b2
+OK Zahleingabe synchron: x2
+OK Zahleingabe synchron: c
+OK Zahleingabe synchron: tempo
+OK Zahleingabe synchron: xp
+OK Schieberegler synchron: A1
+OK Schieberegler synchron: b1
+OK Schieberegler synchron: x1
+OK Schieberegler synchron: A2
+OK Schieberegler synchron: b2
+OK Schieberegler synchron: x2
+OK Schieberegler synchron: c
+OK Schieberegler synchron: tempo
+OK Schieberegler synchron: xp
+OK Ungültiger Wert bleibt unverändert
+OK NaN abgewiesen
+OK Start und echter Fortschritt
+OK Kurven folgen der aktuellen Zeit
+OK Pause hält Zeit
+OK Zeitregler und konstruktive Interferenz
+OK Lokale Auslenkung und Schnellenausgabe vorhanden
+OK Diagramm vollständig im Fenster: MW03_Konstruktiv_1320x716.png
+OK Unabhängige Sichtbarkeit s1
+OK Unabhängige Sichtbarkeit s2
+OK Unabhängige Sichtbarkeit s
+OK Beobachtungspunkt ausblendbar
+OK Messort verschoben, Phase unverändert
+OK Klick im Diagramm verschiebt Messort
+OK Tempoänderung lässt Phase unverändert
+OK Talwahl und Parameterwechsel starten bei null
+OK Destruktive Interferenz
+OK Diagramm vollständig im Fenster: MW03_Destruktiv_1320x716.png
+OK Nach Begegnung: Einzelprofile unverändert
+OK Diagramm vollständig im Fenster: MW03_Nach_Begegnung_1800x950.png
+OK Automatisches Ende ohne Reflexion
+OK Start am Ende beginnt erneut
+OK Anfang stoppt und setzt Zeit 0
+OK Reset vollständig
+OK Diagramm vollständig im Fenster: MW03_Kompakt_1000x645.png
+OK Kompakt: alle Eingabefelder und Schalter sichtbar
+OK Keine Callback-Ausnahmen
+FINAL 49 / 49

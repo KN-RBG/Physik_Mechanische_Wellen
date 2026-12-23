@@ -1,0 +1,537 @@
+[
+  {
+    "name": "TkAgg geöffnet",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle True: vor Reflexion keine reflektierte Welle",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle True 0.5: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle True 0.5: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle True 0.5: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle True 0.625: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle True 0.625: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle True 0.625: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle True 1: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle True 1: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle True 1: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle True 1.25: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle True 1.25: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle True 1.25: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle False: vor Reflexion keine reflektierte Welle",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle False 0.5: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle False 0.5: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle False 0.5: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle False 0.625: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle False 0.625: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle False 0.625: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle False 1: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle False 1: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle False 1: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle False 1.25: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle False 1.25: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Sinuswelle False 1.25: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls True: vor Reflexion keine reflektierte Welle",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls True 0.5: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls True 0.5: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls True 0.5: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls True 0.625: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls True 0.625: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls True 0.625: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls True 1: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls True 1: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls True 1: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls True 1.25: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls True 1.25: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls True 1.25: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls False: vor Reflexion keine reflektierte Welle",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls False 0.5: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls False 0.5: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls False 0.5: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls False 0.625: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls False 0.625: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls False 0.625: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls False 1: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls False 1: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls False 1: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls False 1.25: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls False 1.25: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls False 1.25: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Einzelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls True: vor Reflexion keine reflektierte Welle",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls True 0.5: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls True 0.5: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls True 0.5: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls True 0.625: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls True 0.625: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls True 0.625: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls True 1: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls True 1: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls True 1: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls True 1.25: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls True 1.25: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls True 1.25: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls False: vor Reflexion keine reflektierte Welle",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls False 0.5: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls False 0.5: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls False 0.5: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls False 0.625: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls False 0.625: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls False 0.625: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls False 1: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls False 1: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls False 1: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls False 1.25: reflektiert am Rand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls False 1.25: korrektes Randverhalten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls False 1.25: stetiger Übergang",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelimpuls: kompakte Stütze",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Minus Sinus/negativer Impuls",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Direkteingabe 0,625",
+    "passed": true,
+    "details": "0.625"
+  },
+  {
+    "name": "Direkteingabe 5,5",
+    "passed": true,
+    "details": "5.5"
+  },
+  {
+    "name": "Direkteingabe 2,2",
+    "passed": true,
+    "details": "2.2"
+  },
+  {
+    "name": "Ungültiger Wert abgewiesen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Virtuelle Welle ausblendbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "T/8-Schritt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zurücksetzen",
+    "passed": true,
+    "details": ""
+  }
+]

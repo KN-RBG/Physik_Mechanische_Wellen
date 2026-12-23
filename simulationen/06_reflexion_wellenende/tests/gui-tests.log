@@ -1,0 +1,108 @@
+OK TkAgg geöffnet 
+OK Sinuswelle True: vor Reflexion keine reflektierte Welle 
+OK Sinuswelle True 0.5: reflektiert am Rand 
+OK Sinuswelle True 0.5: korrektes Randverhalten 
+OK Sinuswelle True 0.5: stetiger Übergang 
+OK Sinuswelle True 0.625: reflektiert am Rand 
+OK Sinuswelle True 0.625: korrektes Randverhalten 
+OK Sinuswelle True 0.625: stetiger Übergang 
+OK Sinuswelle True 1: reflektiert am Rand 
+OK Sinuswelle True 1: korrektes Randverhalten 
+OK Sinuswelle True 1: stetiger Übergang 
+OK Sinuswelle True 1.25: reflektiert am Rand 
+OK Sinuswelle True 1.25: korrektes Randverhalten 
+OK Sinuswelle True 1.25: stetiger Übergang 
+OK Sinuswelle False: vor Reflexion keine reflektierte Welle 
+OK Sinuswelle False 0.5: reflektiert am Rand 
+OK Sinuswelle False 0.5: korrektes Randverhalten 
+OK Sinuswelle False 0.5: stetiger Übergang 
+OK Sinuswelle False 0.625: reflektiert am Rand 
+OK Sinuswelle False 0.625: korrektes Randverhalten 
+OK Sinuswelle False 0.625: stetiger Übergang 
+OK Sinuswelle False 1: reflektiert am Rand 
+OK Sinuswelle False 1: korrektes Randverhalten 
+OK Sinuswelle False 1: stetiger Übergang 
+OK Sinuswelle False 1.25: reflektiert am Rand 
+OK Sinuswelle False 1.25: korrektes Randverhalten 
+OK Sinuswelle False 1.25: stetiger Übergang 
+OK Einzelimpuls True: vor Reflexion keine reflektierte Welle 
+OK Einzelimpuls: kompakte Stütze 
+OK Einzelimpuls True 0.5: reflektiert am Rand 
+OK Einzelimpuls True 0.5: korrektes Randverhalten 
+OK Einzelimpuls True 0.5: stetiger Übergang 
+OK Einzelimpuls: kompakte Stütze 
+OK Einzelimpuls True 0.625: reflektiert am Rand 
+OK Einzelimpuls True 0.625: korrektes Randverhalten 
+OK Einzelimpuls True 0.625: stetiger Übergang 
+OK Einzelimpuls: kompakte Stütze 
+OK Einzelimpuls True 1: reflektiert am Rand 
+OK Einzelimpuls True 1: korrektes Randverhalten 
+OK Einzelimpuls True 1: stetiger Übergang 
+OK Einzelimpuls: kompakte Stütze 
+OK Einzelimpuls True 1.25: reflektiert am Rand 
+OK Einzelimpuls True 1.25: korrektes Randverhalten 
+OK Einzelimpuls True 1.25: stetiger Übergang 
+OK Einzelimpuls: kompakte Stütze 
+OK Einzelimpuls False: vor Reflexion keine reflektierte Welle 
+OK Einzelimpuls: kompakte Stütze 
+OK Einzelimpuls False 0.5: reflektiert am Rand 
+OK Einzelimpuls False 0.5: korrektes Randverhalten 
+OK Einzelimpuls False 0.5: stetiger Übergang 
+OK Einzelimpuls: kompakte Stütze 
+OK Einzelimpuls False 0.625: reflektiert am Rand 
+OK Einzelimpuls False 0.625: korrektes Randverhalten 
+OK Einzelimpuls False 0.625: stetiger Übergang 
+OK Einzelimpuls: kompakte Stütze 
+OK Einzelimpuls False 1: reflektiert am Rand 
+OK Einzelimpuls False 1: korrektes Randverhalten 
+OK Einzelimpuls False 1: stetiger Übergang 
+OK Einzelimpuls: kompakte Stütze 
+OK Einzelimpuls False 1.25: reflektiert am Rand 
+OK Einzelimpuls False 1.25: korrektes Randverhalten 
+OK Einzelimpuls False 1.25: stetiger Übergang 
+OK Einzelimpuls: kompakte Stütze 
+OK Doppelimpuls True: vor Reflexion keine reflektierte Welle 
+OK Doppelimpuls: kompakte Stütze 
+OK Doppelimpuls True 0.5: reflektiert am Rand 
+OK Doppelimpuls True 0.5: korrektes Randverhalten 
+OK Doppelimpuls True 0.5: stetiger Übergang 
+OK Doppelimpuls: kompakte Stütze 
+OK Doppelimpuls True 0.625: reflektiert am Rand 
+OK Doppelimpuls True 0.625: korrektes Randverhalten 
+OK Doppelimpuls True 0.625: stetiger Übergang 
+OK Doppelimpuls: kompakte Stütze 
+OK Doppelimpuls True 1: reflektiert am Rand 
+OK Doppelimpuls True 1: korrektes Randverhalten 
+OK Doppelimpuls True 1: stetiger Übergang 
+OK Doppelimpuls: kompakte Stütze 
+OK Doppelimpuls True 1.25: reflektiert am Rand 
+OK Doppelimpuls True 1.25: korrektes Randverhalten 
+OK Doppelimpuls True 1.25: stetiger Übergang 
+OK Doppelimpuls: kompakte Stütze 
+OK Doppelimpuls False: vor Reflexion keine reflektierte Welle 
+OK Doppelimpuls: kompakte Stütze 
+OK Doppelimpuls False 0.5: reflektiert am Rand 
+OK Doppelimpuls False 0.5: korrektes Randverhalten 
+OK Doppelimpuls False 0.5: stetiger Übergang 
+OK Doppelimpuls: kompakte Stütze 
+OK Doppelimpuls False 0.625: reflektiert am Rand 
+OK Doppelimpuls False 0.625: korrektes Randverhalten 
+OK Doppelimpuls False 0.625: stetiger Übergang 
+OK Doppelimpuls: kompakte Stütze 
+OK Doppelimpuls False 1: reflektiert am Rand 
+OK Doppelimpuls False 1: korrektes Randverhalten 
+OK Doppelimpuls False 1: stetiger Übergang 
+OK Doppelimpuls: kompakte Stütze 
+OK Doppelimpuls False 1.25: reflektiert am Rand 
+OK Doppelimpuls False 1.25: korrektes Randverhalten 
+OK Doppelimpuls False 1.25: stetiger Übergang 
+OK Doppelimpuls: kompakte Stütze 
+OK Minus Sinus/negativer Impuls 
+OK Direkteingabe 0,625 0.625
+OK Direkteingabe 5,5 5.5
+OK Direkteingabe 2,2 2.2
+OK Ungültiger Wert abgewiesen 
+OK Virtuelle Welle ausblendbar 
+OK T/8-Schritt 
+OK Zurücksetzen 
+FINAL 107 / 107
