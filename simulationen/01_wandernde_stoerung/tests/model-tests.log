@@ -1,0 +1,13 @@
+test_delay (__main__.Tests.test_delay) ... ok
+test_driver (__main__.Tests.test_driver) ... ok
+test_energy (__main__.Tests.test_energy) ... ok
+test_history (__main__.Tests.test_history) ... ok
+test_initial (__main__.Tests.test_initial) ... ok
+test_invalid (__main__.Tests.test_invalid) ... ok
+test_modes (__main__.Tests.test_modes) ... ok
+test_ranges (__main__.Tests.test_ranges) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 3.343s
+
+OK

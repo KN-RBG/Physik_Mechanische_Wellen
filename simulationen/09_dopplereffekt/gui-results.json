@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Tk-Start, alle Startparameter und Ruhe des Empfängers",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Am Anfang nur erste Emission, keine angekommenen Fronten",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zahleingabe c",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zahleingabe f",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zahleingabe vQ",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Ungültiger Wert abgelehnt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "NaN abgelehnt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Negativer Quellenregler synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Quelle Annäherung",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Quelle Entfernung",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Ruhe",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Exakt progressive Kreise und Ankunftszahl",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Messfrequenz stimmt mit Formel",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Kreisfronten ausblendbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Wellenlängenmarkierungen ausblendbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Bewegter Empfänger, Quelle gesperrt und ruht",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Empfänger negativer Wert",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Empfänger Entfernung",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Beide bewegt, beide Felder aktiv",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Grenzfall Begegnung: geplantes Ende vor Zusammentreffen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Automatisches Ende vor Begegnung",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Getrennter Mach-Modus: Empfangsformel entfällt, Geschwindigkeit abgeleitet",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Mach 0,8: Unterschall ohne Kegel",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Mach 1: Fronten berühren sich, kein Kegel",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Mach 1,4: zwei echte Tangentialsegmente",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Mach-Richtung umkehrbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Machzahlregler synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Machzahl direkt",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vollständiger Reset",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Tempo und Start/Pause fortschreitend",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Pause hält Zeit",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Anfang setzt Zeit zurück",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Alle Hauptbedienelemente in 1000×690 sichtbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Alle Hauptbedienelemente in 1880×1020 sichtbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Keine Tk-Callback-Ausnahme",
+    "passed": true,
+    "details": "[]"
+  }
+]

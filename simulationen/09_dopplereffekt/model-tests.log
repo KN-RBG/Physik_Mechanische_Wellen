@@ -1,0 +1,16 @@
+test_both_same_velocity (__main__.ModelTests.test_both_same_velocity) ... ok
+test_crossing_prevention (__main__.ModelTests.test_crossing_prevention) ... ok
+test_exact_emission_geometry (__main__.ModelTests.test_exact_emission_geometry) ... ok
+test_exact_measured_arrivals (__main__.ModelTests.test_exact_measured_arrivals) ... ok
+test_invalid_params (__main__.ModelTests.test_invalid_params) ... ok
+test_lambda_from_front_geometry (__main__.ModelTests.test_lambda_from_front_geometry) ... ok
+test_mach_geometry (__main__.ModelTests.test_mach_geometry) ... ok
+test_moving_receiver (__main__.ModelTests.test_moving_receiver) ... ok
+test_moving_source (__main__.ModelTests.test_moving_source) ... ok
+test_sonic_front_touch (__main__.ModelTests.test_sonic_front_touch) ... ok
+test_stationary (__main__.ModelTests.test_stationary) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.054s
+
+OK

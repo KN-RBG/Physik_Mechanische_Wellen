@@ -1,0 +1,46 @@
+OK Tk-Start, alle Startparameter und Ruhe des Empfängers 
+OK Am Anfang nur erste Emission, keine angekommenen Fronten 
+SCREEN MW09_Start_1366x768.png 1326 722
+OK Zahleingabe c 
+OK Zahleingabe f 
+OK Zahleingabe vQ 
+OK Ungültiger Wert abgelehnt 
+OK NaN abgelehnt 
+OK Negativer Quellenregler synchron 
+OK Quelle Annäherung 
+OK Quelle Entfernung 
+OK Ruhe 
+OK Exakt progressive Kreise und Ankunftszahl 
+OK Messfrequenz stimmt mit Formel 
+SCREEN MW09_Quelle_Annaeherung_1366x768.png 1326 722
+OK Kreisfronten ausblendbar 
+OK Wellenlängenmarkierungen ausblendbar 
+SCREEN MW09_Quelle_Entfernung_1366x768.png 1326 722
+OK Bewegter Empfänger, Quelle gesperrt und ruht 
+OK Empfänger negativer Wert 
+SCREEN MW09_Empfaenger_Annaeherung_1366x768.png 1326 722
+OK Empfänger Entfernung 
+OK Beide bewegt, beide Felder aktiv 
+SCREEN MW09_Beide_Annaeherung_1366x768.png 1326 722
+OK Grenzfall Begegnung: geplantes Ende vor Zusammentreffen 
+OK Automatisches Ende vor Begegnung 
+OK Getrennter Mach-Modus: Empfangsformel entfällt, Geschwindigkeit abgeleitet 
+OK Mach 0,8: Unterschall ohne Kegel 
+OK Mach 1: Fronten berühren sich, kein Kegel 
+SCREEN MW09_Schallmauer_1366x768.png 1326 722
+OK Mach 1,4: zwei echte Tangentialsegmente 
+SCREEN MW09_Machkegel_1366x768.png 1326 722
+OK Mach-Richtung umkehrbar 
+OK Machzahlregler synchron 
+OK Machzahl direkt 
+SCREEN MW09_Machkegel_links_1366x768.png 1326 722
+OK Vollständiger Reset 
+OK Tempo und Start/Pause fortschreitend 
+OK Pause hält Zeit 
+OK Anfang setzt Zeit zurück 
+SCREEN MW09_Kompakt_1000x690.png 1000 690
+OK Alle Hauptbedienelemente in 1000×690 sichtbar 
+SCREEN MW09_Breit_1920x1080.png 1880 1020
+OK Alle Hauptbedienelemente in 1880×1020 sichtbar 
+OK Keine Tk-Callback-Ausnahme []
+FINAL 35 / 35
