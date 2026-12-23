@@ -11,4 +11,4 @@ Verbindliche Python-Referenz: SHA-256 `40cac7d08759cc283a4a1ee379227cfcdc2e61064
 
 Abweichungen: HTML mit Canvas statt Matplotlib und nativen Radiobuttons statt wechselseitigen Checkboxen. Die freigegebene Python-Zeitspanne 0–2 T bzw. T_ref ist maßgebend (frühere veröffentlichte HTML-Fassung: 0–2,5 T); keine Abweichung zum aktuellen Python-Modell. Schritte und Reset wie Python. Sinusform plus kompakter Einzel- und Doppelimpuls; Breite b und Bezugszeit statt Periodendauer im Impulsmodus, konsistente Signale, Blau/Grün stetig verbunden. Nicht geprüft: persönlicher Windows-/Edge-/Firefox-/Safari-Praxistest.
 
-Reproduktion: Python 3 mit NumPy, Matplotlib, Playwright und Chromium; `tests/test_html.py` ausführen. Die Datei selbst läuft direkt per Doppelklick. Keine Portal-/QR-/Veröffentlichungsänderung. Persönliche HTML-/Veröffentlichungsfreigabe ausstehend.
+Reproduktion: Python 3 mit NumPy, Matplotlib, Playwright und Chromium; `tests/test_html.py` ausführen. Die Datei selbst läuft direkt per Doppelklick. Die Testserie dokumentiert die Offline-Fassung. Persönliche HTML-/Veröffentlichungsfreigabe am 23.12.2026 erteilt.

@@ -1,6 +1,6 @@
 # HTML-Testbericht – MW03: Überlagerung gegenläufiger Einzelstörungen
 
-**Stand:** 23.12.2026. Python persönlich freigegeben. HTML entwickelt und getestet; persönliche HTML- und Veröffentlichungsfreigabe ausstehend.
+**Status:** Python und HTML persönlich freigegeben; offiziell veröffentlicht am 23.12.2026.
 
 ## Referenz und Umsetzung
 
@@ -28,7 +28,7 @@ Die freigegebene Python-Datei hat SHA-256 `9f0a147af30e4934fb6c1e69add43577ed1c8
 
 SVG und native Browserregler statt Matplotlib und Tkinter; im Browser adaptive Teilstrichabstände, navyfarbener Titelbereich und kompakte beziehungsweise vertikale Anordnung. Tastaturverschiebung des Messorts ergänzt, ohne die bestehende Funktion zu ändern. Keine festgestellten funktionalen Modellabweichungen. Die tatsächliche Bildwiederholrate kann je nach Gerät variieren, die analytische Simulationszeit bleibt unabhängig. Die physikalischen Grenzen der idealisierten Python-Version gelten weiterhin.
 
-Persönliche Windows-/Edge-/Chrome-Prüfung ausstehend. Die HTML-Testfassung ist nicht offiziell veröffentlicht; Portal und QR-Code werden erst nach ausdrücklicher Veröffentlichungsfreigabe ergänzt.
+Persönliche Veröffentlichungsfreigabe am 23.12.2026 erteilt. Offizielle Portalintegration separat.
 
 ## Nachvollziehbarkeit
 - `tests/test_html.py` – automatisiertes Prüfprogramm; Python, NumPy, Matplotlib, Pillow, Tkinter, Playwright und Chromium; bei Bedarf `CHROMIUM_PATH` auf installierten Chromium-Browser setzen. Ausführung: `python tests/test_html.py`.

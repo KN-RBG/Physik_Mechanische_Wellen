@@ -1,6 +1,6 @@
-# 09 – Akustischer Dopplereffekt (HTML-Testversion)
+# 09 – Akustischer Dopplereffekt (veröffentlicht)
 
-Einzelne, eigenständig ausführbare HTML-Datei `simulation.html`, Umsetzung der persönlich freigegebenen 2D-Python-Fassung. Datei direkt im Browser öffnen; kein Server, keine Internetverbindung, keine externen Bibliotheken nötig. Status: persönliche HTML-Prüfung ausstehend; keine offizielle Portal-Veröffentlichung.
+Einzelne, eigenständig ausführbare HTML-Datei `simulation.html`, Umsetzung der persönlich freigegebenen 2D-Python-Fassung. Datei direkt im Browser öffnen; kein Server, keine Internetverbindung, keine externen Bibliotheken nötig. Status: persönlich freigegeben und offiziell veröffentlicht am 23.12.2026.
 
 ## Bedienung
 
@@ -22,3 +22,9 @@ Das responsive SVG-Rendering zeichnet die Kreisfronten mit exakt gleichem x-/y-M
 ## Testbelege
 
 `test_html.py` führt die tatsächliche Offline-Datei in Chromium aus und vergleicht sie direkt mit der freigegebenen Python-Version. Benötigt NumPy, Matplotlib, Playwright und Chromium; CHROMIUM_PATH kann gesetzt werden. Für Repository-Layout nimmt das Programm `dopplereffekt.py` im übergeordneten Simulationsverzeichnis an; lokal wird alternativ `09_Akustischer_Dopplereffekt.py` geladen. Ergebnisse in `html-tests.log` und `html-results.json`; siehe `HTML_TESTBERICHT.md`.
+
+## Offizielle Veröffentlichung
+
+**Status:** Python und HTML persönlich freigegeben; offiziell veröffentlicht am 23.12.2026.
+
+[HTML starten](https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/09_dopplereffekt/simulation.html) · [Python herunterladen](https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/09_dopplereffekt/09_Akustischer_Dopplereffekt.py).

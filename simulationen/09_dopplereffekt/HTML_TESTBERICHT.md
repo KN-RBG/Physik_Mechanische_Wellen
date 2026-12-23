@@ -1,6 +1,6 @@
 # Testbericht – 09 Akustischer Dopplereffekt, frei positionierbare Quelle und Empfänger (HTML)
 
-23.12.2026 · HTML-Testversion zur persönlichen Freigabe
+**Status:** Python und HTML persönlich freigegeben; offiziell veröffentlicht am 23.12.2026.
 
 ## Grundlage und Umsetzung
 
@@ -22,10 +22,10 @@ Die HTML-Fassung beruht auf der persönlich freigegebenen 2D-Python-Datei (SHA-2
 
 Keine beabsichtigte Änderung an der Physik oder Bedienlogik. Rendering über responsives SVG statt Matplotlib, browsernativer Positionsdialog, visuelle Skalierung an die verfügbare Plotfläche angepasst und Pointer-Ereignisse für die Verschiebung. Zusätzlich werden die Anfangskoordinaten direkt unter den Steuerelementen ausgewiesen. Kleinere Geräte scrollen vertikal; die Anwendung ist für Unterrichts-PCs ausgelegt. Keine frei drehbaren Geschwindigkeitsvektoren, kein Wind, keine Beschleunigung, kein Audio und keine nichtlineare Stoßwellenphysik, wie bereits im freigegebenen Python-Prototyp.
 
-Vor dem abschließenden Durchlauf wurde die DPR-Prüfung um tatsächlichen Empfänger-Drag in jeder Auflösung und x-/y-Maßstabsgleichheit ergänzt. Der vollständige Test wurde danach wiederholt. Persönlicher Windows-Browser-Praxistest und Live-GitHub-Pages-Deployment stehen noch aus; keine offizielle Veröffentlichung vorgenommen.
+Vor dem abschließenden Durchlauf wurde die DPR-Prüfung um tatsächlichen Empfänger-Drag in jeder Auflösung und x-/y-Maßstabsgleichheit ergänzt. Der vollständige Test wurde danach wiederholt. Die persönliche HTML-/Veröffentlichungsfreigabe wurde am 23.12.2026 erteilt. Die Testserie dokumentiert ausschließlich die eigenen Offline-Prüfungen.
 
 SHA-256 der getesteten HTML-Datei: **15586ce43de77f2761156ccc8dcb5aefcf3e5261c11b5c8c8f1415531a0dea1f**.
 
 Reproduzierbares Testprogramm: test_html.py; Ausgaben: html-tests.log, html-results.json.
 
-**Empfohlener nächster Schritt:** Persönlicher Browser-Praxistest und ausdrückliche Veröffentlichungsfreigabe der HTML-Testversion.
+Persönliche Veröffentlichungsfreigabe am 23.12.2026 erteilt.

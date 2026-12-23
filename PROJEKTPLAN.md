@@ -18,7 +18,7 @@ Persönlich freigegeben am 23.12.2026. Grundlage: *Phy_Kurs_5std_G8 - 05_Mechani
 
 ## Abgrenzung zum Bestand
 
-- 04 bis 06 zunächst als Entwicklungskopien; produktive Versionen sowie ursprüngliche Repositories und QR-Ziele bleiben unverändert bis zur Veröffentlichungsfreigabe. 07 bleibt unverändert. Bei späterer Integration vorhandene Karten in die neue Unterrichtsreihenfolge einordnen, keine Dubletten oder verlorenen Links.
+- 04 bis 06 sind nach der persönlichen Veröffentlichungsfreigabe als aktualisierte Fassungen integriert. Die bisherigen Browser-Adressen und QR-Codes bleiben als Weiterleitungen erreichbar; frühere Python-Downloads sowie ursprüngliche Repositories bleiben unverändert. 07 bleibt unverändert. Alle neun Karten sind in Unterrichtsreihenfolge eingeordnet, ohne Dubletten oder verlorene Links.
 - Fourieranalyse und Fourier-Epizykel bleiben eigenständige vorhandene Vertiefungen im Kapitel mechanische Schwingungen. Der Mehrfachspalt ist ein separates Interferenzangebot. Keine Doppelentwicklung.
 - Bestandsprüfung vom 23.12.2026: 28/28 HTTPS, 6/6 QR-Ziele, 58/60 Live-Browserprüfungen; zwei Fehler an den Einrastgrenzen der gleichlaufenden Wellen, sonst keine gravierenden festgestellten Funktionsfehler. Reflexionsübergang und Eigenmoden bestätigt.
 
@@ -28,3 +28,7 @@ Persönlich freigegeben am 23.12.2026. Grundlage: *Phy_Kurs_5std_G8 - 05_Mechani
 2. Fachliche/numerische unabhängige Prüfungen sowie tatsächliche grafische Funktionsprüfungen, mehrere PC-Auflösungen, Anfangsbedingungen, Grenzfälle und Regressionen. Alle Ergebnisse dokumentieren.
 3. Nach persönlicher Python-Freigabe eigenständig HTML umsetzen und Browservergleich durchführen. Offizielle Portal-/QR-/Handbuchintegration erst nach persönlicher Veröffentlichungsfreigabe.
 4. Deutsches UI, Dezimalkomma, kursiv gesetzte Größen, aufrechte Einheiten, korrekt gesetzte Indizes, Scheitelwerte mit Dach, Zehnerpotenzen, Schieberegler und Direkteingaben (soweit sinnvoll), Start/Pause/Zurücksetzen/Wiedergabegeschwindigkeit, progressiver Kurvenaufbau mit sinnvoller Achsenskalierung.
+
+## Veröffentlichungsstand 23.12.2026
+
+MW01–06, 08 und 09 persönlich freigegeben und offiziell veröffentlicht. MW07 unverändert übernommen. Die acht freigegebenen HTML-Versionen bestanden zusammen 542/542 Offline-Browserprüfgruppen. Die vollständige Reihenfolge befindet sich im zentralen Portal.

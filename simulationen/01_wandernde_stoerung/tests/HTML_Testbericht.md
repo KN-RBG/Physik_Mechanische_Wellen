@@ -1,7 +1,7 @@
 # HTML-Testbericht – 01 Die Welle als wandernde Störung
 
 ## Stand und Modell
-HTML-Testversion nach persönlicher Python-Freigabe. Eigenständig lauffähige Browser-Datei ohne externe Abhängigkeit. Freigegebenes Python-Modell unverändert umgesetzt: diskrete lineare Kette mit 721 Massepunkten, 0,10 m Abstand, Velocity-Verlet (Courant-Zahl 0,09), identische glatte Anregung am linken Ende, Einzelimpuls, Doppelimpuls als Berg und Tal, harmonische Anregung. Transversal-/Longitudinaldarstellung; sichtbare 12 m des langen 72-m-Trägers; Ende vor Rückkehr einer Randreflexion.
+HTML-Fassung nach persönlicher Python-Freigabe; persönliche HTML-/Veröffentlichungsfreigabe am 23.12.2026 erteilt. Eigenständig lauffähige Browser-Datei ohne externe Abhängigkeit. Freigegebenes Python-Modell unverändert umgesetzt: diskrete lineare Kette mit 721 Massepunkten, 0,10 m Abstand, Velocity-Verlet (Courant-Zahl 0,09), identische glatte Anregung am linken Ende, Einzelimpuls, Doppelimpuls als Berg und Tal, harmonische Anregung. Transversal-/Longitudinaldarstellung; sichtbare 12 m des langen 72-m-Trägers; Ende vor Rückkehr einer Randreflexion.
 
 ## Tatsächlich durchgeführte Prüfungen
 - 84/84 tatsächliche Browser-Prüfgruppen bestanden (Chromium 158, Linux, lokales file:// bei deaktiviertem Netz).
@@ -12,9 +12,9 @@ HTML-Testversion nach persönlicher Python-Freigabe. Eigenständig lauffähige B
 - Erste Prüfung zeigte eine minimal abgeschnittene horizontale Achsenbeschriftung; anhand der Screenshots außerdem Achsentitelabstand und im kompakten Fenster überlaufenden Modellhinweis korrigiert. Nach Korrekturen und ergänztem Layouttest alle Prüfungen erneut durchgeführt.
 
 ## Grenzen und Unterschiede
-JavaScript/SVG anstelle von Python/Tk/Matplotlib mit responsiven Karten. Lange Historien werden rein zeichnerisch ausgedünnt; die numerischen Historienwerte und ihre Zeitbasis bleiben unverändert. Kein nativer Windows-Browser, Firefox oder Safari separat bedient; tatsächliche Linux-Chromium-Prüfung mit mehreren DPR-Werten. Physikalische Grenzen wie Python: linearisierte, diskrete Kette mit Dispersion, Kontinuumswerte x/c und λ ≈ cT, Schnellepfeile ohne gemeinsamen Längenmaßstab zum c-Pfeil. Keine experimentelle Validierung. Keine offizielle Veröffentlichung, QR-/Portaländerung oder Live-Deployment.
+JavaScript/SVG anstelle von Python/Tk/Matplotlib mit responsiven Karten. Lange Historien werden rein zeichnerisch ausgedünnt; die numerischen Historienwerte und ihre Zeitbasis bleiben unverändert. Kein nativer Windows-Browser, Firefox oder Safari separat bedient; tatsächliche Linux-Chromium-Prüfung mit mehreren DPR-Werten. Physikalische Grenzen wie Python: linearisierte, diskrete Kette mit Dispersion, Kontinuumswerte x/c und λ ≈ cT, Schnellepfeile ohne gemeinsamen Längenmaßstab zum c-Pfeil. Keine experimentelle Validierung. Die dokumentierte Offline-Testserie erfolgte vor der offiziellen Veröffentlichung; Live-Deployment und QR-/Portalprüfung sind getrennte Prüfungen.
 
 ## Reproduktion
 `python -m pip install playwright numpy matplotlib`; `python -m playwright install chromium`; `python tests/test_html_01.py`. Optional CHROMIUM_EXECUTABLE, --html, --python, --output. Testprotokoll html-tests.log und acht PNG-Screenshots.
 
-Empfohlener nächster Schritt: Persönliche Prüfung der HTML-Testversion.
+Persönliche Veröffentlichungsfreigabe am 23.12.2026 erteilt.

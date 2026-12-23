@@ -1,6 +1,6 @@
 # HTML-Testbericht – MW02 harmonische Wellen
 
-**Status:** HTML getestet, wartet auf persönliche Freigabe. Die Python-Version wurde persönlich freigegeben. Keine offizielle Veröffentlichung.
+**Status:** Python und HTML persönlich freigegeben; offiziell veröffentlicht am 23.12.2026.
 
 ## Verbindliche Grundlage
 
@@ -32,8 +32,8 @@ CHROMIUM_PATH=/pfad/zu/chromium python tests/test_html.py
 
 Die freigegebene Python-Datei muss neben der HTML-Datei (oder lokal im benachbarten Ordner `02`) liegen. Testprotokoll: `tests/html-tests.log`, `tests/html-results.json`. Screenshots: `tests/HTML_MW02_*.png`.
 
-## Noch ausstehend
+## Freigabe und Grenzen
 
-Persönlicher Unterrichtstest im bevorzugten Windows-Browser und ausdrückliche Veröffentlichungsfreigabe; keine GitHub-Commits, keine Portal- oder QR-Änderungen in diesem Teilauftrag. Andere Browser-Engines wurden nicht praktisch geprüft.
+Persönliche Veröffentlichungsfreigabe am 23.12.2026 erteilt. Die Testserie dokumentiert die unabhängigen Offline-Prüfungen. Andere Browser-Engines wurden nicht praktisch geprüft.
 
-**Empfohlener nächster Schritt:** persönliche HTML-Prüfung mit anschließender ausdrücklicher Veröffentlichungsfreigabe.
+Persönliche Veröffentlichungsfreigabe am 23.12.2026 erteilt.

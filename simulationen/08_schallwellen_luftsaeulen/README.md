@@ -1,6 +1,6 @@
 # 08 – Schallwellen und Eigenschwingungen von Luftsäulen
 
-**Entwicklungsstand:** Python persönlich freigegeben; HTML-Testfassung entwickelt und geprüft, persönliche HTML-/Veröffentlichungsfreigabe ausstehend.
+**Status:** Python und HTML persönlich freigegeben; offiziell veröffentlicht am 23.12.2026.
 
 Bezug: Unterrichtsskript Kapitel 5.8, S. 5-65 und 5-66 (PDF-Seiten 71–72).
 
@@ -23,6 +23,12 @@ Der Skriptbezug $L=0{,}60\,\mathrm{m}$ und Rechenlänge $0{,}63\,\mathrm{m}$ wir
 
 Python 3 mit NumPy, Matplotlib, Tkinter und Pillow; keine Netzwerkverbindung erforderlich. Start: Datei ausführen, z. B. `python schallwellen_luftsaeulen.py`. Prüfungen: `python schallwellen_luftsaeulen.py --test`, `python tests/test_reference.py`, `python tests/test_gui.py` (grafische Sitzung).
 
-Die HTML-Datei startet per Doppelklick vollständig offline; keine Bibliotheken oder Internet erforderlich. Die Darstellung verwendet SVG, Knoten und Hüllen sind unabhängig ein- und ausblendbar. Physikalisches Modell und Bedienelemente entsprechen der freigegebenen Python-Version. Persönlicher Windows-Browsertest steht noch aus.
+Die HTML-Datei startet per Doppelklick vollständig offline; keine Bibliotheken oder Internet erforderlich. Die Darstellung verwendet SVG, Knoten und Hüllen sind unabhängig ein- und ausblendbar. Physikalisches Modell und Bedienelemente entsprechen der freigegebenen Python-Version. Persönliche HTML-/Veröffentlichungsfreigabe am 23.12.2026 erteilt.
 
 **HTML-Testergebnis:** 69/69 tatsächliche Offline-Browserprüfgruppen bestanden. 5.677 Python-Paritätsfälle mit je 12 skalaren Größen und beiden Knotenmengen; 8 Auflösungs-/DPR-Kombinationen und 96 weitere Layout-Randfälle; 21 Screenshots visuell geprüft.
+
+## Offizielle Veröffentlichung
+
+**Status:** Python und HTML persönlich freigegeben; offiziell veröffentlicht am 23.12.2026.
+
+[HTML starten](https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/08_schallwellen_luftsaeulen/simulation.html) · [Python herunterladen](https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/08_schallwellen_luftsaeulen/schallwellen_luftsaeulen.py).

@@ -1,6 +1,6 @@
 # 01 – Die Welle als wandernde Störung
 
-**Status:** Python persönlich freigegeben. HTML-Testversion entwickelt und getestet; persönliche Veröffentlichungsfreigabe ausstehend.
+**Status:** Python und HTML persönlich freigegeben; offiziell veröffentlicht am 23.12.2026.
 
 ## Unterrichtsbezug
 
@@ -57,3 +57,9 @@ Reproduzierbarer Browser-Test: `python -m pip install playwright numpy matplotli
 - [HTML-Testversion](simulation.html)
 - [HTML-Testbericht](tests/HTML_Testbericht.md) · [PDF](tests/MW01_HTML_Testbericht.pdf) · [Testprotokoll](tests/html-tests.log)
 - [Doppelstörung](tests/MW01_HTML_Doppelimpuls_1366x768.png) · [Longitudinalwelle](tests/MW01_HTML_Longitudinal_1366x768.png) · [Kompaktes PC-Fenster](tests/MW01_HTML_1000x660_DPR1_25.png)
+
+## Offizielle Veröffentlichung
+
+**Status:** Python und HTML persönlich freigegeben; offiziell veröffentlicht am 23.12.2026.
+
+[HTML starten](https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/01_wandernde_stoerung/simulation.html) · [Python herunterladen](https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/01_wandernde_stoerung/welle_als_wandernde_stoerung.py).

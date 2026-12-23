@@ -1,6 +1,6 @@
 # 02 – Zeitliche und räumliche Darstellung harmonischer Wellen
 
-**Entwicklungsstand:** Python persönlich freigegeben; HTML-Testversion eigenständig getestet und zur persönlichen Prüfung bereit. Keine offizielle Veröffentlichungsfreigabe.
+**Status:** Python und HTML persönlich freigegeben; offiziell veröffentlicht am 23.12.2026.
 
 Grundlage: Unterrichtsskript *Mechanische Wellen*, § 5.3 (PDF-Seiten 11–29), insbesondere Arbeitsblätter zur Zeigerdarstellung und Anwendungsaufgabe (PDF-Seiten 12–17).
 
@@ -43,3 +43,9 @@ python -m pip install scipy   # nur für unabhängigen Referenztest nötig
 python tests/test_reference.py
 python tests/test_gui.py     # mit aktiver grafischer Oberfläche, mindestens 1920 × 1080 für alle Screenshots
 ```
+
+## Offizielle Veröffentlichung
+
+**Status:** Python und HTML persönlich freigegeben; offiziell veröffentlicht am 23.12.2026.
+
+[HTML starten](https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/02_harmonische_welle/simulation.html) · [Python herunterladen](https://kn-rbg.github.io/Physik_Mechanische_Wellen/simulationen/02_harmonische_welle/harmonische_wellen.py).

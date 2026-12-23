@@ -1,6 +1,6 @@
 # HTML-Testbericht – MW08 Schallwellen und Eigenschwingungen von Luftsäulen
 
-**Stand:** 23.12.2026 · Python persönlich freigegeben; HTML-Testfassung entwickelt, persönliche HTML-/Veröffentlichungsfreigabe ausstehend.
+**Status:** Python und HTML persönlich freigegeben; offiziell veröffentlicht am 23.12.2026.
 
 ## Umsetzung und Modell
 
@@ -25,6 +25,6 @@ Verbindliche Python-Referenz `08_Schallwellen_Luftsaeulen.py`, überprüfter SHA
 
 Die HTML-Darstellung nutzt SVG und browsernative Steuerelemente statt Matplotlib/Tkinter. Diagrammteilstriche und Abmessungen sowie die Farbinterpolation folgen der HTML-Familiengestaltung. Knoten und Hüllen sind separat statt gemeinsam schaltbar. Bei schmalen Bildschirmen wird vertikal umgebrochen. Die physikalischen Modelle, Zeitkonvention, Anfangswerte und Rücksetzlogik sind unverändert. Browserzeit steuert die Wiedergabe unabhängig von Bildwiederholrate; die analytischen Funktionswerte bleiben davon unabhängig.
 
-Nicht simuliert: tatsächliche Luftreibung, Schallabstrahlung, frequenzabhängige Endkorrektur, akustische Lautstärke bzw. erzwungene Resonanz. Persönlicher Windows-/Edge-/Chrome-Praxistest steht aus; Portal, QR-Code und offizielle Übersicht bleiben bis zur Veröffentlichungsfreigabe unverändert.
+Nicht simuliert: tatsächliche Luftreibung, Schallabstrahlung, frequenzabhängige Endkorrektur, akustische Lautstärke bzw. erzwungene Resonanz. Persönliche HTML-/Veröffentlichungsfreigabe am 23.12.2026 erteilt; Portalintegration getrennt.
 
 Reproduzierbar mit Python, NumPy, Matplotlib, Tkinter, Pillow, Playwright und Chromium: `python tests/test_html.py` (bei Bedarf `CHROMIUM_PATH` auf installierte Chromium-Datei setzen). Protokolle `tests/html-tests.log`, `tests/html-results.json`; Screenshots `tests/HTML_MW08_*.png`.
