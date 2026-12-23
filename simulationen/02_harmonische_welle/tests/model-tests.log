@@ -1,0 +1,11 @@
+test_boundaries (__main__.ModelTests.test_boundaries) ... ok
+test_delay (__main__.ModelTests.test_delay) ... ok
+test_period_spatial (__main__.ModelTests.test_period_spatial) ... ok
+test_preset (__main__.ModelTests.test_preset) ... ok
+test_projection (__main__.ModelTests.test_projection) ... ok
+test_script (__main__.ModelTests.test_script) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.035s
+
+OK

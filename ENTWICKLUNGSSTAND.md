@@ -5,7 +5,7 @@ Stand: 23.12.2026. Kapitel 5 des Unterrichtsskripts, Plan persönlich freigegebe
 | Nr. | Simulation | Entwicklungsstand | Python-Datei | HTML-Version | Testergebnisse | Freigaben / bekannte Probleme |
 |---|---|---|---|---|---|---|
 | 01 | Die Welle als wandernde Störung | Python in Entwicklung | — | — | — | Python-Prüfung und persönliche Freigabe ausstehend. |
-| 02 | Zeitliche und räumliche Darstellung harmonischer Wellen | Python in Entwicklung | — | — | — | Python-Prüfung und persönliche Freigabe ausstehend. |
+| 02 | Zeitliche und räumliche Darstellung harmonischer Wellen | Python wartet auf persönliche Freigabe | [Python-Download](https://raw.githubusercontent.com/KN-RBG/Physik_Mechanische_Wellen/main/simulationen/02_harmonische_welle/harmonische_wellen.py) | — | 6/6 Modell, 5/5 Referenzfälle mit 55.055 Teilchen-Zeitpunkten, 32/32 Tk-GUI; [Testbericht](simulationen/02_harmonische_welle/TESTBERICHT.md) | Persönliche Prüfung und Python-Freigabe ausstehend |
 | 03 | Überlagerung gegenläufiger Einzelstörungen | Python in Entwicklung | — | — | — | Python-Prüfung und persönliche Freigabe ausstehend. |
 | 04 | Gleichlaufende Wellen: Interferenz und Schwebung | Python in Entwicklung (Korrektur) | — | — | — | Python-Prüfung und persönliche Freigabe ausstehend. |
 | 05 | Stehende Wellen durch gegenläufige Wellen | Python in Entwicklung (Korrektur) | — | — | — | Python-Prüfung und persönliche Freigabe ausstehend. |

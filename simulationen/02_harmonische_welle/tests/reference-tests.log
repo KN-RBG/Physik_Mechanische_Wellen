@@ -1,0 +1,5 @@
+OK Parameters(A=1.0, T=2.0, lam=8.0, dx=1.0, N=11) 11 Teilchen × 1001 Zeitpunkte; maximale absolute Abweichung (cm) 4.245381823864136e-12
+OK Parameters(A=0.2, T=0.5, lam=2, dx=0.5, N=11) 11 Teilchen × 1001 Zeitpunkte; maximale absolute Abweichung (cm) 1.1482481632185682e-12
+OK Parameters(A=3, T=5, lam=20, dx=2, N=11) 11 Teilchen × 1001 Zeitpunkte; maximale absolute Abweichung (cm) 1.1262102361797588e-11
+OK Parameters(A=3, T=5, lam=2, dx=2, N=11) 11 Teilchen × 1001 Zeitpunkte; maximale absolute Abweichung (cm) 3.3535572031373084e-11
+OK Parameters(A=1.7, T=1.3, lam=6.5, dx=1.2, N=11) 11 Teilchen × 1001 Zeitpunkte; maximale absolute Abweichung (cm) 7.377765065541553e-12

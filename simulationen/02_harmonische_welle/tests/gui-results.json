@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Startwerte und Teilchen 1,3,9",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Start nur Erreger aktiv",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Skriptzeitpunkt 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Teilchenauslenkungen 1",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Skriptzeitpunkt 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Teilchenauslenkungen 1.5",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Skriptzeitpunkt 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Teilchenauslenkungen 2",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Skriptzeitpunkt 3",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Teilchenauslenkungen 3",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Periodendauer Eingabe/Regler",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Wellenlängenregler synchron",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Amplitude",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Teilchenabstand",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Ungültige Eingabe verworfen",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Amplitude Grenzwert",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Auswahl 7",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Doppelte Auswahl wird getauscht",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Drittes Diagramm abwählbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Teilchen 4 anklickbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeit per Diagramm anklickbar",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeitsprung",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Anfang behält Parameter",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Tempo",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Animation läuft und pausiert",
+    "passed": true,
+    "details": "(1.56920298, 1.56920298)"
+  },
+  {
+    "name": "Pause hält Zeit",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Endbegrenzung",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Neustart am Ende",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Vollständiger Reset",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Bedienelemente sichtbar 1000×660",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Bedienelemente sichtbar 1920×1080",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Keine Callbackfehler",
+    "passed": true,
+    "details": "[]"
+  }
+]
