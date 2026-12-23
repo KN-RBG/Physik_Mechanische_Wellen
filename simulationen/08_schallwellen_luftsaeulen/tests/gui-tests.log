@@ -1,0 +1,48 @@
+OK Anfangswerte, Modus und Zeit
+OK Keine Zukunftskurven am Anfang
+OK Eigenmode nicht im Wellenmodus eingeblendet
+SCREEN MW08_Start_1366x768.png 1326 722
+OK Standard: Diagrammachsen innerhalb Canvas
+OK L synchronisierte Eingabe
+OK c synchronisierte Eingabe
+OK f synchronisierte Eingabe
+OK A synchronisierte Eingabe
+OK probe synchronisierte Eingabe
+OK speed synchronisierte Eingabe
+OK L ungültig verworfen
+OK f ungültig verworfen
+OK A ungültig verworfen
+OK Slider auf Eingabefeld
+OK Reale Animation und Pause
+OK Pause hält Zeit
+OK Kurven wachsen synchron
+OK Fortsetzen
+OK Messortänderung bewahrt Zeit
+SCREEN MW08_Welle_1366x768.png 1326 722
+OK Luftsäulenmodus: Frequenz aus Mode
+OK Skriptbeispiel ideal offen-offen
+OK Endkorrektur explizit
+OK Mode 2: doppelte Eigenfrequenz
+SCREEN MW08_OffenOffen_1366x768.png 1326 722
+OK Offen – offen korrekte Randbedingungen
+OK Geschlossen – geschlossen korrekte Randbedingungen
+OK Geschlossen – offen korrekte Randbedingungen
+SCREEN MW08_GeschlossenOffen_1366x768.png 1326 722
+OK Offen – geschlossen korrekte Randbedingungen
+OK Unabhängige Knoten-/Hüllkurven
+OK Knoten/Hüllen ausblendbar
+OK Anfang
+OK Startwerte vollständig
+SCREEN MW08_Welle_1000x690.png 1000 690
+OK Kompakt: relevante Steuerelemente und Daten sichtbar
+SCREEN MW08_Mischform_1000x690.png 1000 690
+OK Kompakt: Diagrammachsen innerhalb Canvas
+OK Kompakt: MathText vollständig
+SCREEN MW08_Mischform_1600x900.png 1600 900
+OK Automatisches Ende nach 3 Perioden
+OK Start nach Ende beginnt neu
+OK Nullamplitude ohne Druck/Schnelle/Auslenkung
+OK Achsenbeschriftung mit Einheiten
+TK ERROR DETAILS []
+OK Keine Tk-Fehler
+FINAL 39/39 bestanden
