@@ -175,6 +175,46 @@
     "details": "28"
   },
   {
+    "name": "Zeigerwechsel 1280×720, 0: False, Achsentexte vollständig",
+    "passed": true,
+    "details": "(np.float64(0.12), np.float64(0.15), np.float64(0.82), np.float64(0.75))"
+  },
+  {
+    "name": "Zeigerwechsel 1280×720, 1: True, Achsentexte vollständig",
+    "passed": true,
+    "details": "(np.float64(0.12), np.float64(0.15), np.float64(0.51), np.float64(0.75))"
+  },
+  {
+    "name": "Zeigerwechsel 1280×720, 2: False, Achsentexte vollständig",
+    "passed": true,
+    "details": "(np.float64(0.12), np.float64(0.15), np.float64(0.82), np.float64(0.75))"
+  },
+  {
+    "name": "Zeiger aus nach 1280×720: größere Nutzfläche, Achsen vollständig",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Zeigerwechsel 1000×660, 0: True, Achsentexte vollständig",
+    "passed": true,
+    "details": "(np.float64(0.12), np.float64(0.15), np.float64(0.51), np.float64(0.75))"
+  },
+  {
+    "name": "Zeigerwechsel 1000×660, 1: False, Achsentexte vollständig",
+    "passed": true,
+    "details": "(np.float64(0.12), np.float64(0.15), np.float64(0.82), np.float64(0.75))"
+  },
+  {
+    "name": "Zeigerwechsel 1000×660, 2: True, Achsentexte vollständig",
+    "passed": true,
+    "details": "(np.float64(0.12), np.float64(0.15), np.float64(0.51), np.float64(0.75))"
+  },
+  {
+    "name": "Zeiger aus nach 1000×660: größere Nutzfläche, Achsen vollständig",
+    "passed": true,
+    "details": ""
+  },
+  {
     "name": "Rücksetzen Zeit",
     "passed": true,
     "details": ""

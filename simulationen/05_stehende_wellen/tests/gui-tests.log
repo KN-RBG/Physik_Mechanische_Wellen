@@ -1,5 +1,3 @@
-/workspace/scratch/e706dc0bfea3/kapitel-wellen/05/Ueberlagerung_Wellen.py:631: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
-  if not show_phasor:self.fig.tight_layout()
 OK Tk GUI gestartet 
 OK Zeitfortschritt 25 
 OK Vollständigkeitsbedingung 25 
@@ -35,6 +33,14 @@ OK Keine Knoten für Nicht-Eigenfall (1, 5, 0.32, -1)
 OK Keine Knoten für Nicht-Eigenfall (1, 4, 0.33, -1) 
 OK Keine Knoten für Nicht-Eigenfall (1, 4, 0.32, 1) 
 OK Wiedergabe-Schalter im kompakten Fenster 28
+OK Zeigerwechsel 1280×720, 0: False, Achsentexte vollständig (np.float64(0.12), np.float64(0.15), np.float64(0.82), np.float64(0.75))
+OK Zeigerwechsel 1280×720, 1: True, Achsentexte vollständig (np.float64(0.12), np.float64(0.15), np.float64(0.51), np.float64(0.75))
+OK Zeigerwechsel 1280×720, 2: False, Achsentexte vollständig (np.float64(0.12), np.float64(0.15), np.float64(0.82), np.float64(0.75))
+OK Zeiger aus nach 1280×720: größere Nutzfläche, Achsen vollständig 
+OK Zeigerwechsel 1000×660, 0: True, Achsentexte vollständig (np.float64(0.12), np.float64(0.15), np.float64(0.51), np.float64(0.75))
+OK Zeigerwechsel 1000×660, 1: False, Achsentexte vollständig (np.float64(0.12), np.float64(0.15), np.float64(0.82), np.float64(0.75))
+OK Zeigerwechsel 1000×660, 2: True, Achsentexte vollständig (np.float64(0.12), np.float64(0.15), np.float64(0.51), np.float64(0.75))
+OK Zeiger aus nach 1000×660: größere Nutzfläche, Achsen vollständig 
 OK Rücksetzen Zeit 
 OK Keine Tk-Callbackfehler []
-FINAL 37 / 37
+FINAL 45 / 45

@@ -1,3 +1,5 @@
 # MW05 – Prüfbericht
 
 37/37 numerische und tatsächliche GUI-Prüfgruppen bestanden: Zeitregler 25/50/100 %, Aktivierung der Knoten-/Bauchmarker erst bei vollständiger Überlagerung, analytische Knoten/Bauchposition bei beiden Startformkombinationen zu vier Zeiten, Phasensprung λ/4, keine Marker bei Gleichlauf oder unterschiedlichen Amplituden, Wellenlängen oder Frequenzen, freie Orts-Direkteingabe, gegen den Uhrzeigersinn rotierende phasengerechte Zeiger und korrekte vertikale Projektionen für beide Ausbreitungsrichtungen, Zeitreset und kompakte Zeitsteuerung. Tatsächliche Linux-Tk-Screenshots 1280×720/1000×660. Die vorherige Ausbreitungsmodellformel bleibt erhalten. Der bestehende linke Bedienbereich ist scrollbar; keine Windows-Praxistests. Kein Eingriff in produktive Dateien.
+
+Korrektur nach persönlicher Rückmeldung: feste, größenabhängige Ränder in beiden Zeigeransichten statt konkurrierender automatischer Layoutberechnung. Vollständige Regression 45/45, darunter 8 neue Umschalt- und Größenprüfungen (1280×720 und 1000×660) mit Bounding-Box-Prüfung aller tatsächlich gezeichneten Achsentexte; vier Zustands-Screenshots geprüft.

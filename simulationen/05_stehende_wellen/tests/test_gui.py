@@ -37,5 +37,25 @@ for args in [(2,4,.32,-1),(1,5,.32,-1),(1,4,.33,-1),(1,4,.32,1)]:
 a.t=13;a.zeichnen();flush();shot('MW05_1280x720.png')
 root.geometry('1000x660+0+0');flush();a.controls_canvas.yview_moveto(1);flush();shot('MW05_1000x660.png')
 check('Wiedergabe-Schalter im kompakten Fenster',a.play_button.winfo_rooty()+a.play_button.winfo_height()<=root.winfo_rooty()+root.winfo_height() and a.play_button.winfo_height()>15,a.play_button.winfo_height())
+def layout_ok():
+ flush();bbox=a.fig.bbox;r=a.canvas.get_renderer()
+ artists=[]
+ for ax in (a.ax,a.phasor_ax):
+  if not ax.get_visible():continue
+  artists.extend([ax.xaxis.label,ax.yaxis.label,ax.title])
+  for axis,limits in [(ax.xaxis,ax.get_xlim()),(ax.yaxis,ax.get_ylim())]:
+   lo,hi=sorted(limits)
+   artists.extend(t.label1 for t in axis.get_major_ticks() if lo-1e-10<=t.get_loc()<=hi+1e-10)
+ bounds=[x.get_window_extent(r) for x in artists if x.get_visible() and x.get_text()]
+ return all(z.x0>=-1 and z.y0>=-1 and z.x1<=bbox.width+1 and z.y1<=bbox.height+1 for z in bounds)
+for width,height in ((1280,720),(1000,660)):
+ root.geometry(f"{width}x{height}+0+0");flush()
+ for cycle in range(3):
+  target=not a.zeige_zeiger.get();a.phasor_check.invoke();flush()
+  check(f"Zeigerwechsel {width}×{height}, {cycle}: {target}, Achsentexte vollständig",a.phasor_ax.get_visible()==target and layout_ok(),a.ax.get_position().bounds)
+  shot(f"MW05_{width}x{height}_Zeiger_{'an' if target else 'aus'}.png")
+ if a.zeige_zeiger.get():a.phasor_check.invoke()
+ flush();check(f"Zeiger aus nach {width}×{height}: größere Nutzfläche, Achsen vollständig",layout_ok() and a.ax.get_position().width>.65)
+ shot(f"MW05_{width}x{height}_Zeiger_aus.png")
 a.reset();flush();check('Rücksetzen Zeit',a.t==0);check('Keine Tk-Callbackfehler',not errors,errors)
 (here/'gui-results.json').write_text(json.dumps(results,indent=2,ensure_ascii=False));print('FINAL',sum(r['passed'] for r in results),'/',len(results));root.destroy();assert all(r['passed'] for r in results)

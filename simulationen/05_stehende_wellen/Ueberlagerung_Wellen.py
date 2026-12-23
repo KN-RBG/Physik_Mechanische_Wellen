@@ -302,6 +302,7 @@ class WellenApp:
         self.phasor_ax=self.fig.add_axes([.73,.18,.24,.68]);self.phasor_ax.set_visible(False)
         self.canvas = FigureCanvasTkAgg(self.fig, master=plot_frame)
         self.canvas.get_tk_widget().pack(fill=tk.BOTH, expand=True)
+        self.canvas.mpl_connect("resize_event", self.resize_diagrams)
 
         # -----------------------------
         # Zeit-Schieberegler
@@ -484,6 +485,20 @@ class WellenApp:
         except (tk.TclError, ValueError):
             pass
 
+    def resize_diagrams(self, event=None):
+        """Own both layout states; don't run tight_layout on manually positioned axes."""
+        w,h=self.fig.bbox.width,self.fig.bbox.height
+        if w<100 or h<100:return
+        left=max(.12,76/w);bottom=max(.15,62/h);top=min(.90,1-42/h)
+        if self.zeige_zeiger.get():
+            right=min(.63,1-220/w)
+            self.ax.set_position([left,bottom,max(.15,right-left),max(.15,top-bottom)])
+            self.phasor_ax.set_position([.73,.23,.20,.58])
+        else:
+            right=min(.94,1-30/w)
+            self.ax.set_position([left,bottom,max(.15,right-left),max(.15,top-bottom)])
+        if event is not None:self.canvas.draw_idle()
+
     def zeichnen(self):
         try:
             L, A1, l1, f1, A2, l2, f2 = self.get_parameter()
@@ -519,8 +534,7 @@ class WellenApp:
             self.phasor_ax.clear()
             show_phasor=self.zeige_zeiger.get()
             self.phasor_ax.set_visible(show_phasor)
-            self.ax.set_position([.12,.15,.51 if show_phasor else .84,.75])
-            self.phasor_ax.set_position([.73,.23,.20,.58])
+            self.resize_diagrams()
             colors=("#2d80bd","#dd7d2b","#198251")
 
             if self.zeige_welle1.get():
@@ -628,7 +642,7 @@ class WellenApp:
                 )
             )
 
-            if not show_phasor:self.fig.tight_layout()
+            self.resize_diagrams()
             self.canvas.draw_idle()
 
         except (tk.TclError, ValueError) as e:
